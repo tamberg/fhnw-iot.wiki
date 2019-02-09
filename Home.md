@@ -1,6 +1,6 @@
 # IoT Engineering Wiki
 
-## Hardware FS19
+## Hardware
 
 * [Raspberry Pi Zero W](./Raspberry-Pi-Zero-W)
 * [Feather Huzzah ESP8266](./Feather-Huzzah-ESP8266)
