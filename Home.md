@@ -16,7 +16,7 @@
 
 ### Extensions
 * [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN
-* [Grove Shield](./Grove-Shield) for Feather
+* [Grove Shield for Feather](./Grove-Shield-for-Feather)
 
 ### Sensors
 * [Grove Sensors](./Grove-Sensors)
