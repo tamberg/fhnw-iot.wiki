@@ -7,8 +7,18 @@
 
 ## Hardware
 
+### Linux
 * [Raspberry Pi Zero W](./Raspberry-Pi-Zero-W)
-* [Feather Huzzah ESP8266](./Feather-Huzzah-ESP8266)
-* [Feather nRF52840 Express](./Feather-nRF52840-Express)
-* [FeatherWing RFM95W](./FeatherWing-RFM95W)
-* Grove sensors & actuators
+
+### Microcontrollers
+* [Feather Huzzah ESP8266](./Feather-Huzzah-ESP8266) with Wi-Fi
+* [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE
+
+### Connectivity
+* [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN
+
+### Sensors
+* Grove sensors
+
+### Actuators
+* Grove actuators
