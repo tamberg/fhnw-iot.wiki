@@ -14,8 +14,9 @@
 * [Feather Huzzah ESP8266](./Feather-Huzzah-ESP8266) with Wi-Fi
 * [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE
 
-### Connectivity
+### Extensions
 * [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN
+* [Grove Shield](./Grove-Shield) for Feather
 
 ### Sensors
 * [Grove Sensors](./Grove-Sensors)
