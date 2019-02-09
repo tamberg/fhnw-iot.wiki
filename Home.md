@@ -18,7 +18,7 @@
 * [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN
 
 ### Sensors
-* Grove sensors
+* [Grove Sensors](./Grove-Sensors)
 
 ### Actuators
-* Grove actuators
+* [Grove Actuators](./Grove-Actuators)
