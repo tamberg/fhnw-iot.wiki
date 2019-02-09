@@ -1,4 +1,4 @@
-# FHNW Modul IoT Engineering Wiki
+# IoT Engineering Wiki
 
 ## Hardware
 
