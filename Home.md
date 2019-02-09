@@ -8,7 +8,7 @@
 ## Hardware
 
 ### Linux
-* [Raspberry Pi Zero W](./Raspberry-Pi-Zero-W)
+* [Raspberry Pi Zero W](./Raspberry-Pi-Zero-W) with Wi-Fi & BLE
 
 ### Microcontrollers
 * [Feather Huzzah ESP8266](./Feather-Huzzah-ESP8266) with Wi-Fi
