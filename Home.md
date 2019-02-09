@@ -7,7 +7,7 @@
 
 ## Hardware
 
-### Linux
+### Linux computers
 * [Raspberry Pi Zero W](./Raspberry-Pi-Zero-W) with Wi-Fi & BLE
 
 ### Microcontrollers
