@@ -16,8 +16,8 @@
 https://www.seeedstudio.com/Grove-Base-Hat-for-Raspberry-Pi-Zero-p-3187.html
 
 ## Code
-### Raspberry Pi
-* Python: https://github.com/Seeed-Studio/grove.py
+### Python
+* Library: https://github.com/Seeed-Studio/grove.py
 
 ## Docs
 http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/
