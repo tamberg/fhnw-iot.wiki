@@ -4,7 +4,7 @@
 ## Code
 ### Arduino
 * Setup: https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/using-arduino-ide
-* Boards URL: ```http://arduino.esp8266.com/stable/package_esp8266com_index.json```
+* Package URL: ```http://arduino.esp8266.com/stable/package_esp8266com_index.json```
 * Tools > Board > Boards Manager... > esp8266 by ESP8266 Community
 
 ## Docs
