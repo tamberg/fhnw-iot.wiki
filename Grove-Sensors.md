@@ -42,6 +42,13 @@
 * Python: TODO
 
 ## Libraries
+### Arduino
+* TODO
+
+### Raspberry Pi
+* Java: TODO
+* JS: TODO
+* Python: TODO
 
 ## Pinout
 
@@ -62,6 +69,13 @@
 * Python: TODO
 
 ## Libraries
+### Arduino
+* TODO
+
+### Raspberry Pi
+* Java: TODO
+* JS: TODO
+* Python: TODO
 
 ## Pinout
 
@@ -82,6 +96,14 @@
 * Python: TODO
 
 ## Libraries
+## Examples
+### Arduino
+* TODO
+
+### Raspberry Pi
+* Java: TODO
+* JS: TODO
+* Python: TODO
 
 ## Pinout
 
@@ -101,6 +123,22 @@
 * JS: TODO
 * Python: TODO
 
+## Examples
+### Arduino
+* TODO
+
+### Raspberry Pi
+* Java: TODO
+* JS: TODO
+* Python: TODO
+
 ## Libraries
+### Arduino
+* TODO
+
+### Raspberry Pi
+* Java: TODO
+* JS: TODO
+* Python: TODO
 
 ## Pinout
