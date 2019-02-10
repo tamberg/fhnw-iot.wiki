@@ -4,7 +4,7 @@
 
 ## Code
 ### Arduino
-* Library: https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
+* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
 * Example: File > Examples > Basics > DigitalReadSerial
 * Example: File > Examples > Digital > Button
 
@@ -24,7 +24,7 @@
 
 ## Code
 ### Arduino
-* Library: https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
+* https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
 * Example: File > Examples > AnalogReadSerial
 
 ### Raspberry Pi
@@ -43,7 +43,8 @@
 
 ## Code
 ### Arduino
-* https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/
+* https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (build-in)
+* Example: File > Examples > AnalogReadSerial
 
 ### Raspberry Pi
 * Java: TODO
@@ -72,36 +73,21 @@
 ## Docs
 * http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
-
 ## Pinout
 
 # Ultrasonic Ranger
 ## Buy
 * https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html
+## Code
+### Arduino
+* TODO
+
+### Raspberry Pi
+* Java: TODO
+* JS: TODO
+* Python: TODO
 
 ## Docs
 * http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
-
-## Examples
-### Arduino
-* TODO
-
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
-
-## Libraries
-### Arduino
-* TODO
-
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
 
 ## Pinout
