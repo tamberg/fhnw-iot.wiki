@@ -24,5 +24,5 @@ Language reference
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts
 
 ## Resources
-* https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather
+* https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather ([.pdf](https://cdn-learn.adafruit.com/downloads/pdf/introducing-the-adafruit-nrf52840-feather.pdf))
 * https://github.com/adafruit/Fritzing-Library/ (for documentation of breadboard projects)
