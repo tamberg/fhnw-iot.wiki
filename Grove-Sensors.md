@@ -80,7 +80,8 @@
 * https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html
 ## Code
 ### Arduino
-* TODO
+* Library: https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/archive/master.zip
+* Example: File > Examples > Grove_Ultrasonic_Ranger > TODO
 
 ### Raspberry Pi
 * Java: TODO
