@@ -3,6 +3,7 @@
 * https://store.particle.io/products/grove-starter-kit?variant=13981942612037
 
 ## Code
+Raspberry Pi only.
 * See [sensors](./Grove-Sensors) & [actuators](./Grove-Actuators)
 
 ## Docs
