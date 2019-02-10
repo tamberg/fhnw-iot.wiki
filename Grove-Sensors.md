@@ -43,7 +43,7 @@
 
 ## Libraries
 ### Arduino
-* TODO
+* no  library required
 
 ### Raspberry Pi
 * Java: TODO
@@ -70,7 +70,7 @@
 
 ## Libraries
 ### Arduino
-* TODO
+* no  library required
 
 ### Raspberry Pi
 * Java: TODO
@@ -116,7 +116,7 @@
 
 ## Examples
 ### Arduino
-* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/
+* TODO
 
 ### Raspberry Pi
 * Java: TODO
