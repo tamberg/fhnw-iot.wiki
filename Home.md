@@ -2,7 +2,7 @@
 
 ## Development Tools
 
-* [Arduino IDE](./Arduino-IDE)
+* [Arduino](./Arduino)
 * [VS Code](./VS-Code)
 
 ## Hardware
