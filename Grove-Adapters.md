@@ -6,7 +6,7 @@
 * https://docs.particle.io/datasheets/accessories/mesh-accessories/#grove-shield
 
 ## Libraries
-See sensors & actuators.
+* See [sensors](./Grove-Sensors) & [actuators](./Grove-Actuators).
 
 ## Pinout
 <img title="CC BY-SA tamberg.org" src="https://c1.staticflickr.com/5/4809/46259628264_2bba60a797_b.jpg"/>
