@@ -44,6 +44,7 @@ http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 
 # Ultrasonic Ranger
 ## Buy
+https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html
 
 ## Docs
 http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
