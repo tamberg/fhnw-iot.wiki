@@ -1,5 +1,5 @@
 # IoT Engineering Wiki
-
+Found a bug? Please [submit an issue](./../issues).
 ## Development Tools
 
 * [Arduino](./Arduino)
