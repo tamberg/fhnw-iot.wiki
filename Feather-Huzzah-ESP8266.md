@@ -7,7 +7,7 @@ Setup (step-by-step)
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/using-arduino-ide
 
 Setup (for experts)
-* USB Driver (macOS, Windows): http://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
+* USB Driver (macOS, Windows): http://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers (on macOS, go to System Preferences > Security & Privacy > General > Allow ...)
 * USB Driver (macOS 10.12.6 Sierra or higher, if above does not work): http://community.silabs.com/t5/Interface-Knowledge-Base/Legacy-OS-Software-and-Driver-Packages/ta-p/182585
 * Preferences > Additional Boards Manager URL: ```http://arduino.esp8266.com/stable/package_esp8266com_index.json```
 * Tools > Board > Boards Manager... > esp8266 by ESP8266 Community
