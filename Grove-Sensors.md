@@ -4,6 +4,8 @@
 ## Docs
 http://wiki.seeedstudio.com/Grove-Button/
 
+## Libraries
+
 ## Pinout
 
 # Light Sensor v1.2
@@ -11,6 +13,8 @@ http://wiki.seeedstudio.com/Grove-Button/
 
 ## Docs
 http://wiki.seeedstudio.com/Grove-Digital_Light_Sensor/ (?)
+
+## Libraries
 
 ## Pinout
 
@@ -28,6 +32,8 @@ http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
 ## Docs
 http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 
+## Libraries
+
 ## Pinout
 
 # Ultrasonic Ranger
@@ -35,5 +41,7 @@ http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 
 ## Docs
 http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
+
+## Libraries
 
 ## Pinout
