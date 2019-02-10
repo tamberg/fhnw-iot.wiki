@@ -34,7 +34,7 @@
 
 ## Examples
 ### Arduino
-* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/
+* https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/
 
 ### Raspberry Pi
 * Java: TODO
@@ -54,7 +54,7 @@
 
 ## Examples
 ### Arduino
-* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/
+* https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/
 
 ### Raspberry Pi
 * Java: TODO
@@ -74,7 +74,7 @@
 
 ## Examples
 ### Arduino
-* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/
+* TODO
 
 ### Raspberry Pi
 * Java: TODO
