@@ -1,9 +1,13 @@
 ## Buy
 * https://www.adafruit.com/product/3213 (w/ stacking headers)
 
+## Code
+### Arduino
+* Setup: https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/using-arduino-ide
+
 ## Docs
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266
 
 ## Pinout
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/pinouts/
-<img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/046/249/original/adafruit_products_Huzzah_ESP8266_Pinout_v1.2-1.png?1504885873"/>
+<img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/046/249/large1024/adafruit_products_Huzzah_ESP8266_Pinout_v1.2-1.png?1504885873"/>
