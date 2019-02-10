@@ -11,6 +11,7 @@ Setup (for experts)
 * Preferences > Additional Boards Manager URL: ```http://arduino.esp8266.com/stable/package_esp8266com_index.json```
 * Tools > Board > Boards Manager... > esp8266 by ESP8266 Community
 * Tools > Board > Adafruit Feather HUZZAH ESP8266
+* Tools > Port > ...
 
 ## Docs
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266
