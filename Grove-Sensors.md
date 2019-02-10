@@ -11,10 +11,10 @@ http://wiki.seeedstudio.com/Grove-Button/
 
 # Light Sensor v1.2
 ## Buy
-
+https://www.seeedstudio.com/Grove-Light-Sensor-v1-2-p-2727.html
 
 ## Docs
-http://wiki.seeedstudio.com/Grove-Digital_Light_Sensor/ (?)
+http://wiki.seeedstudio.com/Grove-Light_Sensor/
 
 ## Libraries
 
