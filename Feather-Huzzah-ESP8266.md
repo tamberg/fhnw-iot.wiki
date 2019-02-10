@@ -3,10 +3,10 @@
 
 ## Code
 ### Arduino
-Step-by-step setup
+Setup (step-by-step)
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/using-arduino-ide
 
-Quick setup
+Setup (for experts)
 * USB Driver: http://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 * Preferences > Additional Boards Manager URL: ```http://arduino.esp8266.com/stable/package_esp8266com_index.json```
 * Tools > Board > Boards Manager... > esp8266 by ESP8266 Community
