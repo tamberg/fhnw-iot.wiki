@@ -8,6 +8,7 @@ http://wiki.seeedstudio.com/Grove-Button/
 ## Examples
 Arduino
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/
+
 Raspberry Pi
 * Java: TODO
 * JS: TODO
@@ -16,6 +17,7 @@ Raspberry Pi
 ## Libraries
 Arduino
 * no  library required
+
 Raspberry Pi
 * Java: TODO
 * JS: TODO
