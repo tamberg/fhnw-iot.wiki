@@ -1,14 +1,39 @@
 # Button
+## Buy
+
+## Docs
 http://wiki.seeedstudio.com/Grove-Button/
 
+## Pinout
+
 # Light Sensor v1.2
+## Buy
+
+## Docs
 http://wiki.seeedstudio.com/Grove-Digital_Light_Sensor/ (?)
 
+## Pinout
+
 # Rotary Angle Sensor
+## Buy
+
+## Docs
 http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
 
+## Pinout
+
 # Temperature & Humidity Sensor
+## Buy
+
+## Docs
 http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 
+## Pinout
+
 # Ultrasonic Ranger
+## Buy
+
+## Docs
 http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
+
+## Pinout
