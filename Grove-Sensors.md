@@ -5,8 +5,17 @@ https://www.seeedstudio.com/Grove-Button-p-766.html
 ## Docs
 http://wiki.seeedstudio.com/Grove-Button/
 
+## Examples
+* Arduino: https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/
+* Raspberry Pi Java: (TODO)
+* Raspberry Pi JS: (TODO)
+* Raspberry Pi Python: (TODO)
+
 ## Libraries
-https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/
+* Arduino: no  library required
+* Raspberry Pi Java: (TODO)
+* Raspberry Pi JS: (TODO)
+* Raspberry Pi Python: (TODO)
 
 ## Pinout
 
