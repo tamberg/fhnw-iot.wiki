@@ -4,6 +4,7 @@
 ## Code
 ### Arduino
 * Setup: https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/using-arduino-ide
+    * USB: http://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
     * URL: ```http://arduino.esp8266.com/stable/package_esp8266com_index.json```
     * Tools > Board > Boards Manager... > esp8266 by ESP8266 Community
     * Tools > Board > Adafruit Feather HUZZAH ESP8266
