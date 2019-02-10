@@ -5,5 +5,4 @@ https://www.seeedstudio.com/Grove-Base-Hat-for-Raspberry-Pi-Zero-p-3187.html
 http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/
 
 ## Pinout
-<img src="https://c2.staticflickr.com/8/7908/46322891174_50bf281b14_o.jpg"/>
-Image (c) Seeedstudio.com
+<img alt="(c) seeedstudio.com" src="https://c2.staticflickr.com/8/7908/46322891174_50bf281b14_o.jpg"/>
