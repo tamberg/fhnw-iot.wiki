@@ -22,6 +22,7 @@ http://wiki.seeedstudio.com/Grove-Light_Sensor/
 
 # Rotary Angle Sensor
 ## Buy
+https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html
 
 ## Docs
 http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
@@ -32,6 +33,7 @@ http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
 
 # Temperature & Humidity Sensor
 ## Buy
+https://www.seeedstudio.com/Grove-Temp%26Humi-Sensor-p-745.html
 
 ## Docs
 http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
