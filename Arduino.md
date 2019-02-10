@@ -1,4 +1,4 @@
-## Install Arduino IDE
+## Arduino IDE
 * https://www.arduino.cc/en/Main/Software > Download
 
 ## Arduino Language Reference
