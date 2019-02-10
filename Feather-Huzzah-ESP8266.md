@@ -28,4 +28,4 @@ Language reference
 ## Resources
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266
 * https://www.youtube.com/channel/UCu7_D0o48KbfhpEohoP7YSQ by [@spiessa](https://twitter.com/spiessa)
-* https://github.com/adafruit/Fritzing-Library/ (for documentation of breadboard-based projects)
+* https://github.com/adafruit/Fritzing-Library/ (for documentation of breadboard projects)
