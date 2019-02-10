@@ -7,11 +7,12 @@
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
 * Example: File > Examples > Basics > DigitalReadSerial
 * Example: File > Examples > Digital > Button
-
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
+### Java on Raspberry Pi
+* TODO
+### Node.js on Raspberry Pi
+* TODO
+### Python on Raspberry Pi
+* Library: https://github.com/Seeed-Studio/grove.py
 
 ## Docs
 * http://wiki.seeedstudio.com/Grove-Button/
@@ -25,10 +26,12 @@
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
 * Example: File > Examples > AnalogReadSerial
 
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
+### Java on Raspberry Pi
+* TODO
+### Node.js on Raspberry Pi
+* TODO
+### Python on Raspberry Pi
+* Library: https://github.com/Seeed-Studio/grove.py
 
 ## Docs
 * http://wiki.seeedstudio.com/Grove-Light_Sensor/
@@ -42,10 +45,12 @@
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (build-in)
 * Example: File > Examples > AnalogReadSerial
 
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
+### Java on Raspberry Pi
+* TODO
+### Node.js on Raspberry Pi
+* TODO
+### Python on Raspberry Pi
+* Library: https://github.com/Seeed-Studio/grove.py
 
 ## Docs
 * http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
@@ -59,10 +64,12 @@
 * Library: https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
 * Example: File > Examples > Grove_Humidity_Temperature_Sensor-master > DHTtester
 
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
+### Java on Raspberry Pi
+* TODO
+### Node.js on Raspberry Pi
+* TODO
+### Python on Raspberry Pi
+* Library: https://github.com/Seeed-Studio/grove.py
 
 ## Docs
 * http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
@@ -75,10 +82,12 @@
 * Library: https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/ ([.zip](https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/archive/master.zip))
 * Example: File > Examples > Grove_Ultrasonic_Ranger-master > UltraDisOnSeeedSerialLcd
 
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
+### Java on Raspberry Pi
+* TODO
+### Node.js on Raspberry Pi
+* TODO
+### Python on Raspberry Pi
+* Library: https://github.com/Seeed-Studio/grove.py
 
 ## Docs
 * http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
