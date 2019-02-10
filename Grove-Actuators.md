@@ -1,4 +1,4 @@
-## 4-Digit Display
+# 4-Digit Display
 ## Buy
 * TODO
 
@@ -15,7 +15,7 @@
 ## Docs
 * http://wiki.seeedstudio.com/Grove-4-Digit_Display/
 
-## Buzzer
+# Buzzer
 ## Buy
 * TODO
 
@@ -32,7 +32,7 @@
 ## Docs
 * http://wiki.seeedstudio.com/Grove-Buzzer/
 
-## Chainable RGB LED
+# Chainable RGB LED
 ## Buy
 * TODO
 
