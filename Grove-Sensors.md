@@ -6,6 +6,7 @@ https://www.seeedstudio.com/Grove-Button-p-766.html
 http://wiki.seeedstudio.com/Grove-Button/
 
 ## Libraries
+https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/
 
 ## Pinout
 
