@@ -1,8 +1,8 @@
 ## Buy
 * https://www.adafruit.com/product/4062
 
-## Code with Arduino
-### Setup
+## Code
+### Setup for Arduino
 Step-by-step
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/arduino-bsp-setup
 
@@ -17,7 +17,7 @@ For experts
 * Tools > Board > Adafruit Bluefruit nRF52840 Feather Express
 * Tools > Port > ...
 
-Language reference
+### Use with Arduino
 * https://www.arduino.cc/reference/en/
 
 ## Pinout
