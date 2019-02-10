@@ -123,15 +123,6 @@
 * JS: TODO
 * Python: TODO
 
-## Examples
-### Arduino
-* TODO
-
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
-
 ## Libraries
 ### Arduino
 * TODO
