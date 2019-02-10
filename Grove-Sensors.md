@@ -6,16 +6,20 @@ https://www.seeedstudio.com/Grove-Button-p-766.html
 http://wiki.seeedstudio.com/Grove-Button/
 
 ## Examples
-* Arduino: https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/
-* Raspberry Pi Java: TODO
-* Raspberry Pi JS: TODO
-* Raspberry Pi Python: TODO
+Arduino
+* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/
+Raspberry Pi
+* Java: TODO
+* JS: TODO
+* Python: TODO
 
 ## Libraries
-* Arduino: no  library required
-* Raspberry Pi Java: TODO
-* Raspberry Pi JS: TODO
-* Raspberry Pi Python: TODO
+Arduino
+* no  library required
+Raspberry Pi
+* Java: TODO
+* JS: TODO
+* Python: TODO
 
 ## Pinout
 
