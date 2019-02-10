@@ -3,4 +3,4 @@
 ## Docs
 * https://docs.particle.io/datasheets/accessories/mesh-accessories/#grove-shield
 ## Pinout
-<img src="https://c1.staticflickr.com/5/4809/46259628264_2bba60a797_b.jpg"/>
+<img title="CC BY-SA tamberg.org" src="https://c1.staticflickr.com/5/4809/46259628264_2bba60a797_b.jpg"/>
