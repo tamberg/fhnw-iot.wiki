@@ -88,7 +88,7 @@
 
 ## Examples
 ### Arduino
-* TODO
+* File > Examples > Grove_Humidity_Temperature_Sensor-master > DHTtester
 
 ### Raspberry Pi
 * Java: TODO
@@ -98,7 +98,7 @@
 ## Libraries
 ## Examples
 ### Arduino
-* TODO
+* https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
 
 ### Raspberry Pi
 * Java: TODO
