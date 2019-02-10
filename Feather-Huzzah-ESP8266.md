@@ -24,4 +24,4 @@ Setup (for experts)
 
 ## Resources
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266
-* https://www.youtube.com/channel/UCu7_D0o48KbfhpEohoP7YSQ by [@spiessa](https://twitter.com/spiessa) (search for ESP8266)
+* https://www.youtube.com/channel/UCu7_D0o48KbfhpEohoP7YSQ by [@spiessa](https://twitter.com/spiessa)
