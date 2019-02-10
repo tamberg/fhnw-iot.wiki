@@ -2,26 +2,19 @@
 ## Buy
 * https://www.seeedstudio.com/Grove-Button-p-766.html
 
+## Code
+### Arduino
+* Library: https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
+* Example: File > Examples > Basics > DigitalReadSerial
+* Example: File > Examples > Digital > Button
+
+### Raspberry Pi
+* Java: TODO
+* JS: TODO
+* Python: TODO
+
 ## Docs
 * http://wiki.seeedstudio.com/Grove-Button/
-
-## Examples
-### Arduino
-* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/
-
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
-
-## Libraries
-### Arduino
-* no  library required
-
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
 
 ## Pinout
 
@@ -29,26 +22,18 @@
 ## Buy
 * https://www.seeedstudio.com/Grove-Light-Sensor-v1-2-p-2727.html
 
+## Code
+### Arduino
+* Library: https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
+* Example: File > Examples > AnalogReadSerial
+
+### Raspberry Pi
+* Java: TODO
+* JS: TODO
+* Python: TODO
+
 ## Docs
 * http://wiki.seeedstudio.com/Grove-Light_Sensor/
-
-## Examples
-### Arduino
-* https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/
-
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
-
-## Libraries
-### Arduino
-* no  library required
-
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
 
 ## Pinout
 
@@ -56,10 +41,7 @@
 ## Buy
 * https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html
 
-## Docs
-* http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
-
-## Examples
+## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/
 
@@ -68,14 +50,8 @@
 * JS: TODO
 * Python: TODO
 
-## Libraries
-### Arduino
-* no  library required
-
-### Raspberry Pi
-* Java: TODO
-* JS: TODO
-* Python: TODO
+## Docs
+* http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
 
 ## Pinout
 
@@ -83,22 +59,18 @@
 ## Buy
 * https://www.seeedstudio.com/Grove-Temp%26Humi-Sensor-p-745.html
 
-## Docs
-* http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
-
-## Examples
+## Code
 ### Arduino
-* File > Examples > Grove_Humidity_Temperature_Sensor-master > DHTtester
+* Library: https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
+* Example: File > Examples > Grove_Humidity_Temperature_Sensor-master > DHTtester
 
 ### Raspberry Pi
 * Java: TODO
 * JS: TODO
 * Python: TODO
 
-## Libraries
-## Examples
-### Arduino
-* https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
+## Docs
+* http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 
 ### Raspberry Pi
 * Java: TODO
