@@ -4,7 +4,7 @@
 ## Code
 ### Arduino
 Setup (step-by-step)
-* https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/using-arduino-ide
+* https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/arduino-bsp-setup
 
 Setup (for experts)
 * USB Driver for macOS, Windows: http://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
