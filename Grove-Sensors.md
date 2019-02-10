@@ -1,9 +1,9 @@
 # Button
 ## Buy
-https://www.seeedstudio.com/Grove-Button-p-766.html
+* https://www.seeedstudio.com/Grove-Button-p-766.html
 
 ## Docs
-http://wiki.seeedstudio.com/Grove-Button/
+* http://wiki.seeedstudio.com/Grove-Button/
 
 ## Examples
 ### Arduino
@@ -27,10 +27,10 @@ http://wiki.seeedstudio.com/Grove-Button/
 
 # Light Sensor v1.2
 ## Buy
-https://www.seeedstudio.com/Grove-Light-Sensor-v1-2-p-2727.html
+* https://www.seeedstudio.com/Grove-Light-Sensor-v1-2-p-2727.html
 
 ## Docs
-http://wiki.seeedstudio.com/Grove-Light_Sensor/
+* http://wiki.seeedstudio.com/Grove-Light_Sensor/
 
 ## Examples
 ### Arduino
@@ -47,10 +47,10 @@ http://wiki.seeedstudio.com/Grove-Light_Sensor/
 
 # Rotary Angle Sensor
 ## Buy
-https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html
+* https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html
 
 ## Docs
-http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
+* http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
 
 ## Examples
 ### Arduino
@@ -67,10 +67,10 @@ http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
 
 # Temperature & Humidity Sensor
 ## Buy
-https://www.seeedstudio.com/Grove-Temp%26Humi-Sensor-p-745.html
+* https://www.seeedstudio.com/Grove-Temp%26Humi-Sensor-p-745.html
 
 ## Docs
-http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
+* http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 
 ## Examples
 ### Arduino
@@ -87,10 +87,10 @@ http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 
 # Ultrasonic Ranger
 ## Buy
-https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html
+* https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html
 
 ## Docs
-http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
+* http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
 
 ## Examples
 ### Arduino
