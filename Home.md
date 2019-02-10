@@ -17,6 +17,7 @@
 ### Extensions
 * [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN
 * [Grove Shield for Feather](./Grove-Shield-for-Feather)
+* [Grove Base for Raspberry Pi](./Grove-Base-for-Raspberry-Pi)
 
 ### Sensors
 * [Grove Sensors](./Grove-Sensors)
