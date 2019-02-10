@@ -9,7 +9,7 @@ Setup (step-by-step)
 Setup (for experts)
 * USB Driver for macOS, Windows: http://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 * On macOS, after install, go to System Preferences > Security & Privacy > General > Allow ...
-* On macOS 10.12.6 Sierra or higher, if above does not work, try this legacy version of the USB driver: http://community.silabs.com/t5/Interface-Knowledge-Base/Legacy-OS-Software-and-Driver-Packages/ta-p/182585
+* On macOS 10.12.6 Sierra or higher, if above does not work, try: http://community.silabs.com/t5/Interface-Knowledge-Base/Legacy-OS-Software-and-Driver-Packages/ta-p/182585
 * Preferences > Additional Boards Manager URL: ```http://arduino.esp8266.com/stable/package_esp8266com_index.json```
 * Tools > Board > Boards Manager... > esp8266 by ESP8266 Community
 * Tools > Board > Adafruit Feather HUZZAH ESP8266
