@@ -5,6 +5,7 @@
 ## Code
 ### Arduino
 * Library: https://github.com/Seeed-Studio/Grove_4Digital_Display/ ([.zip](https://github.com/Seeed-Studio/Grove_4Digital_Display/archive/master.zip))
+* Example: File > Examples > Grove_4Digital_Display > ...
 ### Java on Raspberry Pi
 * TODO
 ### Node.js on Raspberry Pi
