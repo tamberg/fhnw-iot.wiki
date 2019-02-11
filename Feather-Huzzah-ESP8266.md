@@ -1,4 +1,4 @@
-### Buy
+## Buy
 * https://www.adafruit.com/product/3213 (w/ stacking headers)
 
 ## Use with Arduino
