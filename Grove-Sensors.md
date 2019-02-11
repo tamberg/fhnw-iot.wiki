@@ -1,4 +1,6 @@
 # Button
+## Buy
+* https://www.seeedstudio.com/Grove-Button-p-766.html
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
@@ -11,10 +13,7 @@
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
-### Docs
 * http://wiki.seeedstudio.com/Grove-Button/
-### Shops
-* https://www.seeedstudio.com/Grove-Button-p-766.html
 
 # Light Sensor v1.2
 ## Code
