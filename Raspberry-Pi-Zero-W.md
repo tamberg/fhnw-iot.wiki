@@ -1,5 +1,5 @@
 ## Buy
-* https://www.raspberrypi.org/products/raspberry-pi-zero-w/
+* https://www.raspberrypi.org/products/raspberry-pi-zero-w/ (~15$)
 
 ## Setup
 ### IMG to SD card
