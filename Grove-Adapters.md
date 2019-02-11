@@ -12,7 +12,7 @@
 
 # Grove Base Hat for Raspberry Pi
 ## Buy
-* https://www.seeedstudio.com/Grove-Base-Hat-for-Raspberry-Pi-Zero-p-3187.html (~$9)
+* https://www.seeedstudio.com/Grove-Base-Hat-for-Raspberry-Pi-Zero-p-3187.html (~9$)
 
 ## Code
 ### Python on Raspberry Pi
