@@ -1,6 +1,6 @@
 # Button
 ## Buy
-* https://www.seeedstudio.com/Grove-Button-p-766.html
+* https://www.seeedstudio.com/Grove-Button-p-766.html (~2$)
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
@@ -17,7 +17,7 @@
 
 # Light Sensor v1.2
 ## Buy
-* https://www.seeedstudio.com/Grove-Light-Sensor-v1-2-p-2727.html
+* https://www.seeedstudio.com/Grove-Light-Sensor-v1-2-p-2727.html (~3$)
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
@@ -29,7 +29,7 @@
 
 # Rotary Angle Sensor
 ## Buy
-* https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html
+* https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html (~3$)
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
@@ -41,7 +41,7 @@
 
 # Temperature & Humidity Sensor
 ## Buy
-* https://www.seeedstudio.com/Grove-Temp%26Humi-Sensor-p-745.html
+* https://www.seeedstudio.com/Grove-Temp%26Humi-Sensor-p-745.html (~3$)
 ## Code
 ### Arduino
 * Library: https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
