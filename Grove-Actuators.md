@@ -32,7 +32,7 @@
 
 ## Code
 ### Arduino
-* Library: https://github.com/pjpmarques/ChainableLED
+* Library: https://github.com/pjpmarques/ChainableLED ([.zip](https://github.com/pjpmarques/ChainableLED/archive/master.zip))
 * Example: File > Examples > ChainableLED > ...
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
