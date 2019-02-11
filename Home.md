@@ -1,5 +1,5 @@
 # IoT Engineering Wiki
-Found a typo or something missing? Please [submit an issue](./../issues).
+Found a typo or something missing? [Submit an issue](./../issues).
 ## Development Tools
 
 * [Arduino](./Arduino)
