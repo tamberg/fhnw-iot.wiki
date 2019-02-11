@@ -40,7 +40,8 @@
 
 ## Code
 ### Arduino
-* TODO
+* Library: https://github.com/pjpmarques/ChainableLED
+* Example: File > Examples > ChainableLED > ...
 ### Java on Raspberry Pi
 * TODO
 ### Node.js on Raspberry Pi
