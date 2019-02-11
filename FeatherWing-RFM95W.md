@@ -10,7 +10,7 @@
 ## Pinout
 * https://learn.adafruit.com/radio-featherwing/pinouts
 <img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/035/100/large1024/feather_pinouts.jpg?1472066203"/>
-See also [SPI control pins](https://learn.adafruit.com/radio-featherwing/pinouts#spi-control-pins-flexible-2-4), e.g.
+See also [SPI control pins](https://learn.adafruit.com/radio-featherwing/pinouts#spi-control-pins-flexible-2-4) , e.g.
 <img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/035/103/large1024/feather_wiring.jpg?1472066452"/>
 
 ## Resources
