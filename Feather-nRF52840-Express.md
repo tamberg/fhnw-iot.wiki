@@ -1,5 +1,5 @@
 ## Buy
-* https://www.adafruit.com/product/4062
+* https://www.adafruit.com/product/4062 (~25$)
 ## Code
 ### Arduino
 #### Setup (step-by-step)
