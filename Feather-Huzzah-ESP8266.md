@@ -17,7 +17,7 @@
 * Tools > Board > Upload Speed > 115200
 * Tools > Port > ...
 
-### Arduino Language reference
+### Arduino Language Reference
 * https://www.arduino.cc/reference/en/
 
 ## Pinout
