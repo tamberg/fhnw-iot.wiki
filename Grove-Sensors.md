@@ -39,7 +39,7 @@
 ## Resources
 ### Docs
 * http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
-## Shops
+### Shops
 * https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html
 
 # Temperature & Humidity Sensor
@@ -52,7 +52,7 @@
 ## Resources
 ### Docs
 * http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
-## Shops
+### Shops
 * https://www.seeedstudio.com/Grove-Temp%26Humi-Sensor-p-745.html
 
 # Ultrasonic Ranger
@@ -65,5 +65,5 @@
 ## Resources
 ### Docs
 * http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
-## Shops
+### Shops
 * https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html
