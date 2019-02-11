@@ -1,4 +1,4 @@
-## Arduino IDE
+## Installing the IDE
 * https://www.arduino.cc/en/Main/Software > Download
 
 ## Installing a Library
