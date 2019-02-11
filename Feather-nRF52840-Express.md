@@ -1,10 +1,11 @@
 ## Buy
 * https://www.adafruit.com/product/4062
 ## Code
-### Arduino Setup (step-by-step)
+### Arduino Setup
+#### Step-by-step
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/arduino-bsp-setup
 
-### Arduino Setup (for experts)
+#### For experts
 * Preferences > Additional Boards Manager URL: ```https://www.adafruit.com/package_adafruit_index.json```
 * Tools > Board > Boards Manager... > Adafruit nRF52 by Adafruit
 * Linux only:
