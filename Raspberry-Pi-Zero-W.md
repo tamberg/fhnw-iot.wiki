@@ -63,7 +63,6 @@ Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis
 ### Docs
 * https://www.raspberrypi.org/products/raspberry-pi-zero-w/
 ### Shops
-## Buy
 * https://www.raspberrypi.org/products/
 * https://www.pi-shop.ch/raspberry-pi-zero-wh-header-geloetet
 * https://www.brack.ch/sertronics-entwicklerboard-734532
