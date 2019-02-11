@@ -1,6 +1,6 @@
-## Installing the VS Code IDE
+## Install the VS Code IDE
 https://code.visualstudio.com/
-## For Arduino
+## Develop for Arduino
 https://medium.com/home-wireless/use-visual-studio-code-for-arduino-2d0cf4c1760b
-## For Raspberry Pi
+## Develop for Raspberry Pi
 https://thisdavej.com/using-visual-studio-code-with-a-raspberry-pi-raspbian/
