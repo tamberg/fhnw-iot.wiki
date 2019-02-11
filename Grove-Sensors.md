@@ -65,5 +65,5 @@
 ## Resources
 ### Docs
 * http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
-## Buy
+## Shops
 * https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html
