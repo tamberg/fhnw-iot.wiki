@@ -5,7 +5,8 @@
 ## Code
 ### Arduino
 * TODO
-
+### Python
+* https://learn.adafruit.com/using-lorawan-and-the-things-network-with-circuitpython
 ## Pinout
 * TODO
 
