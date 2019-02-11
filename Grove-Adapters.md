@@ -1,6 +1,6 @@
 # Grove Shield for Feather
 ## Buy
-* https://store.particle.io/products/grove-starter-kit?variant=13981942612037
+* https://store.particle.io/products/grove-starter-kit?variant=13981942612037 (~35$ incl. sensors)
 ## Code
 ### Arduino
 * See [sensors](./Grove-Sensors) & [actuators](./Grove-Actuators)
