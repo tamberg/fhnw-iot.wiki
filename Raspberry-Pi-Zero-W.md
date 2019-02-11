@@ -1,6 +1,8 @@
 ## Buy
 * https://www.raspberrypi.org/products/
 * https://www.brack.ch/sertronics-entwicklerboard-734532
+    * https://www.brack.ch/kingston-microsdhc-karte-mobility-166751
+    * https://www.brack.ch/delock-usb-2-0-kabel-a-microb-430829
 * https://www.pi-shop.ch/raspberry-pi-zero-wh-header-geloetet
 ## Setup
 ### IMG to SD card
