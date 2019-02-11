@@ -2,7 +2,7 @@
 
 ## Setup
 ### IMG to SD card
-https://www.raspberrypi.org/downloads/raspbian/ > Download [Jessie Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) > Unzip IMG
+https://www.raspberrypi.org/downloads/raspbian/ > Download [Stretch Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) > Unzip IMG
 
 Download a tool (file copy won't work) to burn the IMG to a SD card
 - https://etcher.io/ (MacOS, Windows, Linux)
