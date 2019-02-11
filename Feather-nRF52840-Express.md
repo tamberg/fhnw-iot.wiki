@@ -19,7 +19,7 @@ For experts
 
 ### Use with Arduino
 * https://www.arduino.cc/reference/en/
-* Library: 
+* Library: https://github.com/adafruit/Adafruit_nRF52_Arduino ([.zip](https://github.com/adafruit/Adafruit_nRF52_Arduino/releases/latest))
 * File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
 
 ## Pinout
