@@ -41,7 +41,7 @@
 
 # Temperature & Humidity Sensor
 ## Buy
-* https://www.seeedstudio.com/Grove-Temp%26Humi-Sensor-p-745.html (~3$)
+* https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-DHT1-p-745.html (~6$)
 ## Code
 ### Arduino
 * Library: https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
