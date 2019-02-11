@@ -1,5 +1,8 @@
 ## Arduino IDE
 * https://www.arduino.cc/en/Main/Software > Download
 
-## Arduino Language Reference
+## Language Reference
 * https://www.arduino.cc/reference/en/
+
+## Installing a Library
+* https://www.arduino.cc/en/Guide/Libraries
