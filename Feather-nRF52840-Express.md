@@ -21,7 +21,7 @@
 * https://www.arduino.cc/reference/en/
 #### BLE Library
 * Library: https://github.com/adafruit/Adafruit_nRF52_Arduino ([.zip](https://github.com/adafruit/Adafruit_nRF52_Arduino/releases/latest))
-* File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
+* Example: File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
 
 ## Pinout
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts
