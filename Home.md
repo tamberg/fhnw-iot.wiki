@@ -1,4 +1,6 @@
 # IoT Engineering Wiki
+The Wiki contains hardware instructions which are referenced by lessons.
+
 Found a typo or something missing? [Submit an issue](./../issues).
 ## Development Tools
 
