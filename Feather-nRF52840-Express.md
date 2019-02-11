@@ -1,12 +1,11 @@
 ## Buy
 * https://www.adafruit.com/product/4062
 
-## Code
-### Arduino
-#### Setup step-by-step
+## Setup
+### Arduino (step-by-step)
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/arduino-bsp-setup
 
-#### Setup for experts
+### Arduino (for experts)
 * Preferences > Additional Boards Manager URL: ```https://www.adafruit.com/package_adafruit_index.json```
 * Tools > Board > Boards Manager... > Adafruit nRF52 by Adafruit
 * Linux only:
@@ -17,7 +16,8 @@
 * Tools > Board > Adafruit Bluefruit nRF52840 Feather Express
 * Tools > Port > ...
 
-#### Libraries
+## Code
+### Arduino
 * https://www.arduino.cc/reference/en/
 * Library: https://github.com/adafruit/Adafruit_nRF52_Arduino ([.zip](https://github.com/adafruit/Adafruit_nRF52_Arduino/releases/latest))
 * File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
