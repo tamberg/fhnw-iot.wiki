@@ -1,9 +1,10 @@
+## Buy
+* https://www.adafruit.com/product/4062
 ## Code
-### Arduino
-#### Setup (step-by-step)
+### Arduino Setup (step-by-step)
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/arduino-bsp-setup
 
-#### Setup (for experts)
+### Arduino Setup (for experts)
 * Preferences > Additional Boards Manager URL: ```https://www.adafruit.com/package_adafruit_index.json```
 * Tools > Board > Boards Manager... > Adafruit nRF52 by Adafruit
 * Linux only:
@@ -14,9 +15,9 @@
 * Tools > Board > Adafruit Bluefruit nRF52840 Feather Express
 * Tools > Port > ...
 
-#### Language reference
+### Arduino Language reference
 * https://www.arduino.cc/reference/en/
-#### BLE Library
+### Arduino Library for BLE
 * Library: https://github.com/adafruit/Adafruit_nRF52_Arduino ([.zip](https://github.com/adafruit/Adafruit_nRF52_Arduino/releases/latest))
 * Example: File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
 
@@ -26,9 +27,5 @@
 <img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/046/248/large1024/microcontrollers_Feather_NRF52_Pinout_v1.2-1.png?1504885794"/>
 
 ## Resources
-### Buy
-* https://www.adafruit.com/product/4062
-### Docs
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather ([.pdf](https://cdn-learn.adafruit.com/downloads/pdf/introducing-the-adafruit-nrf52840-feather.pdf))
-### Tools
 * https://github.com/adafruit/Fritzing-Library/ (for documentation of breadboard projects)
