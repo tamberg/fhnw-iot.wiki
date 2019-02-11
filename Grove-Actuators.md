@@ -6,8 +6,8 @@
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
-* Buy: https://www.seeedstudio.com/grove-4digital-display-p-1198.html
 * Docs: http://wiki.seeedstudio.com/Grove-4-Digit_Display/
+* Buy: https://www.seeedstudio.com/grove-4digital-display-p-1198.html
 
 # Buzzer
 ## Code
