@@ -9,6 +9,7 @@
 * https://learn.adafruit.com/using-lorawan-and-the-things-network-with-circuitpython
 ## Pinout
 * https://learn.adafruit.com/radio-featherwing/pinouts
+<img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/035/100/large1024/feather_pinouts.jpg?1472066203"/>
 
 ## Resources
 * https://blog.werktag.io/posts/adafruit-feather-m0-lora-on-ttn/
