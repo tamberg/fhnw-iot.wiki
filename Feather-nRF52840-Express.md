@@ -1,6 +1,3 @@
-## Buy
-* https://www.adafruit.com/product/4062
-
 ## Code
 ### Arduino
 #### Setup (step-by-step)
@@ -31,3 +28,6 @@
 ## Resources
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather ([.pdf](https://cdn-learn.adafruit.com/downloads/pdf/introducing-the-adafruit-nrf52840-feather.pdf))
 * https://github.com/adafruit/Fritzing-Library/ (for documentation of breadboard projects)
+
+## Shop
+* https://www.adafruit.com/product/4062
