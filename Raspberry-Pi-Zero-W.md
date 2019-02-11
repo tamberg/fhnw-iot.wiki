@@ -1,7 +1,5 @@
 ## Buy
 
-## Code
-
 ## Setup
 ### IMG to SD card
 https://www.raspberrypi.org/downloads/raspbian/ > Download [Jessie Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) > Unzip IMG
