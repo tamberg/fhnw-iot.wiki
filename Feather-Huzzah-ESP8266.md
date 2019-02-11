@@ -1,4 +1,4 @@
-## Arduino
+## Developing with Arduino
 ### Setup (step-by-step)
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/using-arduino-ide
 
