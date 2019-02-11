@@ -22,7 +22,8 @@
 
 ## Code
 ### Arduino
-* TODO
+* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/ (built-in)
+* Example: File > Examples > Basics > Blink (replace LED_BUILT_IN with GPIO number)
 ### Java on Raspberry Pi
 * TODO
 ### Node.js on Raspberry Pi
