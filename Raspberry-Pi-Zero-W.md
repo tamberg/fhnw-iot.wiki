@@ -1,5 +1,6 @@
 ## Buy
-
+* https://www.raspberrypi.org/products/
+* https://www.pi-shop.ch/raspberry-pi-zero-wh-header-geloetet
 ## Setup
 ### IMG to SD card
 https://www.raspberrypi.org/downloads/raspbian/ > Download [Stretch Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) > Unzip IMG
