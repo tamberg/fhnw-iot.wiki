@@ -53,7 +53,7 @@
 
 # Ultrasonic Ranger
 ## Buy
-* https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html
+* https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html (~4$)
 ## Code
 ### Arduino
 * Library: https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/ ([.zip](https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/archive/master.zip))
