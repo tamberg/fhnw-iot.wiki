@@ -1,7 +1,7 @@
 ## Buy
 * https://www.adafruit.com/product/3213 (w/ stacking headers)
 
-## Use with Arduino
+## Code with Arduino
 ### Setup (step-by-step)
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/using-arduino-ide
 
