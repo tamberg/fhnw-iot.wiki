@@ -1,6 +1,6 @@
 # Grove Shield for Feather
 ## Buy
-* https://store.particle.io/products/grove-starter-kit?variant=13981942612037 (~35$ incl. sensors)
+* https://store.particle.io/products/grove-starter-kit?variant=13981942612037 (Kit ~35$)
 ## Code
 ### Arduino
 * See [sensors](./Grove-Sensors) & [actuators](./Grove-Actuators)
@@ -12,7 +12,7 @@
 
 # Grove Base Hat for Raspberry Pi
 ## Buy
-* https://www.seeedstudio.com/Grove-Base-Hat-for-Raspberry-Pi-Zero-p-3187.html
+* https://www.seeedstudio.com/Grove-Base-Hat-for-Raspberry-Pi-Zero-p-3187.html (~$9)
 
 ## Code
 ### Python on Raspberry Pi
