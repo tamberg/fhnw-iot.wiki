@@ -61,5 +61,4 @@
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
-### Docs
 * http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
