@@ -1,6 +1,6 @@
 # 4-Digit Display
 ## Buy
-* TODO
+* https://www.seeedstudio.com/grove-4digital-display-p-1198.html
 
 ## Code
 ### Arduino
@@ -17,7 +17,7 @@
 
 # Buzzer
 ## Buy
-* TODO
+* https://www.seeedstudio.com/Grove-Buzzer-p-768.html
 
 ## Code
 ### Arduino
@@ -34,7 +34,7 @@
 
 # Chainable RGB LED
 ## Buy
-* TODO
+* https://www.seeedstudio.com/Grove-Chainable-RGB-Led-V2-0-p-2903.html
 
 ## Code
 ### Arduino
