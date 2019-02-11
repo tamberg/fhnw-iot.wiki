@@ -42,7 +42,7 @@
 
 ## Code
 ### Arduino
-* https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (build-in)
+* https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
 * Example: File > Examples > AnalogReadSerial
 
 ### Java on Raspberry Pi
