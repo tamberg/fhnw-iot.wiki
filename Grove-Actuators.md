@@ -1,6 +1,6 @@
 # 4-Digit Display
 ## Buy
-* https://www.seeedstudio.com/grove-4digital-display-p-1198.html
+* https://www.seeedstudio.com/Grove-4-Digit-Display-p-1198.html (~6$)
 ## Code
 ### Arduino
 * Library: https://github.com/Seeed-Studio/Grove_4Digital_Display/ ([.zip](https://github.com/Seeed-Studio/Grove_4Digital_Display/archive/master.zip))
@@ -12,7 +12,7 @@
 
 # Buzzer
 ## Buy
-* https://www.seeedstudio.com/Grove-Buzzer-p-768.html
+* https://www.seeedstudio.com/Grove-Buzzer-p-768.html (~2$)
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/ (built-in)
@@ -24,7 +24,7 @@
 
 # Chainable RGB LED
 ## Buy
-* https://www.seeedstudio.com/Grove-Chainable-RGB-Led-V2-0-p-2903.html
+* https://www.seeedstudio.com/Grove-Chainable-RGB-Led-V2-0-p-2903.html (~6$)
 ## Code
 ### Arduino
 * Library: https://github.com/pjpmarques/ChainableLED ([.zip](https://github.com/pjpmarques/ChainableLED/archive/master.zip))
