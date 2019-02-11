@@ -8,7 +8,7 @@
 ### Python
 * https://learn.adafruit.com/using-lorawan-and-the-things-network-with-circuitpython
 ## Pinout
-* TODO
+* https://learn.adafruit.com/radio-featherwing/pinouts
 
 ## Resources
 * https://blog.werktag.io/posts/adafruit-feather-m0-lora-on-ttn/
