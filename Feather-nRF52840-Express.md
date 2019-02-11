@@ -16,9 +16,10 @@
 * Tools > Board > Adafruit Bluefruit nRF52840 Feather Express
 * Tools > Port > ...
 
-### Arduino Language reference
+### Arduino Language
 * https://www.arduino.cc/reference/en/
-### Arduino Library for BLE
+### Arduino Libraries
+#### BLE
 * Library: https://github.com/adafruit/Adafruit_nRF52_Arduino ([.zip](https://github.com/adafruit/Adafruit_nRF52_Arduino/releases/latest))
 * Example: File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
 
