@@ -19,6 +19,8 @@ For experts
 
 ### Use with Arduino
 * https://www.arduino.cc/reference/en/
+* Library: 
+* File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
 
 ## Pinout
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts
