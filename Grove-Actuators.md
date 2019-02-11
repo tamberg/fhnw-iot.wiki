@@ -8,7 +8,7 @@
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
-* Docs: http://wiki.seeedstudio.com/Grove-4-Digit_Display/
+* http://wiki.seeedstudio.com/Grove-4-Digit_Display/
 
 # Buzzer
 ## Buy
@@ -20,7 +20,7 @@
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
-* Docs: http://wiki.seeedstudio.com/Grove-Buzzer/
+* http://wiki.seeedstudio.com/Grove-Buzzer/
 
 # Chainable RGB LED
 ## Buy
@@ -32,4 +32,4 @@
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
-* Docs: http://wiki.seeedstudio.com/Grove-Chainable_RGB_LED/
+* http://wiki.seeedstudio.com/Grove-Chainable_RGB_LED/
