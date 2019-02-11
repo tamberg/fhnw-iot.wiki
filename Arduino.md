@@ -4,5 +4,5 @@
 ## Installing a Library
 * https://www.arduino.cc/en/Guide/Libraries
 
-## Language Reference
+## Language
 * https://www.arduino.cc/reference/en/
