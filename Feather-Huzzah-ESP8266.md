@@ -1,5 +1,5 @@
 ## Buy
-* https://www.adafruit.com/product/3213 (w/ stacking headers)
+* https://www.adafruit.com/product/3213 (w/ stacking headers, ~20$)
 
 ## Code
 ### Arduino Setup (step-by-step)
