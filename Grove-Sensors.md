@@ -13,7 +13,7 @@
 ## Resources
 ### Docs
 * http://wiki.seeedstudio.com/Grove-Button/
-## Shops
+### Shops
 * https://www.seeedstudio.com/Grove-Button-p-766.html
 
 # Light Sensor v1.2
