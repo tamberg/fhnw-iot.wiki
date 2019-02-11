@@ -1,8 +1,9 @@
-## Arduino
-### Setup (step-by-step)
+## Code
+### Arduino
+#### Setup (step-by-step)
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/using-arduino-ide
 
-### Setup (for experts)
+#### Setup (for experts)
 * USB Driver for macOS, Windows: http://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 * On macOS, after install, go to System Preferences > Security & Privacy > General > Allow ...
 * On macOS 10.12.6 Sierra or higher, if above does not work, try this USB driver legacy version: http://community.silabs.com/t5/Interface-Knowledge-Base/Legacy-OS-Software-and-Driver-Packages/ta-p/182585
@@ -14,7 +15,7 @@
 * Tools > Board > Upload Speed > 115200
 * Tools > Port > ...
 
-### Language reference
+#### Language reference
 * https://www.arduino.cc/reference/en/
 
 ## Pinout
