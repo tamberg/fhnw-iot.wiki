@@ -19,14 +19,14 @@ Found a typo or something missing? Please [submit an issue](./../issues).
 * [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather)
 * [Grove Base Hat for Raspberry Pi](./Grove-Adapters#grove-base-hat-for-raspberry-pi)
 
-### Grove [Sensors](./Grove-Sensors)
+### Grove Sensors
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
 * [Light Sensor v1.2](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#light-sensor-v12)
 * [Rotary Angle Sensor](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#rotary-angle-sensor)
 * [Temperature & Humidity Sensor](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#temperature--humidity-sensor)
 * [Ultrasonic Ranger](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#ultrasonic-ranger)
 
-### Grove [Actuators](./Grove-Actuators)
+### Grove Actuators
 * [4-Digit Display](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#4-digit-display)
 * [Buzzer](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#buzzer)
 * [Chainable RGB LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#chainable-rgb-led)
