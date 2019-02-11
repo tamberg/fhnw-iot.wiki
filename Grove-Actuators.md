@@ -24,10 +24,6 @@
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/ (built-in)
 * Example: File > Examples > Basics > Blink (replace LED_BUILTIN with GPIO number)
-### Java on Raspberry Pi
-* TODO
-### Node.js on Raspberry Pi
-* TODO
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 
@@ -42,10 +38,6 @@
 ### Arduino
 * Library: https://github.com/pjpmarques/ChainableLED
 * Example: File > Examples > ChainableLED > ...
-### Java on Raspberry Pi
-* TODO
-### Node.js on Raspberry Pi
-* TODO
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 
