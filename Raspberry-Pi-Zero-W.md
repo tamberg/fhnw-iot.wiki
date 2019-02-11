@@ -1,1 +1,65 @@
-## TODO
+## Buy
+
+## Code
+
+## Setup
+### IMG to SD card
+https://www.raspberrypi.org/downloads/raspbian/ > Download [Jessie Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) > Unzip IMG
+
+Download a tool (file copy won't work) to burn the IMG to a SD card
+- https://etcher.io/ (MacOS, Windows, Linux)
+- https://github.com/RayViljoen/Raspberry-PI-SD-Installer-OS-X (Mac OSX, /dev/disk2s1)
+- https://fedoraproject.org/wiki/Fedora_ARM_Installer#Download_.26_Install_-_1.1.1-8 (Windows)
+
+Then, add a (empty) file called `ssh` to the `boot` partition of the SD card, to [enable SSH](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel/)
+
+    $ cd /Volumes/boot
+    $ touch ssh
+
+And, to enable [access via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/) append `dtoverlay=dwc2` to `config.txt` with
+
+    $ nano config.txt
+    $ cat config.txt
+    …
+    dtoverlay=dwc2
+
+Also for access via USB, add `modules-load=dwc2,g_ether` after `rootwait` in `cmdline.txt`
+
+    $ nano cmdline.txt
+    $ cat cmdline.txt
+    … rootwait modules-load=dwc2,g_ether …
+
+### Find your Pi
+With _ifconfig_ (or _ipconfig_ on Windows)
+
+    $ ifconfig
+    en0: flags…
+        ether…
+        inet6…
+        inet 192.168.0.23
+        …
+
+And [nmap](https://nmap.org/download.html), using your local IP
+
+    $ nmap 192.168.0.0-255 -p22
+    Nmap scan report for 192.168.0.42
+    …
+    22/tcp open  ssh
+
+Or, to find your Pi Zero via USB (if Internet Sharing is enabled), type
+
+    $ dns-sd -G v4 raspberrypi.local
+
+### Access your Pi
+With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _raspberry_
+
+    $ ssh pi@192.168.0.42
+
+Or, via USB, if there's only one Pi
+
+    $ ssh pi@raspberrypi.local
+
+Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis-serial-console-with-an-ftdi-breakout-board/) (up to Pi 2, or with [this fix for Pi 3](http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/)).
+
+    3V3 (!), Pin 6 = GND, 8 = TX, 10 = RX
+
