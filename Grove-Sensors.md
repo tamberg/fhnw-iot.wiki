@@ -16,6 +16,8 @@
 * http://wiki.seeedstudio.com/Grove-Button/
 
 # Light Sensor v1.2
+## Buy
+* https://www.seeedstudio.com/Grove-Light-Sensor-v1-2-p-2727.html
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
@@ -23,12 +25,11 @@
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
-### Docs
 * http://wiki.seeedstudio.com/Grove-Light_Sensor/
-### Shops
-* https://www.seeedstudio.com/Grove-Light-Sensor-v1-2-p-2727.html
 
 # Rotary Angle Sensor
+## Buy
+* https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
@@ -36,12 +37,11 @@
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
-### Docs
 * http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
-### Shops
-* https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html
 
 # Temperature & Humidity Sensor
+## Buy
+* https://www.seeedstudio.com/Grove-Temp%26Humi-Sensor-p-745.html
 ## Code
 ### Arduino
 * Library: https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
@@ -49,12 +49,11 @@
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
-### Docs
 * http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
-### Shops
-* https://www.seeedstudio.com/Grove-Temp%26Humi-Sensor-p-745.html
 
 # Ultrasonic Ranger
+## Buy
+* https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html
 ## Code
 ### Arduino
 * Library: https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/ ([.zip](https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/archive/master.zip))
@@ -64,5 +63,3 @@
 ## Resources
 ### Docs
 * http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
-### Shops
-* https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html
