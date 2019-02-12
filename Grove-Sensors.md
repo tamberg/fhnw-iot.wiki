@@ -30,7 +30,7 @@
 * http://wiki.seeedstudio.com/Grove-Light_Sensor/
 
 # Rotary Angle Sensor
-<img title="(c) seeed.com" width="150" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_m.jpg"/>
+<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_m.jpg"/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html (~3$)
