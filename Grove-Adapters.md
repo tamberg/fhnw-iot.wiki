@@ -24,8 +24,8 @@ I2C_1 SDA|SDA|SDA
 I2C_1 SCL|SCL|SCL
 I2C_2 SDA|SDA|SDA
 I2C_2 SCL|SCL|SCL
-TX |?  |?
-RX |?  |?
+TX |?  |TX
+RX |?  |RX
 
 ## Resources
 * https://docs.particle.io/datasheets/accessories/mesh-accessories/#grove-shield
