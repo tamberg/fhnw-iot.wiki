@@ -6,6 +6,7 @@
 * See [sensors](./Grove-Sensors) & [actuators](./Grove-Actuators)
 ## Pinout
 <img title="CC BY-SA tamberg.org" src="https://c1.staticflickr.com/5/4809/46259628264_2bba60a797_b.jpg"/>
+
 ### Mapping
 Grove|ESP8266|nRF52840
 :---|:---|:---
