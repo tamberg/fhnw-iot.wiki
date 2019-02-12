@@ -19,6 +19,25 @@
 * Library: https://github.com/Seeed-Studio/grove.py
 
 ## Pinout
+Grove|ESP8266|nRF52840
+---|---|---
+A0 |?  |?
+A1 |?  |?
+A2 |?  |?
+A3 |?  |?
+A4 |?  |?
+A5 |?  |?
+D2 |?  |?
+D3 |?  |?
+D4 |?  |?
+D5 |?  |?
+I2C_1 SDA|SDA|SDA
+I2C_1 SCL|SCL|SCL
+I2C_2 SDA|SDA|SDA
+I2C_2 SCL|SCL|SCL
+TX |?  |?
+RX |?  |?
+
 <img title="Image (c) seeedstudio.com" src="https://c2.staticflickr.com/8/7908/46322891174_50bf281b14_o.jpg"/>
 
 ## Resources
