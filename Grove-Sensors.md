@@ -19,6 +19,8 @@
 * http://wiki.seeedstudio.com/Grove-Button/
 
 # Light Sensor v1.2
+<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7904/47017455272_85d562ebc7_m.jpg"/>
+
 ## Buy
 * https://www.seeedstudio.com/Grove-Light-Sensor-v1-2-p-2727.html (~3$)
 ## Code
