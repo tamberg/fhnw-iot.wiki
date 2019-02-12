@@ -1,5 +1,4 @@
 # Button
-<img title="(c) seeed.com" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_q.jpg"/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Button-p-766.html (~2$)
@@ -31,6 +30,8 @@
 * http://wiki.seeedstudio.com/Grove-Light_Sensor/
 
 # Rotary Angle Sensor
+<img title="(c) seeed.com" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_q.jpg"/>
+
 ## Buy
 * https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html (~3$)
 ## Code
