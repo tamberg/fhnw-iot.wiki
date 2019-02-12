@@ -11,7 +11,7 @@
 * On macOS, after install, go to System Preferences > Security & Privacy > General > Allow ...
 * On macOS 10.12.6 Sierra or higher, if above does not work, try this USB driver legacy version: http://community.silabs.com/t5/Interface-Knowledge-Base/Legacy-OS-Software-and-Driver-Packages/ta-p/182585
 * Preferences > Additional Boards Manager URL: ```http://arduino.esp8266.com/stable/package_esp8266com_index.json```
-* Tools > Board > Boards Manager... > esp8266 by ESP8266 Community
+* Tools > Board > Boards Manager... > esp8266 by ESP8266 Community > (v2.4.2) > Install
 * Tools > Board > Adafruit Feather HUZZAH ESP8266
 * Tools > Board > Flash Size > 4M (3M SPIFFS)
 * Tools > Board > CPU frequency > 80 MHz
