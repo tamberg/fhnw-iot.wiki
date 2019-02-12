@@ -61,7 +61,7 @@
 * http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 
 # Ultrasonic Ranger
-<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7920/47069566171_55329078d0.jpg"/>
+<img title="(c) seeedstudio.com" width="300" src="https://c2.staticflickr.com/8/7920/47069566171_55329078d0.jpg"/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html (~4$)
