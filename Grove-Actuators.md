@@ -23,7 +23,8 @@
 * http://wiki.seeedstudio.com/Grove-Buzzer/
 
 # Chainable RGB LED
-https://c2.staticflickr.com/8/7896/47017600302_6767c123de.jpg
+<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7896/47017600302_6767c123de.jpg"/>
+
 ## Buy
 * https://www.seeedstudio.com/Grove-Chainable-RGB-Led-V2-0-p-2903.html (~6$)
 ## Code
