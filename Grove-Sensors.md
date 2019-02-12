@@ -1,4 +1,5 @@
 # Button
+<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_m.jpg"/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Button-p-766.html (~2$)
@@ -44,6 +45,8 @@
 * http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
 
 # Temperature & Humidity Sensor
+<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_m.jpg"/>
+
 ## Buy
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-DHT1-p-745.html (~6$)
 ## Code
@@ -56,6 +59,8 @@
 * http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 
 # Ultrasonic Ranger
+<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_m.jpg"/>
+
 ## Buy
 * https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html (~4$)
 ## Code
