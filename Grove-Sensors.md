@@ -13,7 +13,8 @@
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Pinout
-<img title="(c) seeed.com" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_m.jpg"/>
+<img title="(c) seeed.com" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_q.jpg"/>
+
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Button/
 
