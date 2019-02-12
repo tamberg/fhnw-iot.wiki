@@ -47,7 +47,7 @@
 * http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
 
 # Temperature & Humidity Sensor
-<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7895/32128011907_1fb438460d_m.jpg"/>
+<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7895/32128011907_1fb438460d.jpg/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-DHT1-p-745.html (~6$)
