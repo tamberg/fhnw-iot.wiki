@@ -1,4 +1,6 @@
 # 4-Digit Display
+<img title="(c) seeedstudio.com" width="300" src="https://c2.staticflickr.com/8/7856/47017600392_52c6ed6e58.jpg"/>
+
 ## Buy
 * https://www.seeedstudio.com/Grove-4-Digit-Display-p-1198.html (~6$)
 ## Code
@@ -11,6 +13,8 @@
 * http://wiki.seeedstudio.com/Grove-4-Digit_Display/
 
 # Buzzer
+<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7827/47017600362_63de91d570_m.jpg"/>
+
 ## Buy
 * https://www.seeedstudio.com/Grove-Buzzer-p-768.html (~2$)
 ## Code
@@ -23,7 +27,7 @@
 * http://wiki.seeedstudio.com/Grove-Buzzer/
 
 # Chainable RGB LED
-<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7896/47017600302_6767c123de.jpg"/>
+<img title="(c) seeedstudio.com" width="300" src="https://c2.staticflickr.com/8/7896/47017600302_6767c123de.jpg"/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Chainable-RGB-Led-V2-0-p-2903.html (~6$)
