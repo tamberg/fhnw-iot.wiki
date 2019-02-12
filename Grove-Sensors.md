@@ -1,4 +1,6 @@
 # Button
+<img title="(c) seeed.com" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_q.jpg"/>
+
 ## Buy
 * https://www.seeedstudio.com/Grove-Button-p-766.html (~2$)
 ## Code
@@ -12,8 +14,6 @@
 * TODO
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
-## Pinout
-<img title="(c) seeed.com" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_q.jpg"/>
 
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Button/
