@@ -8,7 +8,7 @@
 <img title="CC BY-SA tamberg.org" src="https://c1.staticflickr.com/5/4809/46259628264_2bba60a797_b.jpg"/>
 
 Grove|ESP8266|nRF52840
----|---|---
+:---|:---|:---
 A0 |?  |?
 A1 |?  |?
 A2 |?  |?
