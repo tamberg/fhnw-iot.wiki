@@ -27,6 +27,8 @@ I2C_2 SCL|SCL|SCL
 TX |TX  |TX
 RX |RX  |RX
 
+NC = Not Connected
+
 ## Resources
 * https://docs.particle.io/datasheets/accessories/mesh-accessories/#grove-shield
 
