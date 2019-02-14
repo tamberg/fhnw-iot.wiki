@@ -1,6 +1,7 @@
 ## Buy
 * https://www.raspberrypi.org/products/raspberry-pi-zero-w/ (~15$)
 
+## Code
 ### Java
 * TODO
 ### Javascript
@@ -8,7 +9,6 @@
 ### Python
 * https://github.com/RPi-Distro/python-gpiozero
 * https://github.com/Seeed-Studio/grove.py
-## Code
 ### C (for experts)
 * http://wiringpi.com/
 * https://github.com/tamberg/fhnw-syspr/tree/v1.0
