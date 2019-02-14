@@ -19,6 +19,8 @@
 #### Libraries & Examples
 * https://www.npmjs.com/package/rpi-gpio
 * https://nodejs.org/api/stream.html
+* https://github.com/abandonware/noble (BLE Central)
+* https://github.com/abandonware/bleno (BLE Peripheral)
 ### Python
 * https://github.com/RPi-Distro/python-gpiozero
 * https://github.com/Seeed-Studio/grove.py
