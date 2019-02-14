@@ -3,7 +3,7 @@
 
 ## Code
 ### Python
-https://github.com/RPi-Distro/python-gpiozero
+* https://github.com/RPi-Distro/python-gpiozero
 
 ## Setup
 ### IMG to SD card
