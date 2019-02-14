@@ -34,7 +34,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Chainable RGB LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#chainable-rgb-led)
 
 ## Platforms
-* [Dweet.io(]https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#dweetio)
+* [Dweet.io](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#dweetio)
 * [ThingSpeak](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#thingspeak)
 
 ## Books
