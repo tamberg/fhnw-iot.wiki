@@ -1,3 +1,6 @@
+There are many more.
+
+These are used in the course.
 ## ThingSpeak
 https://thingspeak.com/
 * POST http://api.thingspeak.com/update?key=WRITE_API_KEY&field1=42
