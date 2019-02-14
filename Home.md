@@ -45,3 +45,6 @@ http://dweet.io/
 * POST|GET https://dweet.io/dweet/for/THING_NAME?name=value
 * POST|GET https://dweet.io/dweet/for/THING_NAME?name=value&name2=value2
 * GET https://dweet.io/get/latest/dweet/for/THING_NAME
+
+## Books
+* https://www.amazon.de/Making-Things-Talk-Sensors-Networks/dp/1680452150 (also [in German](https://www.amazon.de/Making-Things-Talk-hören-fühlen/dp/386899162X))
