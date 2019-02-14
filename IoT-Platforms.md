@@ -1,4 +1,4 @@
-There are many others. What's listed here is/was used in the course.
+These platforms are used in the course.
 ## Dweet.io
 * http://dweet.io/
 * POST|GET https://dweet.io/dweet/for/THING_NAME?name=value
