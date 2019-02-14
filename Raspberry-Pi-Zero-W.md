@@ -5,7 +5,8 @@
 ### Java
 * TODO
 ### Javascript
-* TODO
+* https://www.npmjs.com/package/rpi-gpio
+* https://nodejs.org/api/stream.html
 ### Python
 * https://github.com/RPi-Distro/python-gpiozero
 * https://github.com/Seeed-Studio/grove.py
