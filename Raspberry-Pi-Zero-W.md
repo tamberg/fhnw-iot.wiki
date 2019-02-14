@@ -15,7 +15,10 @@
 * https://nodejs.org/
 #### Install
 * https://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/<pre>
-    $ curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -</pre>
+    $ curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
+    $ sudo apt install -y nodejs
+    $ node -v
+    v11.9.0</pre>
 #### Libraries & Examples
 * https://www.npmjs.com/package/rpi-gpio
 * https://nodejs.org/api/stream.html
