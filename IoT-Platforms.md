@@ -1,4 +1,4 @@
-These are used in the course, there are many others.
+There are many others. These are used in the course.
 ## Dweet.io
 * http://dweet.io/
 * POST|GET https://dweet.io/dweet/for/THING_NAME?name=value
