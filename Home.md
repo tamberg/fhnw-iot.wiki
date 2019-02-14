@@ -35,6 +35,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 
 ## Platforms
 * [Dweet.io](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#dweetio)
+* [IFTTT](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#ifttt)
 * [ThingSpeak](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#thingspeak)
 
 ## Books
