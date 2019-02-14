@@ -33,7 +33,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Buzzer](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#buzzer)
 * [Chainable RGB LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#chainable-rgb-led)
 
-## Platforms
+## IoT Platforms
 * [Dweet.io](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#dweetio)
 * [IFTTT](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#ifttt)
 * [Node-RED](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#node-red)
