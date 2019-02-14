@@ -54,4 +54,4 @@ http://dweet.io/
 * https://www.amazon.de/Designing-Internet-Things-Adrian-McEwen/dp/111843062X
 ### Future
 * https://www.amazon.de/Seeing-like-State-Certain-Condition/dp/0300078153
-https://www.amazon.de/Epic-Struggle-Internet-Things-ebook/dp/B00N7EKIJ4
+* https://www.amazon.de/Epic-Struggle-Internet-Things-ebook/dp/B00N7EKIJ4
