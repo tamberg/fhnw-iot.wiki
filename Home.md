@@ -47,4 +47,5 @@ Found a typo or something missing? [Submit an issue](./../issues).
 
 ## Resources
 ### Javascript
+* http://eloquentjavascript.net/index.html
 * https://github.com/advanced-js/syllabus#resources
