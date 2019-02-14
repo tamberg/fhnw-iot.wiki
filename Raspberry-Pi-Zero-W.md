@@ -5,6 +5,8 @@
 ### Java
 * https://www.raspberrypi.org/blog/oracle-java-on-raspberry-pi/<pre>
     $ sudo apt-get update && sudo apt-get install oracle-java7-jdk</pre>
+* http://pi4j.com/ (wiringPi wrapper in Java)<pre>
+    $ curl -s get.pi4j.com | sudo bash</pre>
 ### Javascript
 * https://www.npmjs.com/package/rpi-gpio
 * https://nodejs.org/api/stream.html
