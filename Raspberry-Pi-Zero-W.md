@@ -6,6 +6,7 @@
 * http://wiringpi.com/
 ### Python
 * https://github.com/RPi-Distro/python-gpiozero
+* https://github.com/Seeed-Studio/grove.py
 
 ## Setup
 ### IMG to SD card
