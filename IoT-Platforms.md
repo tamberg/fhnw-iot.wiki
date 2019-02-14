@@ -9,7 +9,7 @@ These are used in the course, there are many others.
 * https://ifttt.com/
 * https://ifttt.com/maker_webhooks
 
-## NodeRED
+## Node-RED
 * https://nodered.org
 
 ## ThingSpeak
