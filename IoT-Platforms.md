@@ -1,6 +1,4 @@
-There are many more.
-
-These are used in the course.
+These are used in the course, there are many others.
 ## ThingSpeak
 https://thingspeak.com/
 * POST http://api.thingspeak.com/update?key=WRITE_API_KEY&field1=42
