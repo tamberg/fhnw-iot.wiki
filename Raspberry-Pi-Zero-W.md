@@ -2,7 +2,7 @@
 * https://www.raspberrypi.org/products/raspberry-pi-zero-w/ (~15$)
 
 ## Code
-### C
+### C (for experts)
 * http://wiringpi.com/
 * https://github.com/tamberg/fhnw-syspr/tree/v1.0
 ### Java
