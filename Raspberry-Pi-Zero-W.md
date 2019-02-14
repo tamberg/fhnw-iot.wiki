@@ -4,6 +4,10 @@
 ## Code
 ### C
 * http://wiringpi.com/
+### Java
+* TODO
+### Javascript
+* TODO
 ### Python
 * https://github.com/RPi-Distro/python-gpiozero
 * https://github.com/Seeed-Studio/grove.py
