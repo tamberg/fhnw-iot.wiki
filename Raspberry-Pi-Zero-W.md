@@ -22,6 +22,7 @@
 ### Python
 * https://github.com/RPi-Distro/python-gpiozero
 * https://github.com/Seeed-Studio/grove.py
+* http://www.bluez.org/ (BLE)
 ### C (for experts)
 * http://wiringpi.com/
 * https://github.com/tamberg/fhnw-syspr/tree/v1.0
