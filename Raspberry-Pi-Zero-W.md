@@ -14,6 +14,11 @@
 * http://wiringpi.com/
 * https://github.com/tamberg/fhnw-syspr/tree/v1.0
 
+## Pinout
+* https://pinout.xyz/
+* https://pinout.xyz/pinout/uart
+* https://pinout.xyz/pinout/wiringpi
+
 ## Setup
 ### IMG to SD card
 https://www.raspberrypi.org/downloads/raspbian/ > Download [Stretch Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) > Unzip IMG
