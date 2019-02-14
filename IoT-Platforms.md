@@ -5,7 +5,7 @@ These are used in the course, there are many others.
 * POST|GET https://dweet.io/dweet/for/THING_NAME?name=value&name2=value2
 * GET https://dweet.io/get/latest/dweet/for/THING_NAME
 
-## IFTTT.com
+## IFTTT
 * https://ifttt.com/
 * https://ifttt.com/maker_webhooks
 
