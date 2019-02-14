@@ -44,3 +44,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Design](https://github.com/tamberg/fhnw-iot/wiki/Books#design)
 * [Makers](https://github.com/tamberg/fhnw-iot/wiki/Books#makers)
 * [Future](https://github.com/tamberg/fhnw-iot/wiki/Books#future)
+
+## Resources
+### Javascript
+* https://github.com/advanced-js/syllabus#resources
