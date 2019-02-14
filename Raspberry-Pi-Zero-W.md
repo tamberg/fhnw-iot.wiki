@@ -12,7 +12,9 @@
 * http://pi4j.com/example/serial.html
 * http://pi4j.com/example/control.html
 ### Javascript
-#### Install<pre>
+* https://nodejs.org/
+#### Install
+* https://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/<pre>
     $ curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -</pre>
 #### Libraries & Examples
 * https://www.npmjs.com/package/rpi-gpio
