@@ -39,16 +39,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [ThingSpeak](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#thingspeak)
 
 ## Books
-### Academic
-* https://www.amazon.de/Building-Web-Things-Dominique-Guinard/dp/1617292680
-* https://www.amazon.de/Technical-Foundations-IoT-Boris-Adryan/dp/163081251X
-### Design
-* https://www.amazon.de/Designing-Connected-Products-Consumer-Internet/dp/1449372562
-* https://www.amazon.de/Smart-Things-Ubiquitous-Computing-Experience/dp/0123748992
-### Makers
-* https://www.amazon.de/Designing-Internet-Things-Adrian-McEwen/dp/111843062X
-* https://www.amazon.de/Making-Things-Talk-Sensors-Networks/dp/1680452150 ([German](https://www.amazon.de/Making-Things-Talk-hören-fühlen/dp/386899162X))
-### Future
-* https://www.amazon.de/Epic-Struggle-Internet-Things-ebook/dp/B00N7EKIJ4
-* https://www.amazon.de/Seeing-like-State-Certain-Condition/dp/0300078153
-* https://www.amazon.de/Smarter-Homes-Technology-Change-Thinking/dp/148423362X
+* [Academic](https://github.com/tamberg/fhnw-iot/wiki/Books#academic)
+* [Design](https://github.com/tamberg/fhnw-iot/wiki/Books#design)
+* [Makers](https://github.com/tamberg/fhnw-iot/wiki/Books#makers)
+* [Future](https://github.com/tamberg/fhnw-iot/wiki/Books#future)
