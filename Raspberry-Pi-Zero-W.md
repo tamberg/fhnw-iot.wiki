@@ -3,13 +3,18 @@
 
 ## Code
 ### Java
+#### Install
 * https://www.raspberrypi.org/blog/oracle-java-on-raspberry-pi/<pre>
     $ sudo apt-get update && sudo apt-get install oracle-java7-jdk</pre>
+#### Libraries & Examples
 * http://pi4j.com/ (wiringPi wrapper in Java)<pre>
     $ curl -s get.pi4j.com | sudo bash</pre>
 * http://pi4j.com/example/serial.html
 * http://pi4j.com/example/control.html
 ### Javascript
+#### Install<pre>
+    $ curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -</pre>
+#### Libraries & Examples
 * https://www.npmjs.com/package/rpi-gpio
 * https://nodejs.org/api/stream.html
 ### Python
