@@ -47,4 +47,8 @@ http://dweet.io/
 * GET https://dweet.io/get/latest/dweet/for/THING_NAME
 
 ## Books
+### Academic
+### Design
+### Makers
 * https://www.amazon.de/Making-Things-Talk-Sensors-Networks/dp/1680452150 (also [in German](https://www.amazon.de/Making-Things-Talk-hören-fühlen/dp/386899162X))
+### Politics
