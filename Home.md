@@ -51,4 +51,6 @@ http://dweet.io/
 ### Design
 ### Makers
 * https://www.amazon.de/Making-Things-Talk-Sensors-Networks/dp/1680452150 (also [in German](https://www.amazon.de/Making-Things-Talk-hören-fühlen/dp/386899162X))
-### Politics
+### Future
+https://www.amazon.com/Seeing-like-State-Certain-Condition/dp/0300078153
+https://www.amazon.com/Epic-Struggle-Internet-Things-ebook/dp/B00N7EKIJ4
