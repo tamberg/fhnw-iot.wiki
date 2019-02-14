@@ -7,8 +7,8 @@
     $ sudo apt-get update && sudo apt-get install oracle-java7-jdk</pre>
 * http://pi4j.com/ (wiringPi wrapper in Java)<pre>
     $ curl -s get.pi4j.com | sudo bash</pre>
-    * http://pi4j.com/example/serial.html
-    * http://pi4j.com/example/control.html
+* http://pi4j.com/example/serial.html
+* http://pi4j.com/example/control.html
 ### Javascript
 * https://www.npmjs.com/package/rpi-gpio
 * https://nodejs.org/api/stream.html
