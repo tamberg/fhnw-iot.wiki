@@ -9,6 +9,9 @@ These are used in the course, there are many others.
 * https://ifttt.com/
 * https://ifttt.com/maker_webhooks
 
+## NodeRED
+* https://nodered.org
+
 ## ThingSpeak
 * https://thingspeak.com/
 * POST http://api.thingspeak.com/update?key=WRITE_API_KEY&field1=42
