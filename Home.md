@@ -54,7 +54,7 @@ http://dweet.io/
 * 
 ### Makers
 * https://www.amazon.de/Designing-Internet-Things-Adrian-McEwen/dp/111843062X
-* https://www.amazon.de/Making-Things-Talk-Sensors-Networks/dp/1680452150 (also [in German](https://www.amazon.de/Making-Things-Talk-hören-fühlen/dp/386899162X))
+* https://www.amazon.de/Making-Things-Talk-Sensors-Networks/dp/1680452150 ([German](https://www.amazon.de/Making-Things-Talk-hören-fühlen/dp/386899162X))
 ### Future & History
 * https://www.amazon.de/Epic-Struggle-Internet-Things-ebook/dp/B00N7EKIJ4
 * https://www.amazon.de/Seeing-like-State-Certain-Condition/dp/0300078153
