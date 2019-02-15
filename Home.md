@@ -39,13 +39,13 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Node-RED](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#node-red)
 * [ThingSpeak](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#thingspeak)
 
-## IoT Books
+## Resources
+### IoT Books
 * [Academic](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#academic)
 * [Design](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#design)
 * [Makers](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#makers)
 * [Future](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#future)
 
-## Resources
 ### Javascript
 * http://eloquentjavascript.net/index.html
 * https://github.com/advanced-js/syllabus#resources
