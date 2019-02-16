@@ -41,7 +41,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 
 ## Resources
 ### IoT books
-* [Academic](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#academic)
+* [Tech](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#tech)
 * [Design](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#design)
 * [Makers](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#makers)
 * [Future](https://github.com/tamberg/fhnw-iot/wiki/IoT-Books#future)
