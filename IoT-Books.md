@@ -1,6 +1,7 @@
 Some IoT-related books worth reading but not required.
 ## Tech
 * https://www.amazon.de/Building-Web-Things-Dominique-Guinard/dp/1617292680
+* https://www.amazon.de/Enchanted-Objects-Innovation-Design-Technology/dp/1476725640
 * https://www.amazon.de/Technical-Foundations-IoT-Boris-Adryan/dp/163081251X
 ## Design
 * https://www.amazon.de/Designing-Connected-Products-Consumer-Internet/dp/1449372562
