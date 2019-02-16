@@ -1,5 +1,5 @@
 Some IoT-related books worth reading but not required.
-## Academic
+## Tech
 * https://www.amazon.de/Building-Web-Things-Dominique-Guinard/dp/1617292680
 * https://www.amazon.de/Technical-Foundations-IoT-Boris-Adryan/dp/163081251X
 ## Design
