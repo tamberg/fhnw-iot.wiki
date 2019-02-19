@@ -18,3 +18,5 @@ See also [SPI control pins](https://learn.adafruit.com/radio-featherwing/pinouts
 ## Resources
 * https://blog.werktag.io/posts/adafruit-feather-m0-lora-on-ttn/
 * https://learn.adafruit.com/using-lorawan-and-the-things-network-with-circuitpython?view=all#wiring-with-a-radio-featherwing-2-7
+* https://learn.adafruit.com/radio-featherwing?view=all
+* https://learn.adafruit.com/radio-featherwing?view=all#sma-edge-mount-connector-4-10
