@@ -22,7 +22,7 @@
 * https://www.arduino.cc/reference/en/
 
 ## Pinout
-> Note: the ESP8266 [does not work](https://github.com/tamberg/fhnw-iot/issues/1) correctly if used with the Particle Grove adapter.
+> Note: the ESP8266 [does not work](https://github.com/tamberg/fhnw-iot/issues/1) correctly if used with the Particle [Grove adapter](https://github.com/tamberg/fhnw-iot/wiki/Grove-Adapters#grove-shield-for-feather).
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/pinouts/ ([.pdf](https://cdn-learn.adafruit.com/assets/assets/000/046/211/original/Huzzah_ESP8266_Pinout_v1.2.pdf?1504807178))
 <img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/046/249/large1024/adafruit_products_Huzzah_ESP8266_Pinout_v1.2-1.png?1504885873"/>
 
