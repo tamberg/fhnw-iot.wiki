@@ -3,7 +3,7 @@
 ## Code
 ### Arduino
 #### Setup (step-by-step)
-* https://learn.adafruit.com/adafruit-arduino-ide-setup/windows-driver-installation (Windows)
+* https://learn.adafruit.com/adafruit-arduino-ide-setup/windows-driver-installation
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/arduino-bsp-setup
 #### Setup (for experts)
 * https://github.com/adafruit/Adafruit_Windows_Drivers
