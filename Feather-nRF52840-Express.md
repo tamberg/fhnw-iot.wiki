@@ -30,4 +30,5 @@
 
 ## Resources
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather ([.pdf](https://cdn-learn.adafruit.com/downloads/pdf/introducing-the-adafruit-nrf52840-feather.pdf))
+* https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF52840
 * https://github.com/adafruit/Fritzing-Library/ (for documentation of breadboard projects)
