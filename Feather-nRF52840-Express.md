@@ -6,7 +6,7 @@
 * https://learn.adafruit.com/adafruit-arduino-ide-setup/windows-driver-installation
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/arduino-bsp-setup
 #### Setup (for experts)
-* https://github.com/adafruit/Adafruit_Windows_Drivers/releases
+* https://github.com/adafruit/Adafruit_Windows_Drivers/releases/latest
 * Preferences > Additional Boards Manager URL: ```https://www.adafruit.com/package_adafruit_index.json```
 * Tools > Board > Boards Manager... > Adafruit nRF52 by Adafruit
 * Linux only:
