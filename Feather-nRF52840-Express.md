@@ -33,4 +33,5 @@
 * https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF52840
 * https://www.bluetooth.com/specifications/%20bluetooth-core-specification/bluetooth5
 * https://www.arm.com/products/silicon-ip-cpu/cortex-m/cortex-m4
+* https://learn.adafruit.com/adafruit-feather/feather-specification
 * https://github.com/adafruit/Fritzing-Library/ (for documentation of breadboard projects)
