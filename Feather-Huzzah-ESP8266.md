@@ -29,6 +29,7 @@
 ## Resources
 * https://www.esp8266.com/
 * https://learn.adafruit.com/adafruit-feather-huzzah-esp8266
+* https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/faq
 * https://www.youtube.com/channel/UCu7_D0o48KbfhpEohoP7YSQ by [@spiessa](https://twitter.com/spiessa)
 * https://learn.adafruit.com/adafruit-feather/feather-specification
 * https://github.com/adafruit/Fritzing-Library/ (for documentation of breadboard projects)
