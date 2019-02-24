@@ -52,4 +52,4 @@
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
-* http://wiki.seeedstudio.com/Grove-Buzzer/
+* http://wiki.seeedstudio.com/Grove-Red_LED/
