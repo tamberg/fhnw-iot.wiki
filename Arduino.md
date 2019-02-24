@@ -10,3 +10,6 @@
 
 ## Language reference
 * https://www.arduino.cc/reference/en/
+
+## Using the serial plotter
+* https://learn.adafruit.com/experimenters-guide-for-metro/circ08-using%20the%20arduino%20serial%20plotter
