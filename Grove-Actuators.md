@@ -40,7 +40,7 @@
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Chainable_RGB_LED/
 
-# Red LED
+# LED
 <img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7884/47197903001_4992d1ae02_m.jpg"/>
 
 ## Buy
