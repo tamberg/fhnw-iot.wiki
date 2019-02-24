@@ -39,3 +39,17 @@
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Chainable_RGB_LED/
+
+# Red LED
+<img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7884/47197903001_4992d1ae02_m.jpg"/>
+
+## Buy
+* https://www.seeedstudio.com/Grove-Red-LED-p-1142.html (~2$)
+## Code
+### Arduino
+* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/ (built-in)
+* Example: File > Examples > Basics > Blink (replace LED_BUILTIN with GPIO number)
+### Python on Raspberry Pi
+* Library: https://github.com/Seeed-Studio/grove.py
+## Resources
+* http://wiki.seeedstudio.com/Grove-Buzzer/
