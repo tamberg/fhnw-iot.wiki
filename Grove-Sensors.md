@@ -49,6 +49,8 @@
 # Temperature & Humidity Sensor
 <img title="(c) seeedstudio.com" width="300" src="https://c2.staticflickr.com/8/7895/32128011907_1fb438460d.jpg"/>
 
+> This sensor seems to have an [issue](https://github.com/tamberg/fhnw-iot/issues/3) with 3.3V controllers.
+
 ## Buy
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-DHT1-p-745.html (~6$)
 ## Code
