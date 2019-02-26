@@ -1,6 +1,5 @@
 ## Installing the Arduino IDE
 * https://www.arduino.cc/en/Main/Software > Download
-    * Windows: use the link above, _not_ the app store.
 
 ## Installing a library
 * https://www.arduino.cc/en/Guide/Libraries
@@ -14,3 +13,6 @@
 
 ## Using the serial plotter
 * https://learn.adafruit.com/experimenters-guide-for-metro/circ08-using%20the%20arduino%20serial%20plotter
+
+## Troubleshooting
+* If you get _fatal error: stdint.h: No such file or directory_ locate and delete ```C:\\Users\\USER\\AppData\\Local\\Arduino15```, then install Arduino again from the official download link above, as the [app store version does not yet support nRF52840](https://forums.adafruit.com/viewtopic.php?f=57&t=148140&p=731699#p731699).
