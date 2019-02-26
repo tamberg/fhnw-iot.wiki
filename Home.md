@@ -20,6 +20,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN
 * [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather)
 * [Grove Base Hat for Raspberry Pi](./Grove-Adapters#grove-base-hat-for-raspberry-pi)
+* [Grove Jumper wires](./Grove-Adapters#grove-jumper-wires)
 
 ### Grove sensors
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
