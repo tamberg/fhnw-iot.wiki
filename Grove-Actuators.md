@@ -5,12 +5,13 @@
 * https://www.seeedstudio.com/Grove-4-Digit-Display-p-1198.html (~6$)
 ## Code
 ### Arduino
-* Library: https://github.com/Seeed-Studio/Grove_4Digital_Display/ ([.zip](https://github.com/Seeed-Studio/Grove_4Digital_Display/archive/master.zip))
+* Library: Sketch > Include Library > Manage Libraries... > Grove 4-digit Display > Install
 * Example: File > Examples > Grove_4Digital_Display > ...
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
 * http://wiki.seeedstudio.com/Grove-4-Digit_Display/
+* https://github.com/Seeed-Studio/Grove_4Digital_Display/ ([.zip](https://github.com/Seeed-Studio/Grove_4Digital_Display/archive/master.zip))
 
 # Buzzer
 <img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7827/47017600362_63de91d570_m.jpg"/>
