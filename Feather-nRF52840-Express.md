@@ -17,6 +17,9 @@
 * Tools > Board > Adafruit Bluefruit nRF52840 Feather Express
 * Tools > Port > ...
 
+#### Troubleshooting
+* If you get _Error loading Python lib_ on older versions of MacOS, see https://github.com/adafruit/Adafruit_nRF52_Arduino/issues/184#issuecomment-423879874
+
 #### Language
 * https://www.arduino.cc/reference/en/
 #### Libraries
