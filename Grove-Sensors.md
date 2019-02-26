@@ -56,15 +56,15 @@
 ## Code
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... > Grove DHT11 > Install 
-    * If you get _#error "CPU SPEED NOT SUPPORTED"_ for the nRF52840, add this code to _DHT.h_<pre>
-        // 64MHz, e.g. nRF52840
-#elif (F_CPU == 64000000UL)
-#define COUNT 20 // experimental</pre>
 * Example: File > Examples > Grove Temperature and Humidity Sensor > DHTtester
     * In the example code, make sure to uncomment DHT11<pre>
 #define DHTTYPE DHT11 // DHT 11 
 //#define DHTTYPE DHT22 // DHT 22 (AM2302)
 //#define DHTTYPE DHT21 // DHT 21 (AM2301)</pre>
+    * If you get _#error "CPU SPEED NOT SUPPORTED"_ for the nRF52840, add this code to _DHT.h_<pre>
+        // 64MHz, e.g. nRF52840
+#elif (F_CPU == 64000000UL)
+#define COUNT 20 // experimental</pre>
 
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
