@@ -79,9 +79,10 @@
 * https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html (~4$)
 ## Code
 ### Arduino
-* Library: https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/ ([.zip](https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/archive/master.zip))
-* Example: File > Examples > Grove_Ultrasonic_Ranger-master > UltraDisOnSeeedSerialLcd
+* Library: Sketch > Include Library > Manage Libraries... > Grove Ultrasonic Ranger > Install
+* Example: File > Examples > Grove Ultrasonic Ranger > UltrasonicDisplayOnTerm
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/
+* https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/ ([.zip](https://github.com/Seeed-Studio/Grove_Ultrasonic_Ranger/archive/master.zip))
