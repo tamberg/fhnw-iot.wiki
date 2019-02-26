@@ -18,7 +18,7 @@
 * Tools > Port > ...
 
 #### Troubleshooting
-* If you get _Error loading Python lib_ on older versions of MacOS, build _adafruit-nrfutil_ from source as described in https://github.com/adafruit/Adafruit_nRF52_Arduino/issues/184#issuecomment-423879874
+* If you get _Error loading Python lib_ on older versions of MacOS, build _adafruit-nrfutil_ from source https://github.com/adafruit/Adafruit_nRF52_Arduino/issues/184#issuecomment-423879874
 
 #### Language
 * https://www.arduino.cc/reference/en/
