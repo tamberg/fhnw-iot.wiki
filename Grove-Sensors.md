@@ -62,9 +62,9 @@
 #define COUNT 20 // experimental</pre>
 * Example: File > Examples > Grove Temperature and Humidity Sensor > DHTtester
     * In the example code, make sure to uncomment DHT11<pre>
-#define DHTTYPE DHT11   // DHT 11 
-//#define DHTTYPE DHT22   // DHT 22  (AM2302)
-//#define DHTTYPE DHT21   // DHT 21 (AM2301)</pre>
+#define DHTTYPE DHT11 // DHT 11 
+//#define DHTTYPE DHT22 // DHT 22 (AM2302)
+//#define DHTTYPE DHT21 // DHT 21 (AM2301)</pre>
 
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
