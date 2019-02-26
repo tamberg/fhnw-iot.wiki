@@ -45,3 +45,13 @@ NC = Not Connected
 
 ## Resources
 * http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/
+
+# Grove Jumper Wires
+## Buy
+* https://www.seeedstudio.com/Grove-4-pin-Female-Jumper-to-Grove-4-pin-Conversion-Cable-5-PCs-per-PAc-p-1020.html
+* https://www.seeedstudio.com/Grove-4-pin-Male-Jumper-to-Grove-4-pin-Conversion-Cable-5-PCs-per-Pac-p-1565.html
+
+## Use
+* Connect breadboard modules to a Grove adapter
+* Connect Grove modules to a Microcontroller without Grove adapter hardware
+* Connect Grove modules to a Grove shield for Feather with no free Grove ports remaining
