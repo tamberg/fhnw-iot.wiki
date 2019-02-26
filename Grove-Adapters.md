@@ -54,4 +54,4 @@ NC = Not Connected
 ## Use
 * Connect breadboard modules to a Grove adapter
 * Connect Grove modules to a Microcontroller without Grove adapter hardware
-* Connect Grove modules to a Grove shield for Feather with no free Grove ports remaining
+* Connect Grove modules to a Grove Shield for Feather with no free Grove ports remaining
