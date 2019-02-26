@@ -5,8 +5,8 @@
 * https://www.seeedstudio.com/Grove-4-Digit-Display-p-1198.html (~6$)
 ## Code
 ### Arduino
-* Library: Sketch > Include Library > Manage Libraries... > Grove 4-digit Display > Install
-* Example: File > Examples > Grove_4Digital_Display > ...
+* Library: Sketch > Include Library > Manage Libraries... > Grove 4-Digit Display > Install
+* Example: File > Examples > Grove 4-Digit Display > 
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
@@ -34,12 +34,13 @@
 * https://www.seeedstudio.com/Grove-Chainable-RGB-Led-V2-0-p-2903.html (~6$)
 ## Code
 ### Arduino
-* Library: https://github.com/pjpmarques/ChainableLED ([.zip](https://github.com/pjpmarques/ChainableLED/archive/master.zip))
-* Example: File > Examples > ChainableLED > ...
+* Library: Sketch > Include Library > Manage Libraries... > Grove Chainable RGB LED > Install
+* Example: File > Examples > Chainable RGB LED > ...
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Chainable_RGB_LED/
+* https://github.com/pjpmarques/ChainableLED ([.zip](https://github.com/pjpmarques/ChainableLED/archive/master.zip))
 
 # LED
 <img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7884/47197903001_4992d1ae02_m.jpg"/>
