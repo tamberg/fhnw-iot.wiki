@@ -56,7 +56,7 @@
 ## Code
 ### Arduino
 * Library: https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
-    * If you get ```#error "CPU SPEED NOT SUPPORTED"``` for the nRF52840, add this code to the file _DHT.h_<pre>
+    * If you get ```#error "CPU SPEED NOT SUPPORTED"``` for the nRF52840, add this code to _DHT.h_<pre>
         // 64MHz, e.g. nRF52840
 #elif (F_CPU == 64000000UL)
 #define COUNT 20 // experimental</pre>
