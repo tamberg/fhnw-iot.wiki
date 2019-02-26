@@ -46,7 +46,7 @@
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Rotary_Angle_Sensor/
 
-# Temperature & Humidity Sensor
+# Temperature & Humidity Sensor (DHT11)
 <img title="(c) seeedstudio.com" width="300" src="https://c2.staticflickr.com/8/7895/32128011907_1fb438460d.jpg"/>
 
 > This sensor seems to have an [issue](https://github.com/tamberg/fhnw-iot/issues/3) with 3.3V controllers.
@@ -61,7 +61,7 @@
 #elif (F_CPU == 64000000UL)
 #define COUNT 20 // experimental</pre>
 * Example: File > Examples > Grove Temperature and Humidity Sensor > DHTtester
-    * In the example code, make sure to<pre>
+    * In the example code, make sure to uncomment DHT11<pre>
 #define DHTTYPE DHT11   // DHT 11 
 //#define DHTTYPE DHT22   // DHT 22  (AM2302)
 //#define DHTTYPE DHT21   // DHT 21 (AM2301)</pre>
