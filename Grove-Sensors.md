@@ -64,7 +64,8 @@
     * If you get _#error "CPU SPEED NOT SUPPORTED"_ for the nRF52840, add this code to _DHT.h_<pre>
         // 64MHz, e.g. nRF52840
 #elif (F_CPU == 64000000UL)
-#define COUNT 20 // experimental</pre>
+#define COUNT 20 // experimental
+</pre>(Right below the entry _// 48MHz_)
 
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
