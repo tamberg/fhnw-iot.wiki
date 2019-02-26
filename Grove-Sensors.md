@@ -55,16 +55,18 @@
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-DHT1-p-745.html (~6$)
 ## Code
 ### Arduino
-* Library: https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
+* Sketch > Include Library > Manage Libraries... > Grove DHT11 > Install 
     * If you get _#error "CPU SPEED NOT SUPPORTED"_ for the nRF52840, add this code to _DHT.h_<pre>
         // 64MHz, e.g. nRF52840
 #elif (F_CPU == 64000000UL)
 #define COUNT 20 // experimental</pre>
 * Example: File > Examples > Grove_Humidity_Temperature_Sensor-master > DHTtester
+    * In the example code, make sure to #define 
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
 * http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
+* https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
 
 # Ultrasonic Ranger
 <img title="(c) seeedstudio.com" width="300" src="https://c2.staticflickr.com/8/7920/47069566171_55329078d0.jpg"/>
