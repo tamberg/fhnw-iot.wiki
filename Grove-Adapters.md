@@ -52,6 +52,6 @@ NC = Not Connected
 * https://www.seeedstudio.com/Grove-4-pin-Male-Jumper-to-Grove-4-pin-Conversion-Cable-5-PCs-per-Pac-p-1565.html
 
 ## Use
-* Connect breadboard modules to a Grove adapter
-* Connect Grove modules to a Microcontroller without Grove adapter hardware
+* Connect breadboard modules to a microcontroller via Grove adapter
+* Connect Grove modules to a microcontroller without Grove adapter hardware
 * Connect Grove modules to a Grove Shield for Feather with no free Grove ports remaining
