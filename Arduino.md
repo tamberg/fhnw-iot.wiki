@@ -1,5 +1,6 @@
 ## Installing the Arduino IDE
 * https://www.arduino.cc/en/Main/Software > Download
+    * Windows: use the link above, _not_ the app store.
 
 ## Installing a library
 * https://www.arduino.cc/en/Guide/Libraries
