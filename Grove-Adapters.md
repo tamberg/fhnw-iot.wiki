@@ -58,10 +58,10 @@ Color|Signal
 :---|:---
 Black|GND
 Red|3.3V
-White|Data<sup>*</sup>
-Yellow|Data<sup>*</sup>
+White|Data*
+Yellow|Data*
 
-*) digital, analog or protocol pin, depending on Grove module.
+*) Digital, analog or protocol specific signal, depending on Grove module.
 
 ## Use
 * Connect breadboard modules to a microcontroller via Grove adapter
