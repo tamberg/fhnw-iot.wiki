@@ -53,6 +53,15 @@ NC = Not Connected
 * https://www.seeedstudio.com/Grove-4-pin-Female-Jumper-to-Grove-4-pin-Conversion-Cable-5-PCs-per-PAc-p-1020.html
 * https://www.seeedstudio.com/Grove-4-pin-Male-Jumper-to-Grove-4-pin-Conversion-Cable-5-PCs-per-Pac-p-1565.html
 
+## Pinout
+Color|Signal
+:---|:---
+A0 |**ADC**|A0
+Black|GND
+Yellow|Data
+White|Data
+Red|3.3V
+
 ## Use
 * Connect breadboard modules to a microcontroller via Grove adapter
 * Connect Grove modules to a microcontroller without Grove adapter hardware
