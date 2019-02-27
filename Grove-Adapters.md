@@ -47,7 +47,7 @@ NC = Not Connected
 * http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/
 
 # Grove Jumper Wires
-<img src="https://c2.staticflickr.com/8/7813/40261306743_f738253c36.jpg"/>
+<img src="https://c2.staticflickr.com/8/7813/40261306743_f738253c36_z.jpg"/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-4-pin-Female-Jumper-to-Grove-4-pin-Conversion-Cable-5-PCs-per-PAc-p-1020.html
