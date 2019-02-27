@@ -63,7 +63,7 @@ Red|3.3V
 White|Data*
 Yellow|Data*
 
-*) Digital, analog or protocol specific signal, depending on the Grove module.
+*) Digital, analog or protocol specific signal, depending on the Grove or breakout module.
 
 ## Use
 * Connect breadboard modules to a microcontroller via Grove adapter
