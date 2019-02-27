@@ -56,11 +56,10 @@ NC = Not Connected
 ## Pinout
 Color|Signal
 :---|:---
-A0 |**ADC**|A0
 Black|GND
-Yellow|Data
-White|Data
 Red|3.3V
+White|Data
+Yellow|Data
 
 ## Use
 * Connect breadboard modules to a microcontroller via Grove adapter
