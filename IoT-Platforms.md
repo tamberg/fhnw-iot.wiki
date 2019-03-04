@@ -4,6 +4,7 @@ These platforms are used in the course.
 * POST|GET https://dweet.io/dweet/for/THING_NAME?name=value
 * POST|GET https://dweet.io/dweet/for/THING_NAME?name=value&name2=value2
 * GET https://dweet.io/get/latest/dweet/for/THING_NAME
+* GET https://dweet.io/get/dweets/for/THING_NAME
 
 ## IFTTT
 * https://ifttt.com/
