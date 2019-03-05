@@ -64,7 +64,7 @@
 #elif (F_CPU == 64000000UL)
 #define COUNT 20 // experimental</pre>Right below the entry for ```// 48MHz```.
 
-Or
+#### Alternative
 * Library: Sketch > Include Library > Manage Libraries... > DHTesp > Install 
 * Example: File > Examples > DHT sensor library for ESPx > DHT_ESP8266
 
