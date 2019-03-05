@@ -53,6 +53,7 @@
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-DHT1-p-745.html (~6$)
 ## Code
 ### Arduino
+#### Grove library
 * Library: Sketch > Include Library > Manage Libraries... > Grove DHT11 > Install 
 * Example: File > Examples > Grove Temperature and Humidity Sensor > DHTtester
     * In the example code, make sure to uncomment DHT11<pre>
@@ -64,7 +65,7 @@
 #elif (F_CPU == 64000000UL)
 #define COUNT 20 // experimental</pre>Right below the entry for ```// 48MHz```.
 
-#### Alternative
+#### DHTesp library
 * Library: Sketch > Include Library > Manage Libraries... > DHTesp > Install 
 * Example: File > Examples > DHT sensor library for ESPx > DHT_ESP8266
 
