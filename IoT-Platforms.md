@@ -26,6 +26,7 @@ These platforms are used in the course.
 * Host: api.thingspeak.com
 * Port: 80 or 443
 * POST /update?key=WRITE_API_KEY&field1=42
+* POST /update?key=WRITE_API_KEY&field1=7&created_at=2019-05-03T00:00:00Z
 * GET /channels/CHANNEL_ID/feed.json?key=READ_API_KEY 
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... >ThingSpeak > Install
