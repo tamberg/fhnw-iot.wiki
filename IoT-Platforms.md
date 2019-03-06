@@ -32,6 +32,6 @@ These platforms are used in the course.
 * Example: File > Examples > ThingSpeak > ESP8266 > WriteMultipleFields.ino
 ### Curl
 * <pre>$ curl -vX POST "http://api.thingspeak.com/update?key=WRITE_API_KEY&field1=42"</pre>
-* <pre>$ curl http://api.thingspeak.com/channels/CHANNEL_ID/feed.json?key=READ_API_KEY</pre>
+* <pre>$ curl -v http://api.thingspeak.com/channels/CHANNEL_ID/feed.json?key=READ_API_KEY</pre>
 ### Raspberry Pi
 * https://bitbucket.org/tamberg/iotworkshop/src/tip/Bash/thingspeak-cputemp/
