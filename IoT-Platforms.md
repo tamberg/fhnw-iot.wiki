@@ -1,10 +1,18 @@
 These platforms are used in the course.
 ## Dweet.io
 * http://dweet.io/
-* POST https://dweet.io/dweet/for/THING_NAME?name=value
-* POST https://dweet.io/dweet/for/THING_NAME?name=value&name2=value2
-* GET https://dweet.io/get/latest/dweet/for/THING_NAME
-* GET https://dweet.io/get/dweets/for/THING_NAME
+* Host: dweet.io
+* Port: 443
+* POST /dweet/for/THING_NAME?name=value
+* POST /dweet/for/THING_NAME?name=value&name2=value2
+* GET /get/latest/dweet/for/THING_NAME
+* GET /get/dweets/for/THING_NAME
+
+### Curl
+* <pre>curl -vX POST https://dweet.io/dweet/for/THING_NAME?name=value</pre>
+* <pre>curl -vX POST "https://dweet.io/dweet/for/THING_NAME?name=value&name2=value2"</pre>
+* <pre>curl -v https://dweet.io/get/latest/dweet/for/THING_NAME</pre>
+* <pre>curl -v https://dweet.io/get/dweets/for/THING_NAME</pre>
 
 ## IFTTT
 * https://ifttt.com/
