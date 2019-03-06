@@ -15,8 +15,10 @@ These platforms are used in the course.
 
 ## ThingSpeak
 * https://thingspeak.com/
-* POST http://api.thingspeak.com/update?key=WRITE_API_KEY&field1=42
-* GET http://api.thingspeak.com/channels/CHANNEL_ID/feed.json?key=READ_API_KEY 
+* Host: api.thingspeak.com
+* Port: 80 or 443
+* POST /update?key=WRITE_API_KEY&field1=42
+* GET /channels/CHANNEL_ID/feed.json?key=READ_API_KEY 
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... >ThingSpeak > Install
 * Example: File > Examples > ThingSpeak > ESP8266 > WriteMultipleFields.ino
