@@ -9,10 +9,10 @@ These platforms are used in the course.
 * GET /get/dweets/for/THING_NAME
 
 ### Curl
-* <pre>curl -vX POST https://dweet.io/dweet/for/THING_NAME?name=value</pre>
-* <pre>curl -vX POST "https://dweet.io/dweet/for/THING_NAME?name=value&name2=value2"</pre>
-* <pre>curl -v https://dweet.io/get/latest/dweet/for/THING_NAME</pre>
-* <pre>curl -v https://dweet.io/get/dweets/for/THING_NAME</pre>
+* <pre>$ curl -vX POST https://dweet.io/dweet/for/THING_NAME?name=value</pre>
+* <pre>$ curl -vX POST "https://dweet.io/dweet/for/THING_NAME?name=value&name2=value2"</pre>
+* <pre>$ curl -v https://dweet.io/get/latest/dweet/for/THING_NAME</pre>
+* <pre>$ curl -v https://dweet.io/get/dweets/for/THING_NAME</pre>
 
 ## IFTTT
 * https://ifttt.com/
