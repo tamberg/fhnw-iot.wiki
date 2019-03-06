@@ -20,7 +20,6 @@ These platforms are used in the course.
 ### Arduino
 * Library: Sketch > Include
 Library > Manage Libraries... >ThingSpeak > Install
-* Example: File > Examples > ThingSpeak
-> ESP8266 > WriteMultipleFields.ino
+* Example: File > Examples > ThingSpeak > ESP8266 > WriteMultipleFields.ino
 ### Raspberry Pi
 * https://bitbucket.org/tamberg/iotworkshop/src/tip/Bash/thingspeak-cputemp/
