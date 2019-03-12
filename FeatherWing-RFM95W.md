@@ -17,6 +17,8 @@ See also [SPI control pins](https://learn.adafruit.com/radio-featherwing/pinouts
 <img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/035/103/large1024/feather_wiring.jpg?1472066452"/>
 
 ### Mapping
+* https://learn.adafruit.com/radio-featherwing/wiring
+
 RFM95W|Wing|ESP8266|nRF52840
 :---|:---|:---|:---
 NC|A|13|11
