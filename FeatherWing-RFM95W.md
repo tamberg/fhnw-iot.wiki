@@ -16,14 +16,14 @@ See also [SPI control pins](https://learn.adafruit.com/radio-featherwing/pinouts
 <img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/035/103/large1024/feather_wiring.jpg?1472066452"/>
 
 ### Mapping
-Wing|ESP8266|nRF52840
-:---|:---|:---
-A |13|11
-B (IRQ)|15|10
-C |0|9
-D (RST)|16|6
-E (CS)|2|5
-F |NC|A5
+RFM95W|Wing|ESP8266|nRF52840
+:---|:---|:---|:---
+|A|13|11
+IRQ|B|15|10
+|C|0|9
+RST|D|16|6
+CS|E|2|5
+|F|NC|A5
 
 ## Resources
 * https://blog.werktag.io/posts/adafruit-feather-m0-lora-on-ttn/
