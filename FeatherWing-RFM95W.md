@@ -5,6 +5,7 @@
 ## Code
 ### Arduino
 * https://learn.adafruit.com/the-things-network-for-feather/arduino-setup
+* Library: Sketch > Include Library > Manage Libraries > MCCI LoRaWAN LMIC > Install
 ### Python
 * https://learn.adafruit.com/using-lorawan-and-the-things-network-with-circuitpython
 ## Pinout
