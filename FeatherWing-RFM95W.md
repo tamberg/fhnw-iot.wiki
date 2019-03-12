@@ -25,6 +25,8 @@ RST|D|16|6
 CS|E|2|5
 NC|F|NC|A5
 
+NC = Not Connected
+
 ## Resources
 * https://blog.werktag.io/posts/adafruit-feather-m0-lora-on-ttn/
 * https://learn.adafruit.com/using-lorawan-and-the-things-network-with-circuitpython?view=all#wiring-with-a-radio-featherwing-2-7
