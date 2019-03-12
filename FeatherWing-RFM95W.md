@@ -23,7 +23,7 @@ B |?|10
 C |?|9
 D |?|6
 E |?|5
-F |?|?
+F |?|A5
 
 ## Resources
 * https://blog.werktag.io/posts/adafruit-feather-m0-lora-on-ttn/
