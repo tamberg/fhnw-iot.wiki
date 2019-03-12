@@ -18,11 +18,11 @@ See also [SPI control pins](https://learn.adafruit.com/radio-featherwing/pinouts
 ### Mapping
 Wing|ESP8266|nRF52840
 :---|:---|:---
-A |?|?
-B |?|?
-C |?|?
-D |?|?
-E |?|?
+A |?|11
+B |?|10
+C |?|9
+D |?|6
+E |?|5
 F |?|?
 
 ## Resources
