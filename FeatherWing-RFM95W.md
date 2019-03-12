@@ -19,10 +19,10 @@ See also [SPI control pins](https://learn.adafruit.com/radio-featherwing/pinouts
 Wing|ESP8266|nRF52840
 :---|:---|:---
 A |13|11
-B |15|10
+B (IRQ)|15|10
 C |0|9
-D |16|6
-E |2|5
+D (RST)|16|6
+E (CS)|2|5
 F |NC|A5
 
 ## Resources
