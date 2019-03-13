@@ -20,7 +20,7 @@ See also [SPI control pins](https://learn.adafruit.com/radio-featherwing/pinouts
 RFM95W|Wing|ESP8266|nRF52840
 :---|:---|:---|:---
 NC|A|13|11
-IRQ|B|15|10
+IRQ=<br/>DIO0|B|15|10
 NC|C|0|9
 RST|D|16|6
 CS|E|2|5
