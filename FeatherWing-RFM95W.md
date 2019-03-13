@@ -21,7 +21,7 @@ RFM95W|Wing|ESP8266|nRF52840
 :---|:---|:---|:---
 NC|A|13|11
 DIO0 =<br/>IRQ|B|15|10
-NC|C|0|9
+DIO1|C|0|9
 RST|D|16|6
 CS|E|2|5
 NC|F|NC|A5
