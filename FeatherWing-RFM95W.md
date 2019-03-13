@@ -36,7 +36,7 @@ NC = Not Connected
     .rst = 16, // RST
     .dio = {
       15, // DIO0 = IRQ 
-      ?,  // DIO1
+      0,  // DIO1
       LMIC_UNUSED_PIN
     },</pre>
 
@@ -47,7 +47,7 @@ NC = Not Connected
     .rst = 6, // RST
     .dio = {
       10, // DIO0 = IRQ 
-      ?,  // DIO1
+      9,  // DIO1
       LMIC_UNUSED_PIN
     },</pre>
 
