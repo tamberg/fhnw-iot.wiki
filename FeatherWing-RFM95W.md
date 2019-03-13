@@ -35,9 +35,9 @@ NC = Not Connected
     .rxtx = LMIC_UNUSED_PIN,
     .rst = 16, // RST
     .dio = {
-      15, // DIO0 = IRQ 
-      0,  // DIO1
-      LMIC_UNUSED_PIN
+        15, // DIO0 = IRQ 
+        0,  // DIO1
+        LMIC_UNUSED_PIN
     },</pre>
 
 #### nRF52840
@@ -46,9 +46,9 @@ NC = Not Connected
     .rxtx = LMIC_UNUSED_PIN,
     .rst = 6, // RST
     .dio = {
-      10, // DIO0 = IRQ 
-      9,  // DIO1
-      LMIC_UNUSED_PIN
+        10, // DIO0 = IRQ 
+        9,  // DIO1
+        LMIC_UNUSED_PIN
     },</pre>
 
 ## Resources
