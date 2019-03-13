@@ -29,7 +29,7 @@ DIO1|NC|?|?
 
 NC = Not Connected
 
-#### ESP8266
+#### Feather Huzzah ESP8266
 <pre>const lmic_pinmap lmic_pins = {
     .nss = 2, // CS
     .rxtx = LMIC_UNUSED_PIN,
@@ -40,7 +40,7 @@ NC = Not Connected
         LMIC_UNUSED_PIN
     },</pre>
 
-#### nRF52840
+#### Feather nRF52840 Express
 <pre>const lmic_pinmap lmic_pins = {
     .nss = 5, // CS
     .rxtx = LMIC_UNUSED_PIN,
