@@ -29,6 +29,28 @@ DIO1|NC|?|?
 
 NC = Not Connected
 
+#### ESP8266
+<pre>const lmic_pinmap lmic_pins = {
+    .nss = 2, // CS
+    .rxtx = LMIC_UNUSED_PIN,
+    .rst = 16, // RST
+    .dio = {
+      15, // DIO0 = IRQ 
+      ?,  // DIO1
+      LMIC_UNUSED_PIN
+    },</pre>
+
+#### nRF52840
+<pre>const lmic_pinmap lmic_pins = {
+    .nss = 5, // CS
+    .rxtx = LMIC_UNUSED_PIN,
+    .rst = 6, // RST
+    .dio = {
+      10, // DIO0 = IRQ 
+      ?,  // DIO1
+      LMIC_UNUSED_PIN
+    },</pre>
+
 ## Resources
 * https://blog.werktag.io/posts/adafruit-feather-m0-lora-on-ttn/
 * https://learn.adafruit.com/using-lorawan-and-the-things-network-with-circuitpython?view=all#wiring-with-a-radio-featherwing-2-7
