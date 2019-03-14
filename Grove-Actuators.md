@@ -1,4 +1,4 @@
-# 4-Digit Display
+# 4-Digit Display (TM1637)
 <img title="(c) seeedstudio.com" width="300" src="https://c2.staticflickr.com/8/7856/47017600392_52c6ed6e58.jpg"/>
 
 ## Buy
@@ -16,6 +16,7 @@ Or
 ## Resources
 * http://wiki.seeedstudio.com/Grove-4-Digit_Display/
 * https://github.com/Seeed-Studio/Grove_4Digital_Display/ ([.zip](https://github.com/Seeed-Studio/Grove_4Digital_Display/archive/master.zip))
+* https://en.wikipedia.org/wiki/Seven-segment_display_character_representations
 
 # Buzzer
 <img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7827/47017600362_63de91d570_m.jpg"/>
