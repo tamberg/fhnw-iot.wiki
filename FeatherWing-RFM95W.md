@@ -25,7 +25,6 @@ DIO1|C|0|9
 RST|D|16|6
 CS|E|2|5
 NC|F|NC|A5
-DIO1|NC|?|?
 
 NC = Not Connected
 
