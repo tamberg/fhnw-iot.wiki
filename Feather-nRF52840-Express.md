@@ -8,7 +8,7 @@
 #### Setup (for experts)
 * https://github.com/adafruit/Adafruit_Windows_Drivers/releases/latest
 * Preferences > Additional Boards Manager URL: ```https://www.adafruit.com/package_adafruit_index.json```
-* Tools > Board > Boards Manager... > Adafruit nRF52 by Adafruit
+* Tools > Board > Boards Manager... > Adafruit nRF52
 * Linux only:
     <pre>  $ sudo apt-get install python3
     $ pip3 install --user adafruit-nrfutil
