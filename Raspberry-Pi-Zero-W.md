@@ -103,3 +103,4 @@ Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis
 ## Resources
 * https://www.raspberrypi.org/products/raspberry-pi-zero-w/
 * https://learn.adafruit.com/series/learn-raspberry-pi
+* http://www.tamberg.org/fhnw/2019/IoT00Syllabus.pdf (p.21 ff.)
