@@ -37,7 +37,8 @@ NC = Not Connected
         15, // DIO0 = IRQ 
         0,  // DIO1
         LMIC_UNUSED_PIN
-    },</pre>
+    }
+};</pre>
 
 #### Feather nRF52840 Express
 <pre>const lmic_pinmap lmic_pins = {
@@ -48,7 +49,8 @@ NC = Not Connected
         10, // DIO0 = IRQ 
         9,  // DIO1
         LMIC_UNUSED_PIN
-    },</pre>
+    }
+};</pre>
 
 ## Resources
 * https://blog.werktag.io/posts/adafruit-feather-m0-lora-on-ttn/
