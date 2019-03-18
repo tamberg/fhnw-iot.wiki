@@ -100,6 +100,11 @@ Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis
 
     3V3 (!), Pin 6 = GND, 8 = TX, 10 = RX
 
+### MAC Address
+
+$ hwaddr=$(cat /sys/class/net/eth0/address | sed 's/:/-/g')
+$ echo $hwaddr
+
 ## Resources
 * https://www.raspberrypi.org/products/raspberry-pi-zero-w/
 * https://learn.adafruit.com/series/learn-raspberry-pi
