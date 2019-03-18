@@ -102,7 +102,7 @@ Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis
 
 ### MAC Address
 
-<pre>$ hwaddr=$(cat /sys/class/net/eth0/address | sed 's/:/-/g')
+<pre>$ hwaddr=$(cat /sys/class/net/wlan0/address | sed 's/:/-/g')
 $ echo $hwaddr</pre>
 
 ## Resources
