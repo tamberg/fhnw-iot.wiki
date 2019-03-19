@@ -10,7 +10,7 @@
 * Preferences > Additional Boards Manager URL: ```https://www.adafruit.com/package_adafruit_index.json```
 * Tools > Board > Boards Manager... > Adafruit nRF52
 * Linux only:
-    <pre>  $ sudo apt-get install python3
+    <pre>$ sudo apt-get install python3
   $ pip3 install --user adafruit-nrfutil
   $ adafruit-nrfutil version
   adafruit-nrfutil version 0.5.3.post12</pre>
