@@ -60,10 +60,10 @@
 #define DHTTYPE DHT11 // DHT 11 
 //#define DHTTYPE DHT22 // DHT 22 (AM2302)
 //#define DHTTYPE DHT21 // DHT 21 (AM2301)</pre>
-    * If you get _#error "CPU SPEED NOT SUPPORTED"_ for the nRF52840, use this constructor<pre>
-#define DHTCOUNT 20 // experimental setting
-#define DHTPIN 2 // what pin we're connected to
-DHT dht(DHTPIN, DHTTYPE,DHTCOUNT);</pre>
+    * If you get _#error "CPU SPEED NOT SUPPORTED"_ for the nRF52840, use this code<pre>
+#define DHTCOUNT 20 // experimental
+#define DHTPIN 2
+DHT dht(DHTPIN, DHTTYPE, DHTCOUNT);</pre>
 
 #### DHTesp library
 * Library: Sketch > Include Library > Manage Libraries... > DHTesp > Install 
