@@ -61,8 +61,8 @@
 //#define DHTTYPE DHT22 // DHT 22 (AM2302)
 //#define DHTTYPE DHT21 // DHT 21 (AM2301)</pre>
     * If you get _#error "CPU SPEED NOT SUPPORTED"_ for the nRF52840, use this code<pre>
-#define DHTCOUNT 20 // experimental
-#define DHTPIN 2
+#define DHTCOUNT 20 // experimental value for nRF52840
+#define DHTPIN 2 // sensor connected to pin D2
 DHT dht(DHTPIN, DHTTYPE, DHTCOUNT);</pre>
 
 #### DHTesp library
