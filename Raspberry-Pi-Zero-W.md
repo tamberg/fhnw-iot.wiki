@@ -102,6 +102,10 @@ Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis
 
     3V3 (!), Pin 6 = GND, 8 = TX, 10 = RX
 
+### Remotely access your Pi
+
+Use a relay like [Ngrok](https://ngrok.com/), [Pagekite](https://pagekite.net/) or [Yaler.net](http://yaler.net).
+
 ### MAC Address
 
 <pre>$ cat /sys/class/net/wlan0/address</pre>
