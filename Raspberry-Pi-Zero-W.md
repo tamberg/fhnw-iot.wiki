@@ -67,7 +67,11 @@ Also for access via USB, add `modules-load=dwc2,g_ether` after `rootwait` in `cm
     … rootwait modules-load=dwc2,g_ether …
 
 ### Find your Pi
-With _ifconfig_ (or _ipconfig_ on Windows) you find the local IP prefix, e.g. 192.168.0.
+To find your Pi Zero via USB (if Internet Sharing is enabled), type
+
+    $ dns-sd -G v4 raspberrypi.local
+
+Or, use _ifconfig_ (or _ipconfig_ on Windows) you find the local IP prefix, e.g. 192.168.0.
 
     $ ifconfig
     en0: flags…
@@ -84,10 +88,6 @@ Then use [nmap](https://nmap.org/download.html) to scan the subnet, e.g.
     Nmap scan report for 192.168.0.42
     …
     22/tcp open  ssh
-
-Or, to find your Pi Zero via USB (if Internet Sharing is enabled), type
-
-    $ dns-sd -G v4 raspberrypi.local
 
 ### Access your Pi
 With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _raspberry_
