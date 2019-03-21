@@ -78,7 +78,7 @@ With _ifconfig_ (or _ipconfig_ on Windows) you find the local IP prefix, e.g. 19
 
 Then use [nmap](https://nmap.org/download.html) to scan the subnet, e.g.
 
-> Note: make sure port scanning is fine with the local network admin.
+> Note: make sure port scanning is fine with the local network admin, e.g. at FHNW it's not allowed.
 
     $ nmap 192.168.0.0-255 -p22
     Nmap scan report for 192.168.0.42
