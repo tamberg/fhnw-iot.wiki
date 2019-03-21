@@ -67,7 +67,7 @@ Also for access via USB, add `modules-load=dwc2,g_ether` after `rootwait` in `cm
     … rootwait modules-load=dwc2,g_ether …
 
 ### Find your Pi
-With _ifconfig_ (or _ipconfig_ on Windows)
+With _ifconfig_ (or _ipconfig_ on Windows) you find the local IP prefix, e.g. 192.168.0.
 
     $ ifconfig
     en0: flags…
@@ -76,7 +76,7 @@ With _ifconfig_ (or _ipconfig_ on Windows)
         inet 192.168.0.23
         …
 
-And [nmap](https://nmap.org/download.html), using your local IP
+Then use [nmap](https://nmap.org/download.html) to scan the subnet, e.g.
 
     $ nmap 192.168.0.0-255 -p22
     Nmap scan report for 192.168.0.42
