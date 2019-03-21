@@ -104,7 +104,7 @@ Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis
 
 ### Remotely access your Pi
 
-Use a relay like [Ngrok](https://ngrok.com/), [Pagekite](https://pagekite.net/) or [Yaler.net](http://yaler.net).
+Use a relay service like [Ngrok](https://ngrok.com/), [Pagekite](https://pagekite.net/) or [Yaler.net](http://yaler.net).
 
 ### MAC Address
 
