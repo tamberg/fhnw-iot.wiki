@@ -17,9 +17,9 @@
 * https://nodejs.org/
 #### Install
 * https://www.instructables.com/id/Install-Nodejs-and-Npm-on-Raspberry-Pi/<pre>
-    $ wget https://nodejs.org/dist/v8.9.0/node-v8.9.0-linux-armv6l.tar.gz
-    $ tar -xzf node-v8.9.0-linux-armv6l.tar.gz
-    $ cd node-v6.11.1-linux-armv6l/
+    $ wget https://nodejs.org/dist/v8.15.1/node-v8.15.1-linux-armv6l.tar.gz
+    $ tar -xzf node-v8.15.1-linux-armv6l.tar.gz
+    $ cd node-v8.15.1-linux-armv6l/
     $ sudo cp -R * /usr/local/
     $ node -v</pre>
 * https://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/<pre>
