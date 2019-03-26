@@ -60,7 +60,7 @@ Use the Etcher tool to create a bootable SD card
 
 Create an _ssh_ marker file on the SD card
 - Navigate to the disk drive named _boot_ with<pre>
-    $ cd /Volumes/boot<pre>
+    $ cd /Volumes/boot</pre>
     or<pre>
     C:\> E:</pre>
 
