@@ -52,12 +52,14 @@ Download the Raspbian Stretch Lite image ZIP
 - Download https://downloads.raspberrypi.org/raspbian_lite_latest
 - (Or https://www.raspberrypi.org/downloads/raspbian/ > Stretch Lite)
 
+#### Flash IMG
 Use the Etcher tool to create a bootable SD card
 - Install https://etcher.io/ (MacOS, Windows, Linux)
-- Flash the Raspbian Lite ZIP (or IMG) to the SD card
+- Flash the (zipped) Raspbian Lite IMG to the SD card
 - Remove and re-insert the SD card to your computer
 - There should now be a disk drive named _boot_
 
+#### Enable SSH
 Create an _ssh_ marker file on the SD card
 - The following file will enable _sshd_, the SSH daemon, on the Raspberry Pi
 - Navigate to the disk drive named _boot_ and create an empty file named _ssh_ with<pre>
@@ -68,6 +70,7 @@ Create an _ssh_ marker file on the SD card
     E:\> type nul > ssh</pre>
 - Note: once _sshd_ is enabled, the Raspberry Pi will remove the _ssh_ file
 
+#### Enable RNDIS
 Edit configuration files on the SD card
 - The following edits convert the Raspberry into a RNDIS USB device
 - Open _config.txt_ and append _dtoverlay=dwc2_<pre>
