@@ -59,28 +59,23 @@ Use the Etcher tool to create a bootable SD card
 - There should now be a disk drive named _boot_
 
 Create an _ssh_ marker file on the SD card
-- Navigate to the disk drive named _boot_ with<pre>
-    $ cd /Volumes/boot</pre>
-    or<pre>
-    C:\> E:</pre>
-
-- Create an empty file named _ssh_ with<pre>
+- Navigate to the disk drive named _boot_ and create an empty file named _ssh_ with<pre>
+    $ cd /Volumes/boot
     $ touch ssh</pre>
-    or<pre>
+    or on Windows, assuming the _boot_ drive is _E:_<pre>
+    C:\> E:</pre>
     E:\> type nul > ssh</pre>
 
-Open `config.txt` and append `dtoverlay=dwc2`
-
+Edit files on the SD card to convert the Raspberry into a RNDIS USB device
+- Open `config.txt` and append `dtoverlay=dwc2`<pre>
     $ nano config.txt
     $ cat config.txt
     …
-    dtoverlay=dwc2
-
-Open `cmdline.txt` and add `modules-load=dwc2,g_ether` after `rootwait`
-
+    dtoverlay=dwc2</pre>
+- Open `cmdline.txt` and add `modules-load=dwc2,g_ether` after `rootwait`<pre>
     $ nano cmdline.txt
     $ cat cmdline.txt
-    … rootwait modules-load=dwc2,g_ether …
+    … rootwait modules-load=dwc2,g_ether …</pre>
 
 ### Find your Pi
 To find your Pi Zero via USB (if Internet Sharing is enabled), type
