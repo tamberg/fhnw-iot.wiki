@@ -47,7 +47,8 @@
 * https://pinout.xyz/pinout/wiringpi
 
 ## Setup
-### Bootable SD card
+### Creating a bootable SD card
+#### Download IMG
 Download the Raspbian Stretch Lite image ZIP
 - Download https://downloads.raspberrypi.org/raspbian_lite_latest
 - (Or https://www.raspberrypi.org/downloads/raspbian/ > Stretch Lite)
@@ -82,6 +83,14 @@ Edit configuration files on the SD card
     $ open cmdline.txt
     $ cat cmdline.txt
     … rootwait modules-load=dwc2,g_ether …</pre>
+
+### Getting USB access from Windows
+#### Install RNDIS driver on Windows
+#### Install Bonjour 3.x on Windows
+#### Share Internet to RNDIS
+
+### Getting USB access from Mac
+#### Share Internet to RNDIS
 
 ### Find your Pi
 To find your Pi Zero via USB (if Internet Sharing is enabled), type
