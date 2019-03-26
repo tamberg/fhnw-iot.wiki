@@ -87,7 +87,13 @@ Edit configuration files on the SD card
 ### Getting USB access from Windows
 #### Install RNDIS driver on Windows
 #### Install Bonjour 3.x on Windows
+- Download iTunes installer https://www.apple.com/itunes/download/win64
+- Unpack the installer ZIP => Bonjour64.msi installer inside
+- Bonjour64.msi => Bonjour uninstall old version
+- Bonjour64.msi => Bonjour install *3.0*
+
 #### Share Internet to RNDIS
+- Wi-Fi > Properties > Sharing > [✓] Allow
 
 ### Getting USB access from Mac
 #### Share Internet to RNDIS
