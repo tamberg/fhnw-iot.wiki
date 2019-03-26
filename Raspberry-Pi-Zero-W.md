@@ -16,6 +16,7 @@
 ### Javascript
 * https://nodejs.org/
 #### Install
+* https://www.instructables.com/id/Install-Nodejs-and-Npm-on-Raspberry-Pi/
 * https://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/<pre>
     $ curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
     $ sudo apt install -y nodejs
