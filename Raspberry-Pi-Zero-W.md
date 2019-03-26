@@ -58,10 +58,16 @@ Use the Etcher tool to create a bootable SD card
 - Remove and re-insert the SD card to your computer
 - There should now be a disk drive named _boot_
 
-To enable sshd, add an (empty) file called `ssh` to the `boot` partition of the SD card, to [enable SSH](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel/)
-
+Create an _ssh_ marker file on the SD card
+- Navigate to the disk drive named _boot_ with
     $ cd /Volumes/boot
+    or
+    C:\> E:
+
+- Create an empty file named _ssh_ with
     $ touch ssh
+    or
+    E:\> type nul > ssh
 
 Open `config.txt` and append `dtoverlay=dwc2`
 
