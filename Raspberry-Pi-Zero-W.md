@@ -59,13 +59,14 @@ Use the Etcher tool to create a bootable SD card
 - There should now be a disk drive named _boot_
 
 Create an _ssh_ marker file on the SD card
-- The following file enables the _sshd_ SSH daemon on the Raspberry Pi
+- The following file will enable _sshd_, the SSH daemon, on the Raspberry Pi
 - Navigate to the disk drive named _boot_ and create an empty file named _ssh_ with<pre>
     $ cd /Volumes/boot
     $ touch ssh</pre>
     or on Windows, assuming the _boot_ drive is _E:_<pre>
     C:\> E:
     E:\> type nul > ssh</pre>
+- Note: once _sshd_ is enabled, the Raspberry Pi will remove the _ssh_ file
 
 Edit configuration files on the SD card
 - The following edits convert the Raspberry into a RNDIS USB device
