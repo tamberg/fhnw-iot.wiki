@@ -63,17 +63,17 @@ Create an _ssh_ marker file on the SD card
     $ cd /Volumes/boot
     $ touch ssh</pre>
     or on Windows, assuming the _boot_ drive is _E:_<pre>
-    C:\> E:</pre>
+    C:\> E:
     E:\> type nul > ssh</pre>
 
 Edit files on the SD card to convert the Raspberry into a RNDIS USB device
-- Open `config.txt` and append `dtoverlay=dwc2`<pre>
-    $ nano config.txt
+- Open _config.txt_ and append _dtoverlay=dwc2_<pre>
+    $ open config.txt
     $ cat config.txt
     …
     dtoverlay=dwc2</pre>
-- Open `cmdline.txt` and add `modules-load=dwc2,g_ether` after `rootwait`<pre>
-    $ nano cmdline.txt
+- Open _cmdline.txt_ and add _modules-load=dwc2,g_ether_ after _rootwait_<pre>
+    $ open cmdline.txt
     $ cat cmdline.txt
     … rootwait modules-load=dwc2,g_ether …</pre>
 
