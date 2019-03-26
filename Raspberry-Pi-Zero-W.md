@@ -91,6 +91,8 @@ Edit configuration files on the SD card
 
 ### Getting USB access from Mac
 #### Share Internet to RNDIS
+- System Preferences > Sharing > [✓] Internet
+- Sharing > Share your connection from: Wi-Fi to computers using RNDIS Ethernet Gadget
 
 ### Find your Pi
 To find your Pi Zero via USB (if Internet Sharing is enabled), type
