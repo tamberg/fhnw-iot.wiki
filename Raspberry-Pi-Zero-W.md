@@ -22,7 +22,7 @@
     $ cd node-v8.15.1-linux-armv6l/
     $ sudo cp -R * /usr/local/
     $ node -v</pre>
-* https://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/<pre>
+* Or https://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/<pre>
     $ curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
     $ sudo apt install -y nodejs
     $ node -v
