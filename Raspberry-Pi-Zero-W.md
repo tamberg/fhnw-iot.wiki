@@ -47,15 +47,16 @@
 * https://pinout.xyz/pinout/wiringpi
 
 ## Setup
-### IMG to SD card
-Download the Raspbian Stretch Lite image from
+### Bootable SD card
+Download the Raspbian Stretch Lite image ZIP
 - Download https://downloads.raspberrypi.org/raspbian_lite_latest
 - (Or https://www.raspberrypi.org/downloads/raspbian/ > Stretch Lite)
 
 Use the Etcher tool to create a bootable SD card
 - Install https://etcher.io/ (MacOS, Windows, Linux)
-- Flash the Raspbian Lite ZIP or IMG file
-- Remove and re-insert the SD card
+- Flash the Raspbian Lite ZIP (or IMG) to the SD card
+- Remove and re-insert the SD card to your computer
+- There should now be a disk drive named _boot_
 
 To enable sshd, add an (empty) file called `ssh` to the `boot` partition of the SD card, to [enable SSH](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel/)
 
