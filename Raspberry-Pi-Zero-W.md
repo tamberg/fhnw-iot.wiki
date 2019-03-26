@@ -48,26 +48,28 @@
 
 ## Setup
 ### IMG to SD card
-https://www.raspberrypi.org/downloads/raspbian/ > Download [Stretch Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) > Unzip IMG
+Download the Raspbian Stretch Lite image from
+- Download https://downloads.raspberrypi.org/raspbian_lite_latest
+- (Or https://www.raspberrypi.org/downloads/raspbian/ > Stretch Lite)
 
-Download a tool (file copy won't work) to burn the IMG to a SD card
-- https://etcher.io/ (MacOS, Windows, Linux)
-- https://github.com/RayViljoen/Raspberry-PI-SD-Installer-OS-X (Mac OSX, /dev/disk2s1)
-- https://fedoraproject.org/wiki/Fedora_ARM_Installer#Download_.26_Install_-_1.1.1-8 (Windows)
+Use the Etcher tool to create a bootable SD card
+- Install https://etcher.io/ (MacOS, Windows, Linux)
+- Flash the Raspbian Lite ZIP or IMG file
+- Remove and re-insert the SD card
 
-Then, add a (empty) file called `ssh` to the `boot` partition of the SD card, to [enable SSH](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel/)
+To enable sshd, add an (empty) file called `ssh` to the `boot` partition of the SD card, to [enable SSH](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel/)
 
     $ cd /Volumes/boot
     $ touch ssh
 
-And, to enable [access via USB, for the Zero](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/) append `dtoverlay=dwc2` to `config.txt` with
+Open `config.txt` and append `dtoverlay=dwc2`
 
     $ nano config.txt
     $ cat config.txt
     …
     dtoverlay=dwc2
 
-Also for access via USB, add `modules-load=dwc2,g_ether` after `rootwait` in `cmdline.txt`
+Open `cmdline.txt` and add `modules-load=dwc2,g_ether` after `rootwait`
 
     $ nano cmdline.txt
     $ cat cmdline.txt
