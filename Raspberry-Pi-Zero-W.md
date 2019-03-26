@@ -59,15 +59,15 @@ Use the Etcher tool to create a bootable SD card
 - There should now be a disk drive named _boot_
 
 Create an _ssh_ marker file on the SD card
-- Navigate to the disk drive named _boot_ with
-    $ cd /Volumes/boot
-    or
-    C:\> E:
+- Navigate to the disk drive named _boot_ with<pre>
+    $ cd /Volumes/boot<pre>
+    or<pre>
+    C:\> E:</pre>
 
-- Create an empty file named _ssh_ with
-    $ touch ssh
-    or
-    E:\> type nul > ssh
+- Create an empty file named _ssh_ with<pre>
+    $ touch ssh</pre>
+    or<pre>
+    E:\> type nul > ssh</pre>
 
 Open `config.txt` and append `dtoverlay=dwc2`
 
