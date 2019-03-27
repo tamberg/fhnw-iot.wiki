@@ -100,7 +100,7 @@ Edit configuration files on the SD card
 
 #### Install Bonjour 3.x on Windows
 - Download iTunes installer https://www.apple.com/itunes/download/win64
-- Unpack the installer ZIP, find the _Bonjour64.msi_ installer inside
+- Unpack the installer EXE/ZIP, find the _Bonjour64.msi_ installer inside
 - Run _Bonjour64.msi_, select Bonjour uninstall old version
 - Run _Bonjour64.msi_, select Bonjour install *3.0*
 
