@@ -27,11 +27,11 @@
     v10.15.3</pre>
 
 #### Install Noble (BLE Central)
-- Update _apt-get_ with<pre>
+* Update _apt-get_ with<pre>
     $ sudo apt-get update</pre>
-- Install prerequisites with<pre>
+* Install prerequisites with<pre>
     $ sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev</pre>
-- Install the [abandonware fork](https://github.com/abandonware/noble) of _noble_ with<pre>
+* Install the [abandonware fork](https://github.com/abandonware/noble) of _noble_ with<pre>
     $ npm install @abandonware/noble</pre>
 
 #### Libraries & Examples
