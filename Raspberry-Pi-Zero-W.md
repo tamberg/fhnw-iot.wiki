@@ -84,8 +84,20 @@ Edit configuration files on the SD card
     $ cat cmdline.txt
     … rootwait modules-load=dwc2,g_ether …</pre>
 
+#### Connect the USB
+- Insert the SD card into the Raspberry Pi (it is the Pi's "hard disk")
+- Connect the USB cable, use the left USB connector on the Raspberry Pi
+
 ### Getting USB access from Windows
 #### Install RNDIS driver on Windows
+- Download http://web1.moddevices.com/shared/mod-duo-rndis.zip<br/>
+  (see https://forum.moddevices.com/t/rndis-driver-for-windows-10/299)
+- Open device management (_WINDOWS-R_, type _cmd_, _RETURN_, type _devmgmt.msc_, _RETURN_)
+- Find the new USB device in the device tree (e.g. COM3, usually showing a warning)
+- Right click the USB device, click _Update driver software..._
+- Choose _Install from disk_, select the _mod-duo-rndis.zip_ downloaded above
+- The USB device should now show up as an _RNDIS_ device
+
 #### Install Bonjour 3.x on Windows
 - Download iTunes installer https://www.apple.com/itunes/download/win64
 - Unpack the installer ZIP => Bonjour64.msi installer inside
