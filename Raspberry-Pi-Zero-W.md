@@ -47,7 +47,7 @@
 * https://pinout.xyz/pinout/wiringpi
 
 ## Setup
-### Creating a bootable SD card
+### Create a bootable SD card
 #### Download IMG
 Download the Raspbian Stretch Lite image ZIP
 - Download https://downloads.raspberrypi.org/raspbian_lite_latest
@@ -88,7 +88,7 @@ Edit configuration files on the SD card
 - Insert the SD card into the Raspberry Pi (it is the Pi's "hard disk")
 - Connect the USB cable, use the left USB connector on the Raspberry Pi
 
-### Getting USB access from Windows
+### Get USB access from Windows
 #### Install RNDIS driver on Windows
 - Download http://web1.moddevices.com/shared/mod-duo-rndis.zip<br/>
   (see https://forum.moddevices.com/t/rndis-driver-for-windows-10/299)
@@ -152,7 +152,7 @@ Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis
 
 Use a relay service like [Ngrok](https://ngrok.com/), [Pagekite](https://pagekite.net/) or [Yaler.net](http://yaler.net).
 
-### MAC Address
+### Get the MAC Address
 
 <pre>$ cat /sys/class/net/wlan0/address</pre>
 
