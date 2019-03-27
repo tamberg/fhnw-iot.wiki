@@ -105,12 +105,12 @@ Edit configuration files on the SD card
 - Bonjour64.msi => Bonjour install *3.0*
 
 #### Share Internet to RNDIS
-- Wi-Fi > Properties > Sharing > [✓] Allow
+- _Wi-Fi > Properties > Sharing > [✓] Allow_
 
 ### Getting USB access from Mac
 #### Share Internet to RNDIS
-- System Preferences > Sharing > [✓] Internet
-- Sharing > Share your connection from: Wi-Fi to computers using RNDIS Ethernet Gadget
+- _System Preferences > Sharing > [✓] Internet_
+- _Sharing_ > Share your connection from: _Wi-Fi_ to computers using _RNDIS Ethernet Gadget_
 
 ### Find your Pi
 To find your Pi Zero via USB (if Internet Sharing is enabled), type
