@@ -30,7 +30,7 @@
 - Update _apt-get_ with<pre>
     $ sudo apt-get update</pre>
 - Install prerequisites with<pre>
-    $ sudo apt-get install install bluetooth bluez libbluetooth-dev libudev-dev</pre>
+    $ sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev</pre>
 - Install _noble_ with<pre>
     $ sudo apt-get install @abandonware/noble</pre>
 
