@@ -13,9 +13,9 @@
     $ curl -s get.pi4j.com | sudo bash</pre>
 * http://pi4j.com/example/serial.html
 * http://pi4j.com/example/control.html
-### Javascript
+### Javascript with Node.js
 * https://nodejs.org/
-#### Install
+#### Install Node.js
 * Get the latest LTS (long term support) version from https://nodejs.org/en/download/ e.g. v10.15.3
 * Or use a previous version from https://nodejs.org/en/download/releases/ (for compatibility)
 * Use the following commands with the selected version, e.g. for v10.15.3<pre>
@@ -25,6 +25,11 @@
     $ sudo cp -R * /usr/local/
     $ node -v
     v10.15.3</pre>
+
+#### Install Noble (BLE Central)
+* sudo apt-get update
+* sudo apt-get install noble
+
 #### Libraries & Examples
 * https://www.npmjs.com/package/rpi-gpio
 * https://nodejs.org/api/stream.html
