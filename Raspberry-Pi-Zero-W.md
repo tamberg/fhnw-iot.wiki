@@ -32,7 +32,7 @@
 - Install prerequisites with<pre>
     $ sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev</pre>
 - Install _noble_ with<pre>
-    $ sudo apt-get install @abandonware/noble</pre>
+    $ npm install @abandonware/noble</pre>
 
 #### Libraries & Examples
 * https://www.npmjs.com/package/rpi-gpio
