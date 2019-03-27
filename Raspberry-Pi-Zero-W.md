@@ -31,7 +31,7 @@
     $ sudo apt-get update</pre>
 - Install prerequisites with<pre>
     $ sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev</pre>
-- Install _noble_ with<pre>
+- Install the [abandonware fork](https://github.com/abandonware/noble) of _noble_ with<pre>
     $ npm install @abandonware/noble</pre>
 
 #### Libraries & Examples
