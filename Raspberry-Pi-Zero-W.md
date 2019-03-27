@@ -16,18 +16,15 @@
 ### Javascript
 * https://nodejs.org/
 #### Install
-* https://www.instructables.com/id/Install-Nodejs-and-Npm-on-Raspberry-Pi/<pre>
-    $ wget https://nodejs.org/dist/v8.15.1/node-v8.15.1-linux-armv6l.tar.gz
-    $ tar -xzf node-v8.15.1-linux-armv6l.tar.gz
-    $ cd node-v8.15.1-linux-armv6l/
+* Get the latest LTS (long term support) version from https://nodejs.org/en/download/ e.g. v10.15.3
+* Or use a previous version from https://nodejs.org/en/download/releases/ (for compatibility)
+* Use the following commands with the selected version, e.g. for v10.15.3<pre>
+    $ wget https://nodejs.org/dist/v10.15.3/node-v10.15.3-linux-armv6l.tar.gz
+    $ tar -xzf node-v10.15.3-linux-armv6l.tar.gz
+    $ cd node-v10.15.3-linux-armv6l/
     $ sudo cp -R * /usr/local/
     $ node -v
-    v8.15.1</pre>
-* Or https://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/<pre>
-    $ curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
-    $ sudo apt install -y nodejs
-    $ node -v
-    v11.9.0</pre>
+    v10.15.3</pre>
 #### Libraries & Examples
 * https://www.npmjs.com/package/rpi-gpio
 * https://nodejs.org/api/stream.html
