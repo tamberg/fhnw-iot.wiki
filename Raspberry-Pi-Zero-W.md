@@ -27,8 +27,12 @@
     v10.15.3</pre>
 
 #### Install Noble (BLE Central)
-* sudo apt-get update
-* sudo apt-get install noble
+- Update _apt-get_ with<pre>
+    $ sudo apt-get update</pre>
+- Install prerequisites with<pre>
+    $ sudo apt-get install install bluetooth bluez libbluetooth-dev libudev-dev</pre>
+- Install _noble_ with
+    $ sudo apt-get install @abandonware/noble
 
 #### Libraries & Examples
 * https://www.npmjs.com/package/rpi-gpio
