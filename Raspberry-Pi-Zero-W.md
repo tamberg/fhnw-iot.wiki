@@ -178,11 +178,11 @@ Use a relay service like [Ngrok](https://ngrok.com/), [Pagekite](https://pagekit
     $ cat ~/.ssh/id_rsa.pub
 
 #### Store the key
-(Until next reboot)
-
     $ sudo apt-get install keychain
     $ keychain ~/.ssh/id_rsa
     $ . ~/.keychain/$HOSTNAME-sh
+
+(Until next reboot)
 
 ## Resources
 * https://www.raspberrypi.org/products/raspberry-pi-zero-w/
