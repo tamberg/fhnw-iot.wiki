@@ -163,24 +163,25 @@ Use a relay service like [Ngrok](https://ngrok.com/), [Pagekite](https://pagekit
 <pre>$ cat /sys/class/net/wlan0/address</pre>
 
 ### Install git
-$ sudo apt-get update
-$ sudo apt-get install git
-$ git
+#### Install the git client
+    $ sudo apt-get update
+    $ sudo apt-get install git
+    $ git
 
 #### Configure git user
-$ git config --global user.email "USER_EMAIL"
-$ git config --global user.name "USER_NAME"
+    $ git config --global user.email "USER_EMAIL"
+    $ git config --global user.name "USER_NAME"
 
 #### Create an SSH key
-$ ssh-keygen -t rsa -b 4096 -C "USER_EMAIL"
-$ eval "$(ssh-agent -s)"
-$ cat ~/.ssh/id_rsa.pub
+    $ ssh-keygen -t rsa -b 4096 -C "USER_EMAIL"
+    $ eval "$(ssh-agent -s)"
+    $ cat ~/.ssh/id_rsa.pub
 
 #### Store the key
 (Until next reboot)
-$ sudo apt-get install keychain
-$ keychain ~/.ssh/id_rsa
-$ . ~/.keychain/$HOSTNAME-sh
+    $ sudo apt-get install keychain
+    $ keychain ~/.ssh/id_rsa
+    $ . ~/.keychain/$HOSTNAME-sh
 
 ## Resources
 * https://www.raspberrypi.org/products/raspberry-pi-zero-w/
