@@ -177,6 +177,11 @@ Use a relay service like [Ngrok](https://ngrok.com/), [Pagekite](https://pagekit
     $ eval "$(ssh-agent -s)"
     $ cat ~/.ssh/id_rsa.pub
 
+#### Register the key
+- Go to https://github.com/settings/keys<pre>
+    User Icon > Settings > SSH and GPG keys > New
+SSH key > {Paste SSH key}</pre>
+
 #### Store the key
     $ sudo apt-get install keychain
     $ keychain ~/.ssh/id_rsa
