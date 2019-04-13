@@ -3,7 +3,7 @@ The Wiki contains hardware instructions which are referenced by lessons.
 
 Found a typo or something missing? [Submit an issue](./../issues).
 ## Development tools
-### IDE
+### Integrated development environment
 * [Arduino](./Arduino)
 * [VS Code](./VS-Code)
 
