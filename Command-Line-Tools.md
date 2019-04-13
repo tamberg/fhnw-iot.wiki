@@ -5,7 +5,7 @@ $ sudo npm install coap-cli -g</pre>
 ## Usage
 * Get<pre>
 $ coap get coap://...</pre>
-* Post<pre>
+* Post, e.g. to a [PostBin](https://postb.in/)<pre>
 $ coap post -p '...' coap://...</pre>
 * Put<pre>
 $ coap put -p '...' coap://...</pre>
