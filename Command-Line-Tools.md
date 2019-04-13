@@ -5,9 +5,9 @@ $ sudo npm install coap-cli -g</pre>
 * Get<pre>
 $ coap get coap://...</pre>
 * Post<pre>
-$ coap post coap://...</pre>
+$ coap post -p '...' coap://...</pre>
 * Put<pre>
-$ coap put coap://...</pre>
+$ coap put -p '...' coap://...</pre>
 
 # curl
 ## Install cURL
