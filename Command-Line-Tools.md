@@ -2,6 +2,12 @@
 ## Install CoAP-CLI
 * https://github.com/mcollina/coap-cli/<pre>
 $ sudo npm install coap-cli -g</pre>
+* Get<pre>
+$ coap get coap://...</pre>
+* Post<pre>
+$ coap post coap://...</pre>
+* Put<pre>
+$ coap put coap://...</pre>
 
 # curl
 ## Install cURL
@@ -10,9 +16,9 @@ $ sudo npm install coap-cli -g</pre>
 ## Usage
 * Get<pre>
 $ curl -v tmb.gr/hello.html</pre>
-* Post <pre>
+* Post<pre>
 $ curl -v --data '...' ...</pre>
-* Put <pre>
+* Put<pre>
 $ curl -vX PUT ...</pre>
 
 # mqtt
