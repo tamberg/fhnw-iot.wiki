@@ -18,10 +18,10 @@ $ coap put -p '...' coap://...</pre>
 * Get<pre>
 $ curl -v tmb.gr/hello.html</pre>
 * Post<pre>
-$ curl -vX POST --data 't=23' https://postb.in/...
-$ curl -vX POST -H 'Content-Type: application/json' --data '{"t":23}' https://postb.in/...</pre>
+$ curl -v --data 't=23' https://postb.in/...
+$ curl -v -H 'Content-Type: application/json' --data '{"t":23}' https://postb.in/...</pre>
 * Put<pre>
-$ curl -vX PUT https://... --data 'hello'</pre>
+$ curl -vX PUT --data 'hello' https://postb.in/...</pre>
 
 ## Resources
 * https://curl.haxx.se/docs/manual.html
