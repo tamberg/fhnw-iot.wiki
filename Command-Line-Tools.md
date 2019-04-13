@@ -1,11 +1,13 @@
 # coap
-## Install CoAP-CLI tool
-* https://github.com/mcollina/coap-cli/
+## Install CoAP-CLI
+* https://github.com/mcollina/coap-cli/<pre>
+npm install coap-cli -g</pre>
 
 # curl
-## Install cURL CLI tool
-* https://curl.haxx.se
+## Install cURL
+* https://curl.haxx.se > Download
 
 # mqtt
-## Install MQTT.js CLI tool
-* 
+## Install MQTT.js CLI
+* https://github.com/mqttjs/MQTT.js<pre>
+$ sudo npm install mqtt -g</pre>
