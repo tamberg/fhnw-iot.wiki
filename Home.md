@@ -13,7 +13,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [coap](./Command-Line-Tools#coap)
 
 ### Network analysis
-* [Wireshark](./Wireshark)
+* [Wireshark](https://wireshark.org)
 
 ## Hardware
 
