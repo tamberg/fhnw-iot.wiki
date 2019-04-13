@@ -3,7 +3,7 @@
 * https://github.com/mcollina/coap-cli/
 
 # curl
-## Install cURL
+## Install cURL CLI tool
 * https://curl.haxx.se
 
 # mqtt
