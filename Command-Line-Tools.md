@@ -18,7 +18,7 @@ $ coap put -p '...' coap://...</pre>
 * Get<pre>
 $ curl -v tmb.gr/hello.html</pre>
 * Post, e.g. to a [PostBin](https://postb.in/)<pre>
-$ curl -v https://postb.in/b/... --data 'hello'</pre>
+$ curl -v https://postb.in/... --data 'hello'</pre>
 * Put<pre>
 $ curl -vX PUT https://... --data 'hello'</pre>
 
