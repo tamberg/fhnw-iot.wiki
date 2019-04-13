@@ -1,7 +1,7 @@
 # coap
 ## Install CoAP-CLI
 * https://github.com/mcollina/coap-cli/<pre>
-npm install coap-cli -g</pre>
+$ npm install coap-cli -g</pre>
 
 # curl
 ## Install cURL
