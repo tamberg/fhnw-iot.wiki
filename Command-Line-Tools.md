@@ -1,5 +1,5 @@
-# CoAP CLI
+# coap
 
-# Curl
+# curl
 
-# MQTT CLI
+# mqtt
