@@ -4,7 +4,7 @@
 $ sudo npm install coap-cli -g</pre>
 ## Usage
 * Get<pre>
-$ coap get coap://...</pre>
+$ coap get coap://coap.me/</pre>
 * Post<pre>
 $ coap post -p '...' coap://...</pre>
 * Put<pre>
