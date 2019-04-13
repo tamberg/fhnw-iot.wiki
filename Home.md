@@ -8,9 +8,9 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [VS Code](./VS-Code)
 
 ### Command-line tools
-* [curl](./Curl)
-* [mqtt](./Mqtt)
-* [coap](./Coap)
+* [curl](./Command-Line-Tools#curl)
+* [mqtt](./Command-Line-Tools#mqtt)
+* [coap](./Command-Line-Tools#coap)
 
 ### Network analysis
 * [Wireshark](./Wireshark)
