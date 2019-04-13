@@ -3,11 +3,11 @@ The Wiki contains hardware instructions which are referenced by lessons.
 
 Found a typo or something missing? [Submit an issue](./../issues).
 ## Development tools
-### Integrated dev. environment (IDE)
+### Development environment
 * [Arduino](./Arduino)
 * [VS Code](./VS-Code)
 
-### Command-line tools (CLI)
+### Command-line tools
 * [curl](./Curl)
 * [mqtt](./Mqtt)
 * [coap](./Coap)
