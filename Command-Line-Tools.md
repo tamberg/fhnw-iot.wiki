@@ -11,3 +11,8 @@ $ sudo npm install coap-cli -g</pre>
 ## Install MQTT.js CLI
 * https://github.com/mqttjs/MQTT.js<pre>
 $ sudo npm install mqtt -g</pre>
+## Usage
+* Subscribe <pre>
+$ mqtt sub -t 'mytopic' -h 'test.mosquitto.org'</pre>
+* Publish <pre>
+$ mqtt pub -t 'mytopic' -h 'test.mosquitto.org' -m 'Hello, world!'</pre>
