@@ -17,8 +17,9 @@ $ coap put -p '...' coap://...</pre>
 ## Usage
 * Get<pre>
 $ curl -v tmb.gr/hello.html</pre>
-* Post<pre>
-$ curl -v --data 't=23' https://postb.in/...
+* Post URL encoded<pre>
+$ curl -v --data 't=23' https://postb.in/...</pre>
+* Post JSON
 $ curl -v -H 'Content-Type: application/json' --data '{"t":23}' https://postb.in/...</pre>
 * Put<pre>
 $ curl -vX PUT --data 'hello' https://postb.in/...</pre>
