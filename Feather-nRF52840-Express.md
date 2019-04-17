@@ -23,7 +23,8 @@
 * If you get _Error loading Python lib_ on older versions of MacOS, build _adafruit-nrfutil_ from source: https://github.com/adafruit/Adafruit_nRF52_Arduino/issues/184#issuecomment-423879874
 * If the nRF52840 USB does not show up in _Tools > Port_ anymore, try to update the bootloader:
 https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/update-bootloader
-(double-click reset, open ```/Volumes/NRF52BOOT```, copy [feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.9/feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip))
+(double-click reset, open ```/Volumes/NRF52BOOT```, upgrade DFU to [feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.9/feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip), on MacOS with<pre>
+./adafruit-nrfutil-macos --verbose dfu serial --package feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip -p /dev/cu.usbmodemABCD -b 115200 --singlebank --touch 1200</pre>)
 
 #### Language
 * https://www.arduino.cc/reference/en/
