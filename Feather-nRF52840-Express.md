@@ -26,7 +26,7 @@ https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/update-boot
     * Double-click the nRF52840 reset button to mount ```/Volumes/NRF52BOOT```, then upgrade DFU to [feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.9/feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip)
     * On MacOS<pre>
 $ ls /dev/cu.*
-$ ./adafruit-nrfutil-macos --verbose dfu serial --package feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip -p /dev/cu.usbmodemABCD -b 115200 --singlebank --touch 1200</pre>)
+$ ./adafruit-nrfutil-macos --verbose dfu serial --package feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip -p /dev/cu.usbmodemABCD -b 115200 --singlebank --touch 1200</pre>
 
 #### Language
 * https://www.arduino.cc/reference/en/
