@@ -54,7 +54,7 @@
 ## Pinout
 Connect to Grove D&lt;XY&gt;
 * VCC
-* Digital
+* SIG (Digital)
 * NC
 * GND
 ## Code
