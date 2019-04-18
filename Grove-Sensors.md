@@ -5,6 +5,7 @@
 * https://www.seeedstudio.com/Grove-Button-p-766.html (~2$)
 ## Pinout
 Connect to Grove D&lt;XY&gt;
+
 Color|Signal
 :---|:---
 Black|GND
