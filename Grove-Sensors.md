@@ -36,6 +36,7 @@ Yellow|SIG (Digital)
 
 ## Pinout
 Connect to Grove A&lt;XY&gt;
+
 Color|Signal
 :---|:---
 Black|GND
@@ -59,6 +60,7 @@ Yellow|SIG (Analog)
 * https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html (~3$)
 ## Pinout
 Connect to Grove A&lt;XY&gt;
+
 Color|Signal
 :---|:---
 Black|GND
@@ -82,6 +84,7 @@ Yellow|SIG (Analog)
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-DHT1-p-745.html (~6$)
 ## Pinout
 Connect to Grove D&lt;XY&gt;
+
 Color|Signal
 :---|:---
 Black|GND
@@ -120,6 +123,7 @@ DHT dht(DHTPIN, DHTTYPE, DHTCOUNT);</pre>
 * https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html (~4$)
 ## Pinout
 Connect to Grove D&lt;XY&gt;
+
 Color|Signal
 :---|:---
 Black|GND
