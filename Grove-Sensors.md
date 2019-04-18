@@ -53,10 +53,10 @@
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-DHT1-p-745.html (~6$)
 ## Pinout
 Connect to Grove D&lt;XY&gt;
-* VCC
-* SIG (Digital)
-* NC
 * GND
+* VCC
+* NC
+* SIG (Digital)
 ## Code
 ### Arduino
 #### Grove library
