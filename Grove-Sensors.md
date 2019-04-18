@@ -45,6 +45,13 @@ Connect to Grove A&lt;XY&gt;
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html (~3$)
+## Pinout
+Connect to Grove A&lt;XY&gt;
+* GND
+* VCC
+* NC
+* SIG (Analog)
+
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
