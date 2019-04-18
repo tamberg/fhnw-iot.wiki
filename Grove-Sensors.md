@@ -106,7 +106,7 @@ Connect to Grove D&lt;XY&gt;
 * GND
 * VCC
 * NC
-* SIG (Digital)
+* SIG (Digital, PWM)
 ## Code
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... > Grove Ultrasonic Ranger > Install
