@@ -52,7 +52,7 @@
 ## Buy
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-DHT1-p-745.html (~6$)
 ## Pinout
-Connect to Grove D<XY>
+Connect to Grove <pre>D<XY></pre>
 * VCC
 * Digital
 * NC
