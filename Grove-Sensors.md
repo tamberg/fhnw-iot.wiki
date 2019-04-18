@@ -5,10 +5,12 @@
 * https://www.seeedstudio.com/Grove-Button-p-766.html (~2$)
 ## Pinout
 Connect to Grove D&lt;XY&gt;
-* GND
-* VCC
-* NC
-* SIG (Digital)
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|NC
+Yellow|SIG (Digital)
 
 ## Code
 ### Arduino
@@ -33,10 +35,12 @@ Connect to Grove D&lt;XY&gt;
 
 ## Pinout
 Connect to Grove A&lt;XY&gt;
-* GND
-* VCC
-* NC
-* SIG (Analog)
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|NC
+Yellow|SIG (Analog)
 
 ## Code
 ### Arduino
@@ -54,10 +58,12 @@ Connect to Grove A&lt;XY&gt;
 * https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-p-770.html (~3$)
 ## Pinout
 Connect to Grove A&lt;XY&gt;
-* GND
-* VCC
-* NC
-* SIG (Analog)
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|NC
+Yellow|SIG (Analog)
 
 ## Code
 ### Arduino
@@ -75,10 +81,13 @@ Connect to Grove A&lt;XY&gt;
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-DHT1-p-745.html (~6$)
 ## Pinout
 Connect to Grove D&lt;XY&gt;
-* GND
-* VCC
-* NC
-* SIG (Digital)
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|NC
+Yellow|SIG (Digital)
+
 ## Code
 ### Arduino
 #### Grove library
@@ -110,10 +119,13 @@ DHT dht(DHTPIN, DHTTYPE, DHTCOUNT);</pre>
 * https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html (~4$)
 ## Pinout
 Connect to Grove D&lt;XY&gt;
-* GND
-* VCC
-* NC
-* SIG (Digital, PWM)
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|NC
+Yellow|SIG (Digital, PWM)
+
 ## Code
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... > Grove Ultrasonic Ranger > Install
