@@ -3,6 +3,13 @@
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Button-p-766.html (~2$)
+## Pinout
+Connect to Grove D&lt;XY&gt;
+* GND
+* VCC
+* NC
+* SIG (Digital)
+
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
