@@ -101,6 +101,12 @@ DHT dht(DHTPIN, DHTTYPE, DHTCOUNT);</pre>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html (~4$)
+## Pinout
+Connect to Grove D&lt;XY&gt;
+* GND
+* VCC
+* NC
+* SIG (Digital)
 ## Code
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... > Grove Ultrasonic Ranger > Install
