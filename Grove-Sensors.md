@@ -23,6 +23,14 @@
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Light-Sensor-v1-2-p-2727.html (~3$)
+
+## Pinout
+Connect to Grove A&lt;XY&gt;
+* GND
+* VCC
+* NC
+* SIG (Analog)
+
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
