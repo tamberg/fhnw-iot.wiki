@@ -37,6 +37,17 @@ Or
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Chainable-RGB-Led-V2-0-p-2903.html (~6$)
+
+## Pinout
+Connect to Grove D&lt;XY&gt;
+
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|NC
+Yellow|SIG (Digital)
+
 ## Code
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... > Grove Chainable RGB LED > Install
