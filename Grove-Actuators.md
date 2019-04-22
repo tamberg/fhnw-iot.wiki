@@ -11,8 +11,8 @@ Color|Signal
 :---|:---
 Black|GND
 Red|VCC (3.3V)
-White|DIO
-Yellow|CLK
+White|DIO (Digital)
+Yellow|CLK (Digital)
 
 ## Code
 ### Arduino
