@@ -5,7 +5,7 @@
 * https://www.seeedstudio.com/Grove-4-Digit-Display-p-1198.html (~6$)
 
 ## Pinout
-Connect to Grove D&lt;XY&gt; (not i2c)
+Connect to Grove D&lt;XY&gt; (not I2C)
 
 Color|Signal
 :---|:---
