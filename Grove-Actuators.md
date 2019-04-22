@@ -63,12 +63,12 @@ Yellow|SIG (Digital)
 ## Pinout
 Connect to Grove D&lt;XY&gt;
 
-Color|Signal
-:---|:---
-Black|GND
-Red|VCC (3.3V)
-White|DIN/DOUT (Digital)
-Yellow|CIN/COUT (Digital)
+Color|Signal (In)|Signal (Out)
+:---|:---|:---
+Black|GND|GND
+Red|VCC (3.3V)|VCC (3.3V)
+White|DIN (Digital)|DOUT (Digital)
+Yellow|CIN (Digital)|COUT (Digital)
 
 ## Code
 ### Arduino
