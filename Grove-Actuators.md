@@ -3,6 +3,17 @@
 
 ## Buy
 * https://www.seeedstudio.com/Grove-4-Digit-Display-p-1198.html (~6$)
+
+## Pinout
+Connect to Grove D&lt;XY&gt;
+
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|NC
+Yellow|SIG (Digital)
+
 ## Code
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... > Grove 4-Digit Display > Install
@@ -23,6 +34,17 @@ Or
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Buzzer-p-768.html (~2$)
+
+## Pinout
+Connect to Grove D&lt;XY&gt;
+
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|NC
+Yellow|SIG (Digital)
+
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/ (built-in)
@@ -63,6 +85,17 @@ Yellow|SIG (Digital)
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Red-LED-p-1142.html (~2$)
+
+## Pinout
+Connect to Grove D&lt;XY&gt;
+
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|NC
+Yellow|SIG (Digital)
+
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/ (built-in)
