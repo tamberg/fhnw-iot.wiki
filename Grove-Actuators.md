@@ -5,14 +5,14 @@
 * https://www.seeedstudio.com/Grove-4-Digit-Display-p-1198.html (~6$)
 
 ## Pinout
-Connect to Grove D&lt;XY&gt;
+Connect to Grove D&lt;XY&gt; (not i2c)
 
 Color|Signal
 :---|:---
 Black|GND
 Red|VCC (3.3V)
-White|NC
-Yellow|SIG (Digital)
+White|DIO
+Yellow|CLK
 
 ## Code
 ### Arduino
