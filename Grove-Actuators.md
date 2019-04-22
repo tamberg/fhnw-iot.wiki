@@ -67,8 +67,8 @@ Color|Signal
 :---|:---
 Black|GND
 Red|VCC (3.3V)
-White|NC
-Yellow|SIG (Digital)
+White|DIN (Digital)
+Yellow|DOUT (Digital)
 
 ## Code
 ### Arduino
