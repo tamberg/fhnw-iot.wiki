@@ -67,8 +67,8 @@ Color|Signal (In)|Signal (Out)
 :---|:---|:---
 Black|GND|GND
 Red|VCC (3.3V)|VCC (3.3V)
-White|DIN (Digital)|DOUT (Digital)
-Yellow|CIN (Digital)|COUT (Digital)
+White|DIN (Digital, data in)|DOUT (Digital, data Out)
+Yellow|CIN (Digital, clock in)|COUT (Digital, clock out)
 
 ## Code
 ### Arduino
