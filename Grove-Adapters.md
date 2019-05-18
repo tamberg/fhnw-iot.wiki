@@ -53,10 +53,15 @@ _TODO_
 Grove|Raspberry Pi
 :---|:---
 A0 |?
+A1 |?
 A2 |?
+A3 |?
 A4 |?
+A5 |?
 D5 |?
+D6 |?
 D16 |?
+D17 |?
 I2C SDA|SDA
 I2C SCL|SCL
 UART TX |TX
