@@ -47,6 +47,28 @@ NC = Not Connected
 ## Pinout
 <img title="Image (c) seeedstudio.com" src="https://c2.staticflickr.com/8/7908/46322891174_d7aede24dc_o.jpg"/>
 
+### Mapping
+_TODO_
+
+Grove|Raspberry Pi
+:---|:---
+A0 |?
+A1 |?
+A2 |?
+A3 |?
+A4 |?
+A5 |?
+D2 |?
+D3 |?
+D4 |?
+D5 |?
+I2C_1 SDA|SDA
+I2C_1 SCL|SCL
+I2C_2 SDA|SDA
+I2C_2 SCL|SCL
+TX |TX
+RX |RX
+
 ## Resources
 * http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/
 
