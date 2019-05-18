@@ -52,12 +52,12 @@ _TODO_
 
 Grove|Raspberry Pi
 :---|:---
-A0 |?
-A1 |?
-A2 |?
-A3 |?
-A4 |?
-A5 |?
+A0 |*
+A1 |*
+A2 |*
+A3 |*
+A4 |*
+A5 |*
 D5 |GPIO/BCM pin 5
 D6 |GPIO/BCM pin 6
 D16 |GPIO/BCM pin 16
@@ -68,6 +68,8 @@ I2C SDA |SDA
 I2C SCL |SCL
 UART TX |TX
 UART RX |RX
+
+*) available via I2C
 
 ## Resources
 * http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/
