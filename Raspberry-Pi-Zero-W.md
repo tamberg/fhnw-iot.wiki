@@ -176,6 +176,7 @@ Use a relay service like [Ngrok](https://ngrok.com/), [Pagekite](https://pagekit
 * https://github.com/abandonware/noble (BLE Central)
 * https://github.com/abandonware/bleno (BLE Peripheral)
 ### Python
+* https://www.raspberrypi.org/documentation/linux/software/python.md (Installing Python packages)
 * https://github.com/RPi-Distro/python-gpiozero
 * https://github.com/Seeed-Studio/grove.py
 * http://www.bluez.org/ (BLE)
