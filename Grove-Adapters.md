@@ -58,12 +58,12 @@ A2 |?
 A3 |?
 A4 |?
 A5 |?
-D5 |?
-D6 |?
-D16 |?
-D17 |?
-PWM 12 |?
-PWM 13 |?
+D5 |GPIO/BCM pin 5
+D6 |GPIO/BCM pin 6
+D16 |GPIO/BCM pin 16
+D17 |GPIO/BCM pin 17
+PWM 12 |GPIO/BCM pin 12 (PWM0)
+PWM 13 |GPIO/BCM pin 13 (PWM1)
 I2C SDA |SDA
 I2C SCL |SCL
 UART TX |TX
