@@ -107,6 +107,33 @@ Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis
 
 Use a relay service like [Ngrok](https://ngrok.com/), [Pagekite](https://pagekite.net/) or [Yaler.net](http://yaler.net).
 
+### Configure Wi-Fi
+https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
+
+Open the Wi-Fi config
+
+    $ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+
+Then set the Wi-Fi credentials
+
+    country=UK
+    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+    update_config=1
+
+    network={
+        ssid="WIFI_SSID"
+        psk="WIFI_PASS"
+        key_mgmt=WPA-PSK
+    }
+
+Consider using the hashed version of psk, see output of
+
+    $ sudo wpa_passphrase 'WIFI_SSID' 'WIFI_PASS'
+
+For setup, create the same file [on the boot partition of the SD card](http://raspberrypi.stackexchange.com/questions/10251/prepare-sd-card-for-wifi-on-headless-pi) ([on Stretch](https://www.raspberrypi.org/forums/viewtopic.php?t=191252))
+
+    wpa_supplicant.conf
+
 ### Get the MAC Address
 
 <pre>$ cat /sys/class/net/wlan0/address</pre>
