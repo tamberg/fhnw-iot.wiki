@@ -16,6 +16,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Wireshark](https://wireshark.org)
 
 ## Hardware
+<img src="https://live.staticflickr.com/65535/47993555067_c2609c5749_b.jpg"/>
 
 ### Linux computers
 * [Raspberry Pi Zero W](./Raspberry-Pi-Zero-W) with Wi-Fi & BLE
