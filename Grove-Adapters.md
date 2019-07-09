@@ -1,5 +1,7 @@
 # Grove Shield for Feather
 ## Buy
+* https://www.seeedstudio.com/Grove-Shield-for-Particle-Mesh-p-4080.html (3$)
+* https://www.seeedstudio.com/Grove-Starter-Kit-for-Particle-Mesh-p-3038.html (Kit ~29$)
 * https://store.particle.io/products/grove-starter-kit?variant=13981942612037 (Kit ~35$)
 ## Code
 ### Arduino
