@@ -48,4 +48,5 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 * https://www.bluetooth.com/specifications/%20bluetooth-core-specification/bluetooth5
 * https://www.arm.com/products/silicon-ip-cpu/cortex-m/cortex-m4
 * https://learn.adafruit.com/adafruit-feather/feather-specification
+* https://github.com/adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB (PCB design files)
 * https://github.com/adafruit/Fritzing-Library/ (for documentation of breadboard projects)
