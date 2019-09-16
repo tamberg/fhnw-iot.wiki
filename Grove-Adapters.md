@@ -7,7 +7,7 @@
 ### Arduino
 * See [sensors](./Grove-Sensors) & [actuators](./Grove-Actuators)
 ## Pinout
-> Note: to make the ESP8266 work with this adapter, see [this fix](https://github.com/tamberg/fhnw-iot/issues/1#issuecomment-492726484).
+> Note: to make the ESP8266 work with this adapter, see [this fix](https://github.com/tamberg/fhnw-iot/issues/1#issuecomment-512249694).
 
 <img title="CC BY-SA tamberg.org" src="https://c1.staticflickr.com/5/4809/46259628264_2bba60a797_b.jpg"/>
 
