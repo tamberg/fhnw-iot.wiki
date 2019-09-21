@@ -50,7 +50,6 @@ NC = Not Connected
 <img title="Image (c) seeedstudio.com" src="https://c2.staticflickr.com/8/7908/46322891174_d7aede24dc_o.jpg"/>
 
 ### Mapping
-_TODO_
 
 Grove|Raspberry Pi
 :---|:---
