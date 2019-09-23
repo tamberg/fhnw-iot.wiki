@@ -16,8 +16,8 @@
 ### Mapping
 Grove|ESP8266|nRF52840
 :---|:---|:---
-A0 |A0<sup>*</sup>|A0
-A1 |**NC**<sup>**</sup> |A1
+A0 |A0 (ADC)|A0
+A1 |**NC**<sup>*</sup> |A1
 A2 |**NC**|A2
 A3 |**NC**|A3
 A4 |**NC**|A4
@@ -26,16 +26,14 @@ D2 |2  |**5**
 D3 |**16**  |**6**
 D4 |**0**  |**9**
 D5 |**15**  |**10**
-I2C_1 SDA|SDA|SDA
-I2C_1 SCL|SCL|SCL
+I2C_1 SDA|4 (SDA)|SDA
+I2C_1 SCL|5 (SCL)|SCL
 I2C_2 SDA|SDA|SDA
 I2C_2 SCL|SCL|SCL
 TX |TX  |TX
 RX |RX  |RX
 
-<sup>*</sup>A0 = ADC (on the board)
-
-<sup>**</sup>NC = Not Connected
+<sup>*</sup>NC = Not Connected
 
 ## Resources
 * https://docs.particle.io/datasheets/accessories/mesh-accessories/#grove-shield
