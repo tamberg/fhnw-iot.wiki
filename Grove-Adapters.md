@@ -26,10 +26,10 @@ D2 |2  |**5**
 D3 |**16**  |**6**
 D4 |**0**  |**9**
 D5 |**15**  |**10**
-I2C_1 SCL|**5** (SCL)|SCL
-I2C_1 SDA|**4** (SDA)|SDA
-I2C_2 SCL|**5** (SCL)|SCL
-I2C_2 SDA|**4** (SDA)|SDA
+I2C_1 SCL|**5** (SCL)|**26** (SCL)
+I2C_1 SDA|**4** (SDA)|**25** (SDA)
+I2C_2 SCL|**5** (SCL)|**26** (SCL)
+I2C_2 SDA|**4** (SDA)|**25** (SDA)
 TX |TX  |TX
 RX |RX  |RX
 
