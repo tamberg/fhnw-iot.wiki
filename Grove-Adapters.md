@@ -33,7 +33,7 @@ I2C_2 SCL|SCL|SCL
 TX |TX  |TX
 RX |RX  |RX
 
-<sup>*</sup>A0 = ADC
+<sup>*</sup>A0 = ADC<br/>
 <sup>**</sup>NC = Not Connected
 
 ## Resources
