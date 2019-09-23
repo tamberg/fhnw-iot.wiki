@@ -34,7 +34,6 @@ TX |TX  |TX
 RX |RX  |RX
 
 <sup>*</sup>A0 = ADC
-
 <sup>**</sup>NC = Not Connected
 
 ## Resources
