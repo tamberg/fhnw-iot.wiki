@@ -16,7 +16,7 @@
 ### Mapping
 Grove|ESP8266|nRF52840
 :---|:---|:---
-A0 |**ADC**, A0|A0
+A0 |A0, ADC|A0
 A1 |**NC** |A1
 A2 |**NC**|A2
 A3 |**NC**|A3
