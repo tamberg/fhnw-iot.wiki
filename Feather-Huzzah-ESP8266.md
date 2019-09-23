@@ -22,7 +22,7 @@
 * https://www.arduino.cc/reference/en/
 
 #### Troubleshooting
-* If the _Port_ is disabled, consider replacing the USB cable
+* If _Tools > Port_ is disabled, consider replacing the USB cable
 
 ## Pinout
 > Note: the Particle [Grove adapter](https://github.com/tamberg/fhnw-iot/wiki/Grove-Adapters#grove-shield-for-feather) needs [a fix](https://github.com/tamberg/fhnw-iot/issues/1#issuecomment-512249694) to work with the ESP8266.
