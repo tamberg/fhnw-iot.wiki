@@ -16,12 +16,13 @@ Yellow|CLK (Digital)
 
 ## Code
 ### Arduino
+* Library: Sketch > Include Library > Manage Libraries... > TM1637 by Avishay Orpaz > Install
+* Example: File > Examples > TM1637 > TM1637Test
+
+Or
 * Library: Sketch > Include Library > Manage Libraries... > Grove 4-Digit Display > Install
 * Example: File > Examples > Grove 4-Digit Display > ...
 
-Or
-* Library: Sketch > Include Library > Manage Libraries... > TM1637 by Avishay Orpaz > Install
-* Example: File > Examples > TM1637 > TM1637Test
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
