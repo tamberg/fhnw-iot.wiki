@@ -26,6 +26,8 @@ D2 |2  |**5**
 D3 |**16**  |**6**
 D4 |**0**  |**9**
 D5 |**15**  |**10**
+D6<sup>**</sup>|**5**  |**26**
+D7<sup>**</sup>|**4**  |**25**
 I2C_1 SCL|**5** (SCL)|**26** (SCL)
 I2C_1 SDA|**4** (SDA)|**25** (SDA)
 I2C_2 SCL|**5** (SCL)|**26** (SCL)
@@ -34,7 +36,7 @@ TX |TX  |TX
 RX |RX  |RX
 
 <sup>*</sup>NC = Not Connected
-
+<sup>**</sup> If I2C not used
 ## Resources
 * https://docs.particle.io/datasheets/accessories/mesh-accessories/#grove-shield
 
