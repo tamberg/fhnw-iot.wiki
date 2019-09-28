@@ -37,7 +37,7 @@ RX |RX  |RX
 
 <sup>*</sup>NC = Not Connected
 
-<sup>**</sup> If I2C not used
+<sup>**</sup>Only if I2C not used
 
 ## Resources
 * https://docs.particle.io/datasheets/accessories/mesh-accessories/#grove-shield
