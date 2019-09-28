@@ -35,9 +35,9 @@ I2C_2 SDA|**4** (SDA)|**25** (SDA)
 UART TX|TX  |TX
 UART RX|RX  |RX
 
-<sup>*</sup>NC = Not Connected
+<sup>*</sup>) NC = Not Connected
 
-<sup>**</sup>Only if I2C not used
+<sup>**</sup>) Only if I2C not used
 
 ## Resources
 * https://docs.particle.io/datasheets/accessories/mesh-accessories/#grove-shield
