@@ -21,13 +21,13 @@ Yellow|CLK (Digital)
 
 Or
 * Library: Sketch > Include Library > Manage Libraries... > TM1637 by Avishay Orpaz > Install
-* https://github.com/avishorp/TM1637 ([.zip](https://github.com/avishorp/TM1637/archive/master.zip))
 * Example: File > Examples > TM1637 > TM1637Test
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
 * http://wiki.seeedstudio.com/Grove-4-Digit_Display/
 * https://github.com/Seeed-Studio/Grove_4Digital_Display/ ([.zip](https://github.com/Seeed-Studio/Grove_4Digital_Display/archive/master.zip))
+* https://github.com/avishorp/TM1637 ([.zip](https://github.com/avishorp/TM1637/archive/master.zip))
 * https://en.wikipedia.org/wiki/Seven-segment_display_character_representations
 
 # Buzzer
