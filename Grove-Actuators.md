@@ -20,6 +20,7 @@ Yellow|CLK (Digital)
 * Example: File > Examples > Grove 4-Digit Display > ...
 
 Or
+* Library: Sketch > Include Library > Manage Libraries... > TM1637 by Avishay Orpaz > Install
 * https://github.com/avishorp/TM1637 ([.zip](https://github.com/avishorp/TM1637/archive/master.zip))
 * Example: File > Examples > TM1637 > TM1637Test
 ### Python on Raspberry Pi
