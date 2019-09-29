@@ -23,6 +23,7 @@ These platforms are used in the course.
 
 ## ThingSpeak
 * https://thingspeak.com/
+* https://www.mathworks.com/help/thingspeak
 * Host: api.thingspeak.com
 * Port: 80 or 443
 * POST /update?api_key=WRITE_API_KEY&field1=42
