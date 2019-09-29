@@ -27,9 +27,6 @@ Found a typo or something missing? [Submit an issue](./../issues).
 
 ### Extensions
 * [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN
-* [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather) by Particle
-* [Grove Base Hat for Raspberry Pi](./Grove-Adapters#grove-base-hat-for-raspberry-pi)
-* [Grove Jumper Wires](./Grove-Adapters#grove-jumper-wires)
 
 ### Grove sensors
 * [Button](https://github.com/tamberg/fhnw-iot/wiki/Grove-Sensors#button)
@@ -42,6 +39,11 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [4-Digit Display](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#4-digit-display-tm1637)
 * [Buzzer](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#buzzer)
 * [Chainable RGB LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#chainable-rgb-led)
+
+### Grove adapters
+* [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather) by Particle
+* [Grove Base Hat for Raspberry Pi](./Grove-Adapters#grove-base-hat-for-raspberry-pi)
+* [Grove Jumper Wires](./Grove-Adapters#grove-jumper-wires)
 
 ## IoT platforms
 * [Dweet.io](https://github.com/tamberg/fhnw-iot/wiki/IoT-Platforms#dweetio)
