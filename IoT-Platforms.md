@@ -25,14 +25,15 @@ These platforms are used in the course.
 * https://thingspeak.com/
 * Host: api.thingspeak.com
 * Port: 80 or 443
-* POST /update?key=WRITE_API_KEY&field1=42
-* POST /update?key=WRITE_API_KEY&field1=7&created_at=2019-05-03T00:00:00Z
-* GET /channels/CHANNEL_ID/feed.json?key=READ_API_KEY 
+* POST /update?api_key=WRITE_API_KEY&field1=42
+* POST /update?api_key=WRITE_API_KEY&field1=7&created_at=2019-05-03T00:00:00Z
+* GET /channels/CHANNEL_ID/feed.json?api_key=READ_API_KEY 
 ### Arduino
 * Library: Sketch > Include Library > Manage Libraries... >ThingSpeak > Install
 * Example: File > Examples > ThingSpeak > ESP8266 > WriteMultipleFields.ino
 ### Curl
 * <pre>$ curl -vX POST "http://api.thingspeak.com/update?api_key=WRITE_API_KEY&field1=42"</pre>
+* <pre>$ curl -vX POST "http://api.thingspeak.com/update?api_key=WRITE_API_KEY&field1=42&created_at=2019-05-03T00:00:00Z"</pre>
 * <pre>$ curl -v http://api.thingspeak.com/channels/CHANNEL_ID/feed.json?api_key=READ_API_KEY</pre>
 ### Raspberry Pi
 * https://bitbucket.org/tamberg/iotworkshop/src/tip/Bash/thingspeak-cputemp/
