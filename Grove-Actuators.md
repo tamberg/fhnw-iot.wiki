@@ -16,11 +16,11 @@ Yellow|CLK (Digital)
 
 ## Code
 ### Arduino
-#### ESP8266
+ESP8266
 * Library: Sketch > Include Library > Manage Libraries... > TM1637 by Avishay Orpaz > Install
 * Example: File > Examples > TM1637 > TM1637Test
 
-#### nRF52840
+nRF52840
 * Library: Sketch > Include Library > Manage Libraries... > Grove 4-Digit Display > Install
 * Example: File > Examples > Grove 4-Digit Display > NumberFlow
 
