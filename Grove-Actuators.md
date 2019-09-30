@@ -24,9 +24,9 @@ nRF52840
 * Library: Sketch > Include Library > Manage Libraries... > Grove 4-Digit Display > Install
 * Example: File > Examples > Grove 4-Digit Display > NumberFlow
     ```
-#define CLK 9 // Grove adapter D4
-#define DIO 10
-```
+    #define CLK 9 // Grove adapter D4
+    #define DIO 10
+    ```
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
