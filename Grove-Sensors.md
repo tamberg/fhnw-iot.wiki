@@ -94,21 +94,19 @@ Yellow|SIG (Digital)
 
 ## Code
 ### Arduino
-#### Grove library
-* Library: Sketch > Include Library > Manage Libraries... > Grove DHT11 > Install 
+#### nRF52840
+* Library: Sketch > Include Library > Manage Libraries... > **Grove DHT11** > Install 
 * Example: File > Examples > Grove Temperature and Humidity Sensor > DHTtester
     * In the example code, make sure to uncomment DHT11<pre>
 #define DHTTYPE DHT11 // DHT 11 
-//#define DHTTYPE DHT22 // DHT 22 (AM2302)
-//#define DHTTYPE DHT21 // DHT 21 (AM2301)</pre>
-    * If you get _#error "CPU SPEED NOT SUPPORTED"_ for the nRF52840, use this code<pre>
-#define DHTCOUNT 20 // experimental value for nRF52840
-#define DHTPIN 2 // sensor connected to pin D2
-DHT dht(DHTPIN, DHTTYPE, DHTCOUNT);</pre>
+//#define DHTTYPE DHT22 // DHT 22 (AM2302)</pre>
 
-#### DHTesp library
-* Library: Sketch > Include Library > Manage Libraries... > DHTesp > Install 
+#### ESP8266
+* Library: Sketch > Include Library > Manage Libraries... > **DHTesp** > Install 
 * Example: File > Examples > DHT sensor library for ESPx > DHT_ESP8266
+    * In the example code, make sure to use DHT11<pre>
+dht.setup(5, DHTesp::DHT11); // Grove adapter I2C_1, _2 used as D6
+//dht.setup(17, DHTesp::DHT22);</pre>
 
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
