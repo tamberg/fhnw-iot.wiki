@@ -98,15 +98,15 @@ Yellow|SIG (Digital)
 * Library: Sketch > Include Library > Manage Libraries... > **DHTesp** > Install 
 * Example: File > Examples > DHT sensor library for ESPx > DHT_ESP8266
     * In the example code, make sure to use DHT11<pre>
-//dht.setup(17, DHTesp::DHT22);
-dht.setup(5, DHTesp::DHT11); // Grove adapter I2C_1 or _2 used as D6</pre>
+//dht.setup(..., DHTesp::DHT22);
+dht.setup(..., DHTesp::DHT11);</pre>
 
 #### nRF52840
 * Library: Sketch > Include Library > Manage Libraries... > **Grove DHT11** > Install 
 * Example: File > Examples > Grove Temperature and Humidity Sensor > DHTtester
-    * In the example code, make sure to uncomment DHT11<pre>
-#define DHTTYPE DHT11 // DHT 11 
-//#define DHTTYPE DHT22 // DHT 22 (AM2302)</pre>
+    * In the example code, make sure to use DHT11<pre>
+//#define DHTTYPE DHT22
+#define DHTTYPE DHT11</pre>
 
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
