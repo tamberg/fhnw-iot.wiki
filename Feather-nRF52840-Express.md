@@ -19,6 +19,10 @@
 * Tools > Board > Adafruit Bluefruit nRF52840 Feather Express
 * Tools > Port > ...
 
+#### Libraries
+* Library: https://github.com/adafruit/Adafruit_nRF52_Arduino ([.zip](https://github.com/adafruit/Adafruit_nRF52_Arduino/releases/latest))
+* Example: File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
+
 #### Troubleshooting
 * If you get _Error loading Python lib_ on older versions of MacOS, build _adafruit-nrfutil_ from source: https://github.com/adafruit/Adafruit_nRF52_Arduino/issues/184#issuecomment-423879874
 * If the nRF52840 USB does not show up in _Tools > Port_ anymore, try to update the bootloader:
@@ -33,9 +37,6 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 
 #### Language
 * https://www.arduino.cc/reference/en/
-#### Libraries
-* Library: https://github.com/adafruit/Adafruit_nRF52_Arduino ([.zip](https://github.com/adafruit/Adafruit_nRF52_Arduino/releases/latest))
-* Example: File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
 
 ## Pinout
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts
