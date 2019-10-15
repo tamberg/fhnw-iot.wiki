@@ -3,7 +3,6 @@
 ## Code
 ### Arduino
 #### Setup (step-by-step)
-* https://learn.adafruit.com/adafruit-arduino-ide-setup/windows-driver-installation
 * https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51/setup
 #### Setup (for experts)
 * https://github.com/adafruit/Adafruit_Windows_Drivers/releases/latest
