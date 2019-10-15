@@ -21,14 +21,14 @@ Or use the [adapter PCB](https://github.com/tamberg/fhnw-iot/blob/master/08/Frit
 <img title="CC BY-SA T. Amberg, FHNW" src="https://farm8.staticflickr.com/7881/46774523664_6589a634db_z.jpg"/>
 
 ### Mapping
-RFM95W|Wing|ESP8266|nRF52840
-:---|:---|:---|:---
-NC|A|13|11
-DIO0 =<br/>IRQ|B|15|10
-DIO1|C|0|9
-RST|D|16|6
-CS|E|2|5
-NC|F|NC|A5
+RFM95W|Wing|ESP8266|M4|nRF52840
+:---|:---|:---|:---|:---
+NC|A|13|10|11
+DIO0 =<br/>IRQ|B|15|?|10
+DIO1|C|0|?|9
+RST|D|16|?|6
+CS|E|2|?|5
+NC|F|NC|?|A5
 
 NC = Not Connected
 
