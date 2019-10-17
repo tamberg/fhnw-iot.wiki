@@ -68,6 +68,7 @@ Edit configuration files on the SD card
 - _Sharing_ > Share your connection from: _Wi-Fi_ to computers using _RNDIS Ethernet Gadget_
 
 ### Get USB access from Linux
+#### Share Internet to RNDIS
 - https://superuser.com/questions/1150562/how-to-connect-to-a-raspberry-pi-zero-to-an-ubuntu-laptop-by-usb/1219319#1219319
 
 ### Find your Pi
