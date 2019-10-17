@@ -62,10 +62,13 @@ Edit configuration files on the SD card
 #### Share Internet to RNDIS
 - _Wi-Fi > Properties > Sharing > [✓] Allow_
 
-### Getting USB access from Mac
+### Get USB access from Mac
 #### Share Internet to RNDIS
 - _System Preferences > Sharing > [✓] Internet_
 - _Sharing_ > Share your connection from: _Wi-Fi_ to computers using _RNDIS Ethernet Gadget_
+
+### Get USB access from Linux
+- https://superuser.com/questions/1150562/how-to-connect-to-a-raspberry-pi-zero-to-an-ubuntu-laptop-by-usb/1219319#1219319
 
 ### Find your Pi
 To find your Pi Zero via USB (if Internet Sharing is enabled), type
