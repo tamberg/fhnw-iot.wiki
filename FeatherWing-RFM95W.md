@@ -24,11 +24,11 @@ Or use the [adapter PCB](https://github.com/tamberg/fhnw-iot/blob/master/08/Frit
 RFM95W|Wing|ESP8266|M4|nRF52840
 :---|:---|:---|:---|:---
 NC|A|13|11|7
-DIO0 =<br/>IRQ|B|15|10|11
-DIO1|C|0|9|31
-RST|D|16|6|30
-CS|E|2|5|27
-NC|F|NC|19|29
+DIO0 =<br/>IRQ|B|15|10|10
+DIO1|C|0|9|9
+RST|D|16|6|6
+CS|E|2|5|5
+NC|F|NC|19|19
 
 NC = Not Connected
 
@@ -58,12 +58,12 @@ NC = Not Connected
 
 #### Feather nRF52840 Express
 <pre>const lmic_pinmap lmic_pins = {
-    .nss = 27, // CS
+    .nss = 5, // CS
     .rxtx = LMIC_UNUSED_PIN,
-    .rst = 30, // RST
+    .rst = 6, // RST
     .dio = {
-        11, // DIO0 = IRQ 
-        31,  // DIO1
+        10, // DIO0 = IRQ 
+        9,  // DIO1
         LMIC_UNUSED_PIN
     }
 };</pre>
