@@ -32,8 +32,8 @@ I2C_1 SCL|**5** (SCL)|**21** (SCL)|**21** (SCL)
 I2C_1 SDA|**4** (SDA)|**22** (SDA)|**22** (SDA)
 I2C_2 SCL|**5** (SCL)|**21** (SCL)|**21** (SCL)
 I2C_2 SDA|**4** (SDA)|**22** (SDA)|**22** (SDA)
-UART TX|TX  |1 (TX) |1 (TX)
-UART RX|RX  |0 (RX) |0 (RX)
+UART TX|TX  |**1** (TX) |**1** (TX)
+UART RX|RX  |**0** (RX) |**0** (RX)
 
 <sup>*</sup>) NC = Not Connected
 
