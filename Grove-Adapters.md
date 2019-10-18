@@ -14,26 +14,26 @@
 * [Layout](https://community.particle.io/uploads/default/original/3X/f/5/f53141349fdb736887dbd6e5bc55586220be32ba.png) via [this forum post](https://community.particle.io/t/particle-mesh-starter-kit-grove-adapter-issue/48059/2) or [as a ZIP](https://github.com/SeeedDocument/Grove-Shield-for-Particle-Mesh/raw/master/res/Grove%20Shield%20for%20Particle%20Mesh.zip) from Seeed.
 
 ### Mapping
-Grove|ESP8266|nRF52840
+Grove|ESP8266|M4|nRF52840
 :---|:---|:---
-A0 |A0 (ADC)|A0
-A1 |**NC**<sup>*</sup> |A1
-A2 |**NC**|A2
-A3 |**NC**|A3
-A4 |**NC**|A4
-A5 |**NC**|A5
-D2 |2  |**5**
-D3 |**16**  |**6**
-D4 |**0**  |**9**
-D5 |**15**  |**10**
-D6<sup>**</sup>|**5**  |**26**
-D7<sup>**</sup>|**4**  |**25**
-I2C_1 SCL|**5** (SCL)|**26** (SCL)
-I2C_1 SDA|**4** (SDA)|**25** (SDA)
-I2C_2 SCL|**5** (SCL)|**26** (SCL)
-I2C_2 SDA|**4** (SDA)|**25** (SDA)
-UART TX|TX  |TX
-UART RX|RX  |RX
+A0 |A0 (ADC)|A0|A0
+A1 |**NC**<sup>*</sup> |A1|A1
+A2 |**NC**|A2|A2
+A3 |**NC**|A3|A3
+A4 |**NC**|A4|A4
+A5 |**NC**|A5|A5
+D2 |2  |**5**|**5**
+D3 |**16**|**6**|**6**
+D4 |**0**|**9**|**9**
+D5 |**15**|**10**|**10**
+D6<sup>**</sup>|**5**  |**21**
+D7<sup>**</sup>|**4**  |**22**
+I2C_1 SCL|**5** (SCL)|**21** (SCL)|**21** (SCL)
+I2C_1 SDA|**4** (SDA)|**22** (SDA)|**22** (SDA)
+I2C_2 SCL|**5** (SCL)|**21** (SCL)|**21** (SCL)
+I2C_2 SDA|**4** (SDA)|**22** (SDA)|**22** (SDA)
+UART TX|TX  |TX |TX
+UART RX|RX  |RX |RX
 
 <sup>*</sup>) NC = Not Connected
 
