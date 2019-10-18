@@ -41,7 +41,7 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 ## Pinout
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts
 * https://learn.adafruit.com/bluefruit-nrf52-feather-learning-guide/device-pinout
-<img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/046/248/large1024/microcontrollers_Feather_NRF52_Pinout_v1.2-1.png?1504885794"/>
+<img title="CC BY-SA adafruit.com" src="https://learn.adafruit.com/assets/68578"/>
 
 ## Resources
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather ([.pdf](https://cdn-learn.adafruit.com/downloads/pdf/introducing-the-adafruit-nrf52840-feather.pdf))
