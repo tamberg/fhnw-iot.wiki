@@ -138,6 +138,22 @@ For setup, create the same file [on the boot partition of the SD card](http://ra
 
     wpa_supplicant.conf
 
+### Configure interface priorities
+
+To display the priority metric, use
+
+    $ route -n
+
+To change the priority metric, type
+
+    $ sudo nano /etc/dhcpcd.conf
+
+    interface wlan0
+        metric 200
+
+    interface usb0
+        metric 300
+
 ### Get the MAC Address
 
 <pre>$ cat /sys/class/net/wlan0/address</pre>
