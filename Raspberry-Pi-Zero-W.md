@@ -130,6 +130,10 @@ Then set the Wi-Fi credentials
         key_mgmt=WPA-PSK
     }
 
+To activate the new config, type
+
+    $ sudo ifconfig wlan0 up
+
 Consider using the hashed version of psk, see output of
 
     $ sudo wpa_passphrase 'WIFI_SSID' 'WIFI_PASS'
