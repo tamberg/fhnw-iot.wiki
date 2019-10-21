@@ -130,13 +130,13 @@ Then set the Wi-Fi credentials
         key_mgmt=WPA-PSK
     }
 
-To activate the new config, type
-
-    $ sudo ifconfig wlan0 up
-
 Consider using the hashed version of psk, see output of
 
     $ sudo wpa_passphrase 'WIFI_SSID' 'WIFI_PASS'
+
+To activate the new config, type
+
+    $ sudo ifconfig wlan0 up
 
 For setup, create the same file [on the boot partition of the SD card](http://raspberrypi.stackexchange.com/questions/10251/prepare-sd-card-for-wifi-on-headless-pi) ([on Stretch](https://www.raspberrypi.org/forums/viewtopic.php?t=191252))
 
