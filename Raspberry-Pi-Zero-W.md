@@ -144,7 +144,7 @@ To display the priority metric, use
 
     $ route -n
 
-To change the priority metric, type
+To change the priority metric (here wlan0 before usb0), type
 
     $ sudo nano /etc/dhcpcd.conf
 
