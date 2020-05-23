@@ -231,7 +231,7 @@ To change the priority metric (here wlan0 before usb0), type
 * https://github.com/RPi-Distro/python-gpiozero
 * https://github.com/Seeed-Studio/grove.py
 * http://www.bluez.org/ (BLE)
-### C (for experts)
+### C
 * http://wiringpi.com/
 * https://github.com/tamberg/fhnw-syspr
 
