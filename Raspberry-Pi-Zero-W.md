@@ -233,7 +233,7 @@ To change the priority metric (here wlan0 before usb0), type
 * http://www.bluez.org/ (BLE)
 ### C (for experts)
 * http://wiringpi.com/
-* https://github.com/tamberg/fhnw-syspr/tree/v1.0
+* https://github.com/tamberg/fhnw-syspr
 
 ## Pinout
 * https://pinout.xyz/
