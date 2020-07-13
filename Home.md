@@ -39,6 +39,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [4-Digit Display](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#4-digit-display-tm1637)
 * [Buzzer](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#buzzer)
 * [Chainable RGB LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#chainable-rgb-led)
+* [LED](https://github.com/tamberg/fhnw-iot/wiki/Grove-Actuators#led)
 
 ### Grove adapters
 * [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather) by Particle
