@@ -11,7 +11,7 @@ Download the Raspbian Stretch Lite image ZIP
 #### Flash IMG
 Use the Raspberry Pi Imager tool to create a bootable SD card
 - Install https://raspberrypi.org/downloads/ (MacOS, Windows, Linux)
-- Write the _Pi (other) > Lite_ image to the SD card
+- Write the _Raspberry Pi OS (other) > Lite_ image to the SD card
 - Remove and re-insert the SD card to your computer
 - There should now be a disk drive named _boot_
 
