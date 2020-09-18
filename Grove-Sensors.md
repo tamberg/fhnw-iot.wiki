@@ -67,7 +67,7 @@ Yellow|SIG (Analog)
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
-* Example: File > Examples > AnalogReadSerial
+* Example: File > Examples > Basics > AnalogReadSerial
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
