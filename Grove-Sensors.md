@@ -14,9 +14,10 @@ White|NC
 Yellow|SIG (Digital)
 
 ## Code
-### CircuitPython
-* Example: https://github.com/adafruit/Adafruit_Learning_System_Guides/blob/master/CircuitPython_Essentials/CircuitPython_Digital_In_Out.py
-* API Docs: https://circuitpython.readthedocs.io/en/latest/shared-bindings/digitalio/index.html
+### Arduino
+* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
+* Example: File > Examples > Basics > DigitalReadSerial
+
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 
@@ -42,7 +43,7 @@ Yellow|SIG (Analog)
 ## Code
 ### Arduino
 * https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
-* Example: File > Examples > AnalogReadSerial
+* Example: File > Examples > Basics > AnalogReadSerial
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
