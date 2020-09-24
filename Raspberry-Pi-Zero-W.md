@@ -235,6 +235,7 @@ To change the priority metric (here wlan0 before usb0), type
 * https://pinout.xyz/pinout/wiringpi
 
 ## Resources
+* https://github.com/raspberrypi/firmware
 * https://www.raspberrypi.org/products/raspberry-pi-zero-w/
 * https://learn.adafruit.com/series/learn-raspberry-pi
 * http://www.tamberg.org/fhnw/2019/Syspr00Einfuehrung.pdf (p.21 ff.)
