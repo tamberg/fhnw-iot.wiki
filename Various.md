@@ -23,6 +23,7 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-Time-of-Flight-Distance-Sensor-VL53L0X.html $12.95
 * https://www.seeedstudio.com/Grove-1-Wire-Thermocouple-Amplifier-MAX31850K.html $13.95
 * https://www.seeedstudio.com/Grove-I2C-Thermocouple-Amplifier-MCP9600.html $16.90
+* https://www.u-blox.com/en/product/pam-7q-module GPS $40.00
 
 # Actuators
 * https://www.adafruit.com/product/169 Micro Servo $5.95
