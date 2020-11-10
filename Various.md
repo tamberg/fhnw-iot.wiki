@@ -1,7 +1,6 @@
-# Various
 Limited availability, get in touch.
 
-## Sensors
+# Sensors
 * https://www.seeedstudio.com/Grove-UV-Sensor.html $9.90
 * https://www.adafruit.com/product/189 PIR Motion Sensor $9.95
 * https://www.seeedstudio.com/Grove-PIR-Motion-Sensor.html $7.90
@@ -19,7 +18,7 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-Laser-PM2-5-Sensor-HM3301.html $29.90
 * https://www.seeedstudio.com/Grove-Electricity-Sensor.html $5.90
 
-## Actuators
+# Actuators
 * https://www.seeedstudio.com/Grove-Triple-Color-E-Ink-Display-2-13-p-2889.html $19.90
 * https://www.seeedstudio.com/Grove-Vibration-Motor.html $2.90
 * https://www.seeedstudio.com/Grove-RGB-LED-Ring-20-WS2813-Mini.html $9.90
@@ -27,6 +26,6 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-RGB-LED-Stick-10-WS2813-Mini.html $4.90
 * https://www.seeedstudio.com/Grove-Variable-Color-LED-p-852.html $3.90
 
-## Adapters
+# Adapters
 * https://www.seeedstudio.com/Grove-Breadboard-p-4034.html $2.90
 * https://www.seeedstudio.com/Grove-RS485-p-2924.html $3.95
