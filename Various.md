@@ -13,6 +13,7 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-Infrared-Receiver.html $3.90 (3)
 * https://www.seeedstudio.com/Grove-Tilt-Switch.html $2.90
 * https://www.seeedstudio.com/Grove-Water-Sensor.html $2.90
+* https://www.seeedstudio.com/Grove-Moisture-Sensor.html $2.99 (2)
 * https://www.seeedstudio.com/Grove-Electricity-Sensor.html $5.90
 * https://www.seeedstudio.com/Grove-Laser-PM2-5-Sensor-HM3301.html $29.90
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-SHT31.html $11.90
