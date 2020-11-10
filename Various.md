@@ -25,6 +25,7 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-I2C-Thermocouple-Amplifier-MCP9600.html $16.90
 
 # Actuators
+* https://www.adafruit.com/product/169 Micro Servo $5.95
 * https://www.seeedstudio.com/Grove-Relay.html $2.90
 * https://www.seeedstudio.com/Grove-Electromagnet.html $8.90
 * https://www.seeedstudio.com/Grove-Vibration-Motor.html $2.90
