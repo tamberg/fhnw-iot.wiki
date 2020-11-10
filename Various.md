@@ -1,30 +1,30 @@
 Limited availability, get in touch.
 
 # Sensors
-* https://www.seeedstudio.com/Grove-UV-Sensor.html $9.90
+* https://www.seeedstudio.com/Grove-Dual-Button-p-4529.html $2.20
+* https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-P.html $2.90
 * https://www.adafruit.com/product/189 PIR Motion Sensor $9.95
 * https://www.seeedstudio.com/Grove-PIR-Motion-Sensor.html $7.90
 * https://www.seeedstudio.com/Grove-Adjustable-PIR-Motion-Sensor.html $7.90
 * https://www.seeedstudio.com/Grove-Human-Presence-Sensor-AK9753.html $16.95
+* https://www.seeedstudio.com/Grove-UV-Sensor.html $9.90
 * https://www.seeedstudio.com/Grove-Infrared-Emitter.html $3.90 (3)
 * https://www.seeedstudio.com/Grove-Infrared-Receiver.html $3.90 (3)
-* https://www.seeedstudio.com/Grove-Time-of-Flight-Distance-Sensor-VL53L0X.html $12.95
 * https://www.seeedstudio.com/Grove-Tilt-Switch.html $2.90
-* https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-P.html $2.90
+* https://www.seeedstudio.com/Grove-Water-Sensor.html $2.90
+* https://www.seeedstudio.com/Grove-Electricity-Sensor.html $5.90
+* https://www.seeedstudio.com/Grove-Laser-PM2-5-Sensor-HM3301.html $29.90
 * https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD30-p-2911.html $59.95
 * https://www.seeedstudio.com/Grove-Sound-Sensor-Based-on-LM386-amplifier-Arduino-Compatible.html $4.90
-* https://www.seeedstudio.com/Grove-Dual-Button-p-4529.html $2.20
-* https://www.seeedstudio.com/Grove-Water-Sensor.html $2.90
-* https://www.seeedstudio.com/Grove-Laser-PM2-5-Sensor-HM3301.html $29.90
-* https://www.seeedstudio.com/Grove-Electricity-Sensor.html $5.90
+* https://www.seeedstudio.com/Grove-Time-of-Flight-Distance-Sensor-VL53L0X.html $12.95
 
 # Actuators
-* https://www.seeedstudio.com/Grove-Triple-Color-E-Ink-Display-2-13-p-2889.html $19.90
 * https://www.seeedstudio.com/Grove-Vibration-Motor.html $2.90
+* https://www.seeedstudio.com/Grove-Variable-Color-LED-p-852.html $3.90
+* https://www.seeedstudio.com/Grove-RGB-LED-Stick-10-WS2813-Mini.html $4.90
 * https://www.seeedstudio.com/Grove-RGB-LED-Ring-20-WS2813-Mini.html $9.90
 * https://www.seeedstudio.com/Grove-OLED-Display-0-96-SSD1315-p-4294.html $3.90
-* https://www.seeedstudio.com/Grove-RGB-LED-Stick-10-WS2813-Mini.html $4.90
-* https://www.seeedstudio.com/Grove-Variable-Color-LED-p-852.html $3.90
+* https://www.seeedstudio.com/Grove-Triple-Color-E-Ink-Display-2-13-p-2889.html $19.90
 
 # Adapters
 * https://www.seeedstudio.com/Grove-Breadboard-p-4034.html $2.90
