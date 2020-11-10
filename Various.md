@@ -16,12 +16,13 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-Electricity-Sensor.html $5.90
 * https://www.seeedstudio.com/Grove-Laser-PM2-5-Sensor-HM3301.html $29.90
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-SHT31.html $11.90
-* https://www.seeedstudio.com/Grove-VOC-and-eCO2-Gas-Sensor-for-Arduino-SGP30.html ($15.90)
+* https://www.seeedstudio.com/Grove-VOC-and-eCO2-Gas-Sensor-for-Arduino-SGP30.html $15.90 (2)
 * https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD30-p-2911.html $59.95
 * https://www.seeedstudio.com/Grove-Sound-Sensor-Based-on-LM386-amplifier-Arduino-Compatible.html $4.90
 * https://www.seeedstudio.com/Grove-Time-of-Flight-Distance-Sensor-VL53L0X.html $12.95
 
 # Actuators
+* https://www.seeedstudio.com/Grove-Electromagnet.html $8.90
 * https://www.seeedstudio.com/Grove-Vibration-Motor.html $2.90
 * https://www.seeedstudio.com/Grove-Variable-Color-LED-p-852.html $3.90
 * https://www.seeedstudio.com/Grove-RGB-LED-Stick-10-WS2813-Mini.html $4.90
