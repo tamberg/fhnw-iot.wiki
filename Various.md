@@ -25,6 +25,7 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-I2C-Thermocouple-Amplifier-MCP9600.html $16.90
 
 # Actuators
+* https://www.seeedstudio.com/Grove-Relay.html $2.90
 * https://www.seeedstudio.com/Grove-Electromagnet.html $8.90
 * https://www.seeedstudio.com/Grove-Vibration-Motor.html $2.90
 * https://www.seeedstudio.com/Grove-Variable-Color-LED-p-852.html $3.90
