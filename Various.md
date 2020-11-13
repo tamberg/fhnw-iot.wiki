@@ -2,6 +2,7 @@ Limited availability, get in touch.
 
 # Sensors
 * https://www.seeedstudio.com/Grove-Button-P.html $1.90
+* https://www.seeedstudio.com/Grove-Red-LED-Button.html $2.45
 * https://www.seeedstudio.com/Grove-Dual-Button-p-4529.html $2.20
 * https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-P.html $2.90
 * https://www.seeedstudio.com/Grove-Encoder.html $4.90
