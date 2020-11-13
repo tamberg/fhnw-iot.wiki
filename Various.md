@@ -1,9 +1,10 @@
 Limited availability, get in touch.
 
 # Sensors
-* https://www.seeedstudio.com/Grove-Encoder.html $4.90
-* https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-P.html $2.90
+* https://www.seeedstudio.com/Grove-Button-P.html $1.90
 * https://www.seeedstudio.com/Grove-Dual-Button-p-4529.html $2.20
+* https://www.seeedstudio.com/Grove-Rotary-Angle-Sensor-P.html $2.90
+* https://www.seeedstudio.com/Grove-Encoder.html $4.90
 * https://www.adafruit.com/product/189 PIR Motion Sensor $9.95
 * https://www.seeedstudio.com/Grove-PIR-Motion-Sensor.html $7.90 (2)
 * https://www.seeedstudio.com/Grove-Adjustable-PIR-Motion-Sensor.html $7.90
