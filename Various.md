@@ -22,7 +22,7 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-Temperature-Humidity-Sensor-Pro-AM2302-DHT22.html $9.90
 * https://www.seeedstudio.com/Grove-VOC-and-eCO2-Gas-Sensor-for-Arduino-SGP30.html $15.90 (2)
 * https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD30-p-2911.html $59.95
-* https://www.seeedstudio.com/Grove-Sound-Sensor-Based-on-LM386-amplifier-Arduino-Compatible.html $4.90
+* https://www.seeedstudio.com/Grove-Sound-Sensor-Based-on-LM386-amplifier-Arduino-Compatible.html $4.90 (2)
 * https://www.seeedstudio.com/Grove-Time-of-Flight-Distance-Sensor-VL53L0X.html $12.95
 * https://www.seeedstudio.com/Grove-1-Wire-Thermocouple-Amplifier-MAX31850K.html $13.95
 * https://www.seeedstudio.com/Grove-I2C-Thermocouple-Amplifier-MCP9600.html $16.90
