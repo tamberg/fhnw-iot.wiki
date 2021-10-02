@@ -25,7 +25,8 @@
 * Example: File > Examples > Adafruit BLE Libraries for Bluefruit52 > ...
 
 #### Troubleshooting
-* If you get _Error loading Python lib_ on older versions of MacOS, build _adafruit-nrfutil_ from source: https://github.com/adafruit/Adafruit_nRF52_Arduino/issues/184#issuecomment-423879874
+* If you get an _Undefined reference to Serial_ error, add `#include "Adafruit_TinyUSB.h";`, see https://github.com/tamberg/fhnw-iot/issues/22
+* If you get _Error loading Python lib_, update _adafruit-nrfutil_, see https://github.com/tamberg/fhnw-iot/issues/21
 * If the nRF52840 USB does not show up in _Tools > Port_ anymore, try to update the bootloader:
 https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/update-bootloader
     * Double-click the nRF52840 reset button to mount ```/Volumes/NRF52BOOT```
