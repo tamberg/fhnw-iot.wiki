@@ -31,7 +31,6 @@ Edit configuration files on the SD card
     …
     dtoverlay=dwc2</pre>
 - Open _cmdline.txt_ and add _modules-load=dwc2,g_ether_ after _rootwait_<pre>
-    $ cd /Volumes/boot
     $ open cmdline.txt
     $ cat cmdline.txt
     … rootwait modules-load=dwc2,g_ether …</pre>
