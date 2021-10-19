@@ -25,14 +25,22 @@ Create an _ssh_ marker file on the SD card
 Edit configuration files on the SD card
 - The following edits convert the Raspberry into a RNDIS USB device
 - Open _config.txt_ and append _dtoverlay=dwc2_<pre>
+    $ cd /Volumes/boot
     $ open config.txt
     $ cat config.txt
     …
     dtoverlay=dwc2</pre>
 - Open _cmdline.txt_ and add _modules-load=dwc2,g_ether_ after _rootwait_<pre>
+    $ cd /Volumes/boot
     $ open cmdline.txt
     $ cat cmdline.txt
     … rootwait modules-load=dwc2,g_ether …</pre>
+
+#### Configure Wi-Fi
+- On the disk drive named _boot_, create a file named _wpa_supplicant.conf_<pre>
+    $ cd /Volumes/boot
+    $ nano wpa_supplicant.conf
+- For file content and options, see [Configure Wi-Fi](#configure-wi-fi-1)
 
 #### Connect the USB
 - Insert the SD card into the Raspberry Pi (it is the Pi's "hard disk")
@@ -109,12 +117,13 @@ Use a relay service like [Ngrok](https://ngrok.com/), [Pagekite](https://pagekit
 ### Configure Wi-Fi
 https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
 
-Open the Wi-Fi config
+Open the Wi-Fi config file _wpa_supplicant.conf_ (or create it on the SD card)
 
     $ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 
-Then set the Wi-Fi credentials
+The file should contain the following content (using your credentials)
 
+    country=UK
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
 
