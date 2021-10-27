@@ -209,7 +209,7 @@ To change the priority metric (here wlan0 before usb0), type
 ### Javascript with Node.js
 * https://nodejs.org/
 #### Install Node.js
-* Get the latest LTS (long term support) version from https://nodejs.org/en/download/ e.g. v10.15.3
+* Get the latest LTS (long term support) version from https://nodejs.org/en/download/ e.g. v14.18.1
 * Or use a previous version from https://nodejs.org/en/download/releases/ (for compatibility)
 * Use the following commands with the selected version, e.g. for v10.15.3<pre>
     $ wget https://unofficial-builds.nodejs.org/download/release/v14.18.1 node-v14.18.1-linux-armv6l.tar.gz
