@@ -37,8 +37,12 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-Variable-Color-LED-p-852.html $3.90
 * https://www.seeedstudio.com/Grove-RGB-LED-Stick-10-WS2813-Mini.html $4.90
 * https://www.seeedstudio.com/Grove-RGB-LED-Ring-20-WS2813-Mini.html $9.90
+* https://www.seeedstudio.com/Grove-LED-Bar-v2-0.html $4.30
 * https://www.adafruit.com/product/181 LCD Display 2 x 16 Characters (w/ [I2C](https://de.aliexpress.com/item/32810994907.html)) $9.95
-* https://www.seeedstudio.com/Grove-OLED-Display-0-96-SSD1315-p-4294.html $3.90
+* https://www.seeedstudio.com/Grove-OLED-Display-0-66-SSD1306-v1-0-p-5096.html $5.50
+* https://www.seeedstudio.com/Grove-OLED-Display-0-96-SSD1315-p-4294.html $3.90 (2)
+* https://www.seeedstudio.com/Grove-OLED-Display-1-12.html $16.40
+* https://www.seeedstudio.com/Grove-RTC-DS1307.html $7.60
 * https://www.seeedstudio.com/Grove-Triple-Color-E-Ink-Display-2-13-p-2889.html $19.90
 
 # Adapters
