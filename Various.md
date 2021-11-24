@@ -50,4 +50,5 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-Shield-for-Particle-Mesh-p-4080.html $2.90
 * https://www.seeedstudio.com/Grove-Breadboard-p-4034.html $2.90
 * https://www.seeedstudio.com/Grove-I2C-Hub.html $3.20
+* https://www.seeedstudio.com/Grove-I2C-ADC.html $14.20
 * https://www.seeedstudio.com/Grove-RS485-p-2924.html $3.95
