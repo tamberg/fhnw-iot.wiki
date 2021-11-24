@@ -35,7 +35,7 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-Electromagnet.html $8.90
 * https://www.seeedstudio.com/Grove-Vibration-Motor.html $2.90
 * https://www.seeedstudio.com/Grove-Variable-Color-LED-p-852.html $3.90
-* https://www.seeedstudio.com/Grove-RGB-LED-Stick-10-WS2813-Mini.html $4.90
+* https://www.seeedstudio.com/Grove-RGB-LED-Stick-10-WS2813-Mini.html $4.90 (3)
 * https://www.seeedstudio.com/Grove-RGB-LED-Ring-20-WS2813-Mini.html $9.90
 * https://www.seeedstudio.com/Grove-LED-Bar-v2-0.html $4.30
 * https://www.adafruit.com/product/181 LCD Display 2 x 16 Characters (w/ [I2C](https://de.aliexpress.com/item/32810994907.html)) $9.95
