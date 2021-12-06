@@ -14,3 +14,4 @@ Some IoT-related books worth reading but not required.
 ## Makers
 * https://www.amazon.de/Designing-Internet-Things-Adrian-McEwen/dp/111843062X
 * https://www.amazon.de/Making-Things-Talk-Sensors-Networks/dp/1680452150 ([German](https://www.amazon.de/Making-Things-Talk-hören-fühlen/dp/386899162X))
+* https://www.amazon.de/Making-Embedded-Systems-Patterns-Software/dp/1449302149
