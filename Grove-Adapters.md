@@ -77,6 +77,7 @@ UART<sup>**</sup> TX |TX
 UART<sup>**</sup> RX |RX
 
 <sup>*</sup>) available via I2C
+
 <sup>**</sup>) /dev/ttyS0 (if enabled in _raspi-config_)
 
 ## Resources
