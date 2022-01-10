@@ -73,10 +73,11 @@ PWM 12 |GPIO/BCM pin 12 (PWM0)
 PWM 13 |GPIO/BCM pin 13 (PWM1)
 I2C SDA |SDA
 I2C SCL |SCL
-UART TX |TX
-UART RX |RX
+UART<sup>**</sup> TX |TX
+UART<sup>**</sup> RX |RX
 
-*) available via I2C
+<sup>*</sup>) available via I2C
+<sup>**</sup>) /dev/ttyS0 (if enabled in _raspi-config_)
 
 ## Resources
 * http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/
