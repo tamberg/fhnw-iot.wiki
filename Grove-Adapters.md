@@ -32,12 +32,14 @@ I2C_1 SCL|**5** (SCL)|**21** (SCL)|**23** (SCL)
 I2C_1 SDA|**4** (SDA)|**22** (SDA)|**22** (SDA)
 I2C_2 SCL|**5** (SCL)|**21** (SCL)|**23** (SCL)
 I2C_2 SDA|**4** (SDA)|**22** (SDA)|**22** (SDA)
-UART TX|TX  |**1** (TX) |**1** (TX)
-UART RX|RX  |**0** (RX) |**0** (RX)
+UART<sup>***</sup> TX|TX  |**1** (TX) |**1** (TX)
+UART<sup>***</sup> RX|RX  |**0** (RX) |**0** (RX)
 
 <sup>*</sup>) NC = Not Connected
 
 <sup>**</sup>) Only if I2C not used
+
+<sup>***</sup>) Serial1 in Arduino
 
 ## Resources
 * https://docs.particle.io/datasheets/accessories/mesh-accessories/#grove-shield
