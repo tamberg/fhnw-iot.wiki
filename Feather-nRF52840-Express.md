@@ -8,7 +8,7 @@
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/arduino-bsp-setup
 #### Setup (for experts)
 * https://github.com/adafruit/Adafruit_Windows_Drivers/releases/latest
-* Preferences > Additional Boards Manager URL: ```https://www.adafruit.com/package_adafruit_index.json```
+* Preferences > Additional Boards Manager URL: ```https://adafruit.github.io/arduino-board-index/package_adafruit_index.json```
 * Tools > Board > Boards Manager... > Adafruit nRF52
 * Linux only:
     <pre>$ sudo apt-get install python3
