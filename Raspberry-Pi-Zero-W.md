@@ -52,7 +52,7 @@ Edit configuration files on the SD card
 - Open device management (_WINDOWS-R_, type _cmd_, _RETURN_, type _devmgmt.msc_, _RETURN_)
 - Find the new USB device in the device tree (e.g. COM3, usually showing a warning)
 - Right click the USB device, click _Update driver software..._
-- Choose _Install from disk_, select the _mod-duo-rndis.zip_ downloaded above
+- Choose _Install from disk_, select the _mod-duo-rndis.zip_ downloaded above (or follow https://www.circuitbasics.com/raspberry-pi-zero-ethernet-gadget/)
 - The USB device should now show up as an _RNDIS_ device
 
 #### Install Bonjour 3.x on Windows
