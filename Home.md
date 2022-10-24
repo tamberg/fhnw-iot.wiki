@@ -46,6 +46,11 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Grove Base Hat for Raspberry Pi](./Grove-Adapters#grove-base-hat-for-raspberry-pi)
 * [Grove Jumper Wires](./Grove-Adapters#grove-jumper-wires)
 
+### Various
+* [Sensors](./Various#sensors)
+* [Actuators](./Various#actuators)
+* [Adapters](./Various#adapters)
+
 ## IoT platforms
 * [Dweet.io](./IoT-Platforms#dweetio)
 * [IFTTT](./IoT-Platforms#ifttt)
