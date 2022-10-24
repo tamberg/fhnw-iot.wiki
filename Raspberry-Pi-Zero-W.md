@@ -7,6 +7,7 @@
 Use the Raspberry Pi Imager tool to create a bootable SD card
 - Install https://raspberrypi.org/downloads/ (MacOS, Windows, Linux)
 - Write the _Raspberry Pi OS (other) > Lite_ image to the SD card
+- Create a _pi_ user and set a password [as described here](https://www.raspberrypi.com/news/raspberry-pi-bullseye-update-april-2022/)
 - Remove and re-insert the SD card to your computer
 - There should now be a disk drive named _boot_
 
