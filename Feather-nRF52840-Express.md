@@ -30,13 +30,6 @@
 * If the nRF52840 USB does not show up in _Tools > Port_ anymore, double-click the _reset_ button.
 * If that does not help, try to update the bootloader:
 https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/update-bootloader
-    * Double-click the nRF52840 _reset_ button to mount ```/Volumes/NRF52BOOT```
-    * Download the latest DFU firmware, e.g. [feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.9/feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip)
-    * On MacOS, using [adafruit-nrfutil-macos](https://github.com/adafruit/Adafruit_nRF52_nrfutil/releases/download/%24%28APPVEYOR_REPO_TAG_NAME%29/adafruit-nrfutil-macos), type<pre>
-$ ls /dev/cu.*
-$ ./adafruit-nrfutil-macos --verbose dfu serial --package feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip -p /dev/cu.usbmodem<ABCD> -b 115200 --singlebank --touch 1200</pre>
-    * On Windows, using [adafruit-nrfutil.exe](https://github.com/adafruit/Adafruit_nRF52_nrfutil/releases/latest), type<pre>
-$ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_bootloader-0.2.9_s140_6.1.1.zip --port COM<XY> -b 115200 --singlebank --touch 1200</pre>
 
 #### Language
 * https://www.arduino.cc/reference/en/
