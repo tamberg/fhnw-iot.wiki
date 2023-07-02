@@ -32,7 +32,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Button](./Grove-Sensors#button)
 * [Light Sensor v1.2](./Grove-Sensors#light-sensor-v12)
 * [Rotary Angle Sensor](./Grove-Sensors#rotary-angle-sensor)
-* [Temperature & Humidity Sensor](./Grove-Sensors#temperature--humidity-sensor)
+* [Temperature & Humidity Sensor](./Grove-Sensors#temperature--humidity-sensor-dht11)
 * [Ultrasonic Ranger](./Grove-Sensors#ultrasonic-ranger)
 
 ### Grove actuators
