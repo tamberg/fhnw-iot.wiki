@@ -23,6 +23,7 @@
 
 #### Troubleshooting
 * If _Tools > Port_ is disabled, consider replacing the USB cable
+* If pin 0 (Grove D4) does not work, see [this issue](https://github.com/tamberg/fhnw-iot/issues/10)
 
 ## Pinout
 > Note: the Particle [Grove adapter](https://github.com/tamberg/fhnw-iot/wiki/Grove-Adapters#grove-shield-for-feather) needs [this fix](https://github.com/tamberg/fhnw-iot/issues/1#issuecomment-512249694) and [this fix](https://github.com/tamberg/fhnw-iot/issues/10#issuecomment-536189495) to work with the ESP8266.
