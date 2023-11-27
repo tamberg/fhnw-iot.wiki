@@ -31,6 +31,10 @@ Limited availability, get in touch.
 * https://www.seeedstudio.com/Grove-Time-of-Flight-Distance-Sensor-VL53L0X.html $12.95
 * https://www.seeedstudio.com/Grove-1-Wire-Thermocouple-Amplifier-MAX31850K.html $13.95
 * https://www.seeedstudio.com/Grove-I2C-Thermocouple-Amplifier-MCP9600.html $16.90
+* https://www.adafruit.com/product/381 Waterproof DS18B20 Temperature Sensor $9.95
+* https://www.adafruit.com/product/4750 Fingerprint Sensor, "ultra-slim" $19.95
+* https://www.adafruit.com/product/4651 Fingerprint Sensor, panel-mount $39.95
+* https://www.adafruit.com/product/751 Fingerprint Sensor $49.95
 * https://www.u-blox.com/en/product/pam-7q-module GPS $40.00
 
 # Actuators
