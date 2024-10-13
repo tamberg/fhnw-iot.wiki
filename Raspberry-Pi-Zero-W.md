@@ -20,6 +20,7 @@ Use the Raspberry Pi Imager tool to create a bootable SD card
 
 <details>
 <summary>Legacy instructions</summary>
+
 ### Create a bootable SD card
 #### Write the Raspberry Pi OS IMG to the SD Card
 Use the Raspberry Pi Imager tool to create a bootable SD card
@@ -59,7 +60,9 @@ Edit configuration files on the SD card
 #### Connect via USB
 - Insert the SD card into the Raspberry Pi (it is the Pi's "hard disk")
 - Connect the USB cable, use the left USB connector on the Raspberry Pi
+
 </details>
+
 ### Get USB access from Windows (optional)
 #### Install RNDIS driver on Windows
 - Download http://web1.moddevices.com/shared/mod-duo-rndis.zip<br/>
