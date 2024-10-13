@@ -7,8 +7,9 @@
 Use the Raspberry Pi Imager tool to create a bootable SD card
 - Install https://raspberrypi.org/downloads/ (MacOS, Windows, Linux)
 - Select the _Raspberry Pi OS (other) > (Legacy, 32-bit) Lite_ image
-- On the _General_ tab, create a _pi_ user and set a password
-- Also configure the wireless LAN _SSID_ and password 
+- On the _General_ tab, set a _hostname_ (e.g. _raspberrypi.local_)
+- Then, create a _username_ (e.g. _pi_) and set a _password_
+- Also configure the wireless LAN _SSID_ and _password_ 
 - On the _Services_ tab, enable _SSH_ and _Save_
 - Say _Yes_, to apply OS customization
 - Wait for the SD card to be ready
