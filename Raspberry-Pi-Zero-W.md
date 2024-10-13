@@ -102,13 +102,13 @@ Then use [nmap](https://nmap.org/download.html) to scan the subnet, e.g.
     22/tcp open  ssh
 
 ### Access your Pi
-With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _raspberry_
-
-    $ ssh pi@192.168.0.42
-
-Or, via USB, if there's only one Pi
+With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows) and the user (e.g. pi), hostname (e.g. raspberrypi) and password you set above:
 
     $ ssh pi@raspberrypi.local
+
+Or, if you know the local IP address of the device:
+
+    $ ssh pi@192.168.0.42
 
 Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis-serial-console-with-an-ftdi-breakout-board/) (up to Pi 2, or with [this fix for Pi 3](http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/)).
 
