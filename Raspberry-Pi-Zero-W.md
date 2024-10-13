@@ -10,6 +10,7 @@ Use the Raspberry Pi Imager tool to create a bootable SD card
 - On the _General_ tab, set a _hostname_ (e.g. _raspberrypi.local_)
 - Then, create a _username_ (e.g. _pi_) and set a _password_
 - Also configure the wireless LAN _SSID_ and _password_ 
+- Keep the default _GB_ as your wireless LAN _country_
 - On the _Services_ tab, enable _SSH_ and _Save_
 - Say _Yes_, to apply OS customization
 - Wait for the SD card to be ready
