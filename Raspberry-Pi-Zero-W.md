@@ -6,12 +6,13 @@
 #### Write the Raspberry Pi OS IMG to the SD Card
 Use the Raspberry Pi Imager tool to create a bootable SD card
 - Install https://raspberrypi.org/downloads/ (MacOS, Windows, Linux)
-- Write the _Raspberry Pi OS (other) > (Legacy, 32-bit) Lite_ image to the SD card
-- Create a _pi_ user and set a password [as described here](https://www.raspberrypi.com/news/raspberry-pi-bullseye-update-april-2022/)
-- Remove and re-insert the SD card to your computer
-- There should now be a disk drive named _boot_
+- Select the _Raspberry Pi OS (other) > (Legacy, 32-bit) Lite_ image
+- On the _General_ tab, create a _pi_ user and set a password
+- Also configure the wireless LAN _SSID_ and password 
+- On the _Services_ tab, enable _SSH_ and _Save_
+- Say _Yes_, to apply OS customization
 
-#### Enable SSH
+#### Enable SSH (legacy)
 Create an _ssh_ marker file on the SD card
 - The following file will enable _sshd_, the SSH daemon, on the Raspberry Pi
 - Navigate to the disk drive named _boot_ and create an empty file named _ssh_ with<pre>
@@ -22,7 +23,7 @@ Create an _ssh_ marker file on the SD card
     E:\> type nul > ssh</pre>
 - Note: once _sshd_ is enabled, the Raspberry Pi will remove the _ssh_ file
 
-#### Enable RNDIS
+#### Enable RNDIS (legacy)
 Edit configuration files on the SD card
 - The following edits convert the Raspberry into a RNDIS USB device
 - Open _config.txt_ and append _dtoverlay=dwc2_<pre>
@@ -36,17 +37,17 @@ Edit configuration files on the SD card
     $ cat cmdline.txt
     … rootwait modules-load=dwc2,g_ether …</pre>
 
-#### Configure Wi-Fi (optional)
+#### Configure Wi-Fi (legacy)
 - On the disk drive named _boot_, create a file named _wpa_supplicant.conf_<pre>
     $ cd /Volumes/boot
     $ nano wpa_supplicant.conf
 - For file content and options, see [Configure Wi-Fi](#configure-wi-fi)
 
-#### Connect the USB
+#### Connect via USB
 - Insert the SD card into the Raspberry Pi (it is the Pi's "hard disk")
 - Connect the USB cable, use the left USB connector on the Raspberry Pi
 
-### Get USB access from Windows
+### Get USB access from Windows (optional)
 #### Install RNDIS driver on Windows
 - Download http://web1.moddevices.com/shared/mod-duo-rndis.zip<br/>
   (see https://forum.moddevices.com/t/rndis-driver-for-windows-10/299 or https://modclouddownloadprod.blob.core.windows.net/shared/mod-duo-rndis.zip)
@@ -65,12 +66,12 @@ Edit configuration files on the SD card
 #### Share Internet to RNDIS
 - _Wi-Fi > Properties > Sharing > [✓] Allow_
 
-### Get USB access from Mac
+### Get USB access from Mac (optional)
 #### Share Internet to RNDIS
 - _System Preferences > Sharing > [✓] Internet_
 - _Sharing_ > Share your connection from: _Wi-Fi_ to computers using _RNDIS Ethernet Gadget_
 
-### Get USB access from Linux
+### Get USB access from Linux (optional)
 #### Share Internet to RNDIS
 - https://superuser.com/questions/1150562/how-to-connect-to-a-raspberry-pi-zero-to-an-ubuntu-laptop-by-usb/1219319#1219319
 
