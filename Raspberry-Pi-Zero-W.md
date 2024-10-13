@@ -18,6 +18,13 @@ Use the Raspberry Pi Imager tool to create a bootable SD card
 - Insert it into the Pi, power it up and wait
 - After ~5 minutes, try to [access your Pi](#access-your-pi).
 
+<details>
+<summary>Legacy instructions</summary>
+### Create a bootable SD card
+#### Write the Raspberry Pi OS IMG to the SD Card
+Use the Raspberry Pi Imager tool to create a bootable SD card
+- Install https://raspberrypi.org/downloads/ (MacOS, Windows, Linux)
+- Select the _Raspberry Pi OS (other) > (Legacy, 32-bit) Lite_ image
 #### Enable SSH (legacy)
 Create an _ssh_ marker file on the SD card
 - The following file will enable _sshd_, the SSH daemon, on the Raspberry Pi
@@ -52,7 +59,7 @@ Edit configuration files on the SD card
 #### Connect via USB
 - Insert the SD card into the Raspberry Pi (it is the Pi's "hard disk")
 - Connect the USB cable, use the left USB connector on the Raspberry Pi
-
+</details>
 ### Get USB access from Windows (optional)
 #### Install RNDIS driver on Windows
 - Download http://web1.moddevices.com/shared/mod-duo-rndis.zip<br/>
