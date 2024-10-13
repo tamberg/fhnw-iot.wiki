@@ -11,6 +11,7 @@ Use the Raspberry Pi Imager tool to create a bootable SD card
 - Also configure the wireless LAN _SSID_ and password 
 - On the _Services_ tab, enable _SSH_ and _Save_
 - Say _Yes_, to apply OS customization
+- Wait for the SD card to be ready
 
 #### Enable SSH (legacy)
 Create an _ssh_ marker file on the SD card
