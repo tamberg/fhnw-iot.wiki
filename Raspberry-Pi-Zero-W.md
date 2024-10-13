@@ -119,7 +119,7 @@ With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows) and the user (e.g. _pi
 
     $ ssh pi@raspberrypi.local
 
-Or, if you know the local IP address of the device:
+Or, if you know the local IP address of the device, e.g. 192.168.0.42:
 
     $ ssh pi@192.168.0.42
 
