@@ -19,10 +19,10 @@ Use the Raspberry Pi Imager tool to create a bootable SD card
 - After ~5 minutes, try to [access your Pi](#access-your-pi).
 
 <details>
-<summary>Legacy instructions</summary>
+<summary>Legacy instructions to configure and access a Pi via USB.</summary>
 
-### Create a bootable SD card
-#### Write the Raspberry Pi OS IMG to the SD Card
+### Create a bootable SD card (legacy)
+#### Write the Raspberry Pi OS IMG to the SD Card (legacy)
 Use the Raspberry Pi Imager tool to create a bootable SD card
 - Install https://raspberrypi.org/downloads/ (MacOS, Windows, Linux)
 - Select the _Raspberry Pi OS (other) > (Legacy, 32-bit) Lite_ image
@@ -57,11 +57,9 @@ Edit configuration files on the SD card
     $ nano wpa_supplicant.conf
 - For file content and options, see [Configure Wi-Fi](#configure-wi-fi)
 
-#### Connect via USB
+#### Connect via USB (legacy)
 - Insert the SD card into the Raspberry Pi (it is the Pi's "hard disk")
 - Connect the USB cable, use the left USB connector on the Raspberry Pi
-
-</details>
 
 ### Get USB access from Windows (optional)
 #### Install RNDIS driver on Windows
@@ -90,6 +88,8 @@ Edit configuration files on the SD card
 ### Get USB access from Linux (optional)
 #### Share Internet to RNDIS
 - https://superuser.com/questions/1150562/how-to-connect-to-a-raspberry-pi-zero-to-an-ubuntu-laptop-by-usb/1219319#1219319
+
+</details>
 
 ### Find your Pi
 To find your Pi Zero via USB (if Internet Sharing is enabled), type
