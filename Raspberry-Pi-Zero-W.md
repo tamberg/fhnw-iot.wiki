@@ -19,7 +19,7 @@ Use the Raspberry Pi Imager tool to create a bootable SD card
 - After ~5 minutes, try to [access your Pi](#access-your-pi).
 
 <details>
-<summary>Legacy instructions to configure and access a Pi via USB.</summary>
+<summary>Legacy instructions to configure, and optional access to your Pi via USB.</summary>
 
 ### Create a bootable SD card (legacy)
 #### Write the Raspberry Pi OS IMG to the SD Card (legacy)
@@ -37,7 +37,7 @@ Create an _ssh_ marker file on the SD card
     E:\> type nul > ssh</pre>
 - Note: once _sshd_ is enabled, the Raspberry Pi will remove the _ssh_ file
 
-#### Enable RNDIS (legacy)
+#### Enable RNDIS (optional)
 Edit configuration files on the SD card
 - The following edits convert the Raspberry into a RNDIS USB device
 - Open _config.txt_ and append _dtoverlay=dwc2_<pre>
