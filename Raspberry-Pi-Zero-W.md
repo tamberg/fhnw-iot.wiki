@@ -15,8 +15,8 @@ Use the Raspberry Pi Imager tool to create a bootable SD card
 - Say _Yes_, to apply OS customization
 - Wait for the SD card to be ready
 - Eject the SD card from your computer
-- Insert it into the Pi, power it up and wait 5'
-- Then, you can try to [access your Pi](#access-your-pi).
+- Insert it into the Pi, power it up and wait
+- After ~5 minutes, try to [access your Pi](#access-your-pi).
 
 #### Enable SSH (legacy)
 Create an _ssh_ marker file on the SD card
