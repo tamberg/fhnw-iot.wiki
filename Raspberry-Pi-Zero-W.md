@@ -102,7 +102,7 @@ Then use [nmap](https://nmap.org/download.html) to scan the subnet, e.g.
     22/tcp open  ssh
 
 ### Access your Pi
-With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows) and the user (e.g. pi), hostname (e.g. raspberrypi) and password you set above:
+With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows) and the user (e.g. _pi_), hostname (e.g. _raspberrypi_) and password you set [above](#create-a-bootable-sd-card):
 
     $ ssh pi@raspberrypi.local
 
