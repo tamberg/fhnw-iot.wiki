@@ -19,7 +19,7 @@ Use the Raspberry Pi Imager tool to create a bootable SD card
 - After ~5 minutes, try to [access your Pi](#access-your-pi).
 
 <details>
-<summary>Legacy instructions to configure, and optional access to your Pi via USB.</summary>
+<summary>Legacy instructions to configure and access a Pi via USB.</summary>
 
 ### Create a bootable SD card (legacy)
 #### Write the Raspberry Pi OS IMG to the SD Card (legacy)
