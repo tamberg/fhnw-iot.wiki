@@ -6,6 +6,7 @@
 #### Write the Raspberry Pi OS IMG to the SD Card
 Use the Raspberry Pi Imager tool to create a bootable SD card
 - Install https://raspberrypi.org/downloads/ (MacOS, Windows, Linux)
+- Select the _Raspberry Pi Zero_ as your device (as it's a Pi Zero W)
 - Select the _Raspberry Pi OS (other) > (Legacy, 32-bit) Lite_ image
 - On the _General_ tab, set a _hostname_ (e.g. _raspberrypi.local_)
 - Then, create a _username_ (e.g. _pi_) and set a _password_
