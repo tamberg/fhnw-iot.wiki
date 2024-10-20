@@ -8,7 +8,7 @@ Use the Raspberry Pi Imager tool to create a bootable SD card
 - Install https://raspberrypi.org/downloads/ (MacOS, Windows, Linux)
 - Select the _Raspberry Pi Zero_ as your device (which is a Pi Zero W)
 - Select the _Raspberry Pi OS (other) > (Legacy, 32-bit) Lite_ image
-- Chose the SD card as your storage, then click _Next_ to edit config
+- Chose the SD card as your storage, then click _Next_ > _Edit Settings_
 - On the _General_ tab, set a _hostname_ (e.g. _raspberrypi.local_)
 - Then, create a _username_ (e.g. _pi_) and set a _password_
 - Also configure the wireless LAN _SSID_ and _password_ 
