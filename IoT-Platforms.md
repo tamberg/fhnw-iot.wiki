@@ -1,5 +1,6 @@
 These platforms are used in the course.
 ## Dweet.io
+> Note: dweet.io [ceased service](https://twitter.com/dweet_io/status/1878856677136716101), use dweet.cc instead.
 * http://dweet.io/
 * Host: dweet.io
 * Port: 443
