@@ -91,8 +91,6 @@ Edit configuration files on the SD card
 #### Share Internet to RNDIS
 - https://superuser.com/questions/1150562/how-to-connect-to-a-raspberry-pi-zero-to-an-ubuntu-laptop-by-usb/1219319#1219319
 
-</details>
-
 ### Find your Pi
 To find your Pi Zero via USB (if Internet Sharing is enabled), type
 
@@ -115,6 +113,8 @@ Then use [nmap](https://nmap.org/download.html) to scan the subnet, e.g.
     Nmap scan report for 192.168.0.42
     …
     22/tcp open  ssh
+
+</details>
 
 ### Access your Pi
 With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows) and the user (e.g. _pi_), hostname (e.g. _raspberrypi_) and password you set [above](#create-a-bootable-sd-card):
